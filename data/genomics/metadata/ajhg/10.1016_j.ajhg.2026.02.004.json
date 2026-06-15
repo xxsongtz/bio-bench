@@ -1,0 +1,20 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "MetaGLIMPSE: Meta-imputation of low-coverage sequencing data for modern and ancient genomes",
+  "doi": "10.1016/j.ajhg.2026.02.004",
+  "openalex_id": "https://openalex.org/W7133779713",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.004",
+  "authors": [
+    "Kiran Kumar",
+    "Simone Rubinacci",
+    "Sebastian Zӧllner"
+  ],
+  "published": "2026-03-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

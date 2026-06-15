@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "RNA modification-mediated multidimensional crosstalk: a novel perspective on gene expression regulation",
+  "doi": "10.1186/s13059-026-04037-7",
+  "openalex_id": "https://openalex.org/W7143944295",
+  "pmcid": "PMC13162458",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04037-7",
+  "authors": [
+    "Yan Wang",
+    "Chunxu Yang",
+    "Rongjie Lin",
+    "Huan Ling",
+    "Yong-Zhen Xu",
+    "Qiuji Wu",
+    "Yunfeng Zhou"
+  ],
+  "published": "2026-03-31",
+  "abstract": "RNA modifications play pivotal roles in regulating RNA metabolism. Notably, they do not function in isolation, but crosstalk with DNA/protein modifications and other RNA modifications to form multi-layered regulatory networks that cooperatively fine-tune gene expression. In this review, we propose a two-dimensional, mutually exclusive \"cis/trans\" and \"direct/indirect\" framework to delineate the mechanisms and functions of four reciprocal modification axes including RNA-DNA, RNA-histone, RNA-non-histone, and RNA-RNA interactions. Furthermore, this RNA modification-centered crosstalk provides groundbreaking insights into translational applications across disease therapy, tissue engineering, and plant biotechnology. We also address current technical challenges and outline future directions to accelerate translational research.",
+  "data_availability": "Supplementary Information Additional file 1: Table S1. Crosstalk between RNA modifications and non-histone PTMs.Additional file 2: Table S2. Crosstalk between/among tRNA modifications.Additional file 3. Review history.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13162458?pdf=render"
+}

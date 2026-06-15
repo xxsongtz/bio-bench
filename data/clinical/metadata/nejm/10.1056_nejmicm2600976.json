@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Acute Esophageal Necrosis",
+  "doi": "10.1056/nejmicm2600976",
+  "openalex_id": "https://openalex.org/W7162189271",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmicm2600976",
+  "authors": [
+    "Kai Nie",
+    "X Wang"
+  ],
+  "published": "2026-05-23",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

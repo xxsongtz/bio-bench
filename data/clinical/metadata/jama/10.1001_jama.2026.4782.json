@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Point-of-Care Ultrasound for the Diagnosis of Pneumonia",
+  "doi": "10.1001/jama.2026.4782",
+  "openalex_id": "https://openalex.org/W7163374837",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.4782",
+  "authors": [
+    "Andre Kumar",
+    "Minh-Phuong T Le"
+  ],
+  "published": "2026-06-03",
+  "abstract": "This JAMA Insights explores the use of point-of-care ultrasound as a less expensive, more accessible alternative to chest radiography and computed tomography for diagnosing community-acquired pneumonia.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

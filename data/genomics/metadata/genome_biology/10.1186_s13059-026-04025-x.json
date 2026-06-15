@@ -1,0 +1,31 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Dynamic changes in Lamin B1 and heterochromatin coincide with chromatin condensation during human erythropoiesis",
+  "doi": "10.1186/s13059-026-04025-x",
+  "openalex_id": "https://openalex.org/W7140218166",
+  "pmcid": "PMC13134142",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04025-x",
+  "authors": [
+    "Rui Wen",
+    "Qiqi Zhang",
+    "Yiqi Li",
+    "Yijin Chen",
+    "Yingru Jiang",
+    "Yingjie Lu",
+    "Junzhe Zhu",
+    "Delin Kong",
+    "Yulin Xu",
+    "Xinhua Liu",
+    "Pengxu Qian",
+    "Meng Zhang",
+    "He Huang",
+    "Dawei Huo"
+  ],
+  "published": "2026-03-24",
+  "abstract": "BACKGROUND: Chromatin condensation, accompanied by pronounced nuclear shrinkage, is a pivotal step in terminal erythroid differentiation and is essential for enucleation. However, the precise timing and molecular mechanisms initiating this process remain poorly understood, particularly as global transcriptional repression occurs only at the orthochromatic erythroblast stage. RESULTS: Here we perform a comprehensive analysis of three-dimensional chromatin architecture dynamics during erythropoiesis using integrative epigenomic and imaging approaches. We demonstrate that chromatin condensation begins earlier than previously recognized, initiating at the late basophilic erythroblast stage. Mechanistically, these intergenic regions were tethered to the nuclear lamina (predominantly heterochromatic) and enriched in H3K9me3, which drive large-scale chromatin compaction. Furthermore, we find that the redistribution of H3K9me3 and dynamic remodeling of Lamin B1 are critical for this structural transition, directly impacting erythroid maturation. CONCLUSIONS: These findings reveal a previously unrecognized regulatory axis linking H3K9me3 and chromatin-lamina interactions, providing novel insights into the spatial and temporal control of chromatin organization during erythroid development.",
+  "data_availability": "Data Availability StatementChIP-Seq, RNA-seq and BL-Hi-C data that support the findings of this study have been deposited in the CNCB under accession codes [HRA012152] (https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012152). The imaging data have been deposited in Figshare (DOI: 10.6084/m9.figshare.31238848). All constructs and cell lines generated or used in this study are available from the lead contact upon reasonable request. Code for data processing and analysis is available on GitHub and archived on Zenodo under the MIT License (https://opensource.org/licenses/MIT). Requests for further information, materials, or resources should be directed to the lead contact, Dawei Huo (huodawei@zju.edu.cn).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13134142?pdf=render"
+}

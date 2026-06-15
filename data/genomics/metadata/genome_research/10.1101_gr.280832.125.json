@@ -1,0 +1,40 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Transcription and potential functions of a novel <i>XIST</i> isoform in male peripheral glia",
+  "doi": "10.1101/gr.280832.125",
+  "openalex_id": "https://openalex.org/W4417304591",
+  "pmcid": "PMC12863056",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280832.125",
+  "authors": [
+    "Kevin O’Leary",
+    "Meng-Yen Li",
+    "Kevyn Jackson",
+    "Lijie Shi",
+    "Elena Ezhkova",
+    "Bernice E. Morrow",
+    "Deyou Zheng"
+  ],
+  "published": "2025-12-12",
+  "abstract": "The XIST RNA is known for its critical roles in X Chromosome inactivation (XCI). It is thought to be expressed exclusively from one copy of the X Chromosome and silence it by recruiting various chromatin factors in female cells. In this study, we find XIST expression in male peripheral glia after integrated analyses of single-cell RNA-seq data from multiple human tissues and organs. Single-cell epigenomic data further indicate that the expression is likely driven by an alternative promoter at the end of the first exon, resulting in at least one shorter transcript (referred to as sXIST ) that is active in Schwann cells and, moreover, at a higher level in nonmyelinating Schwann cells. This promoter exhibits similar activity in female glia. Multiple lines of evidence from bulk transcriptomic and epigenomic data from peripheral nerve tissues further support these findings. Genes coexpressed positively and strongly with sXIST in male glia show functional enrichment in axon assembly and cilia signaling, with many of them sharing putative miRNA binding sites with sXIST , whereas the negatively correlated genes are enriched for processes important for neuromuscular junctions. This suggests possible functions of sXIST in modulating glia–neuron interactions, perhaps via competitive miRNA binding. This idea is also supported by overexpression analysis of a partial sXIST sequence and the finding of significant XIST expression changes in human cardiomyopathy and polyneuropathy. In summary, the current study suggests a novel, non-XCI role of XIST in peripheral Schwann cells that is mediated by a newly recognized transcript.",
+  "data_availability": "Data accessRNA-seq data from HEK-293T cells have been submitted to the Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo) under accession number GSE309419. All analysis codes in R (R Core Team 2023) are publicly available at GitHub (https://github.com/bioinfoDZ/sXIST) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo",
+      "platform": "NCBI GEO",
+      "context": "Data accessRNA-seq data from HEK-293T cells have been submitted to the Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo) under accession number GSE309419. All analysis codes in R (R Core Team 2023) are publicly available at GitHub (https://github.com/bioinfoDZ/sXIST) and as Supplementa"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309419",
+      "platform": "NCBI GEO",
+      "context": "Data accessRNA-seq data from HEK-293T cells have been submitted to the Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo) under accession number GSE309419. All analysis codes in R (R Core Team 2023) are publicly available at GitHub (https://github.com/bioinfoDZ/sXIST) and as Supplementa"
+    },
+    {
+      "url": "https://github.com/bioinfoDZ/sXIST",
+      "platform": "GitHub",
+      "context": "Data accessRNA-seq data from HEK-293T cells have been submitted to the Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo) under accession number GSE309419. All analysis codes in R (R Core Team 2023) are publicly available at GitHub (https://github.com/bioinfoDZ/sXIST) and as Supplementa"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12863056?pdf=render"
+}

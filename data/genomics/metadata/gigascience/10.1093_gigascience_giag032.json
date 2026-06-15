@@ -1,0 +1,29 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "scDenorm: a denormalization tool for integrating single-cell transcriptomics data",
+  "doi": "10.1093/gigascience/giag032",
+  "openalex_id": "https://openalex.org/W7143830835",
+  "pmcid": "PMC13142155",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag032",
+  "authors": [
+    "Yin Huang",
+    "Anna Vathrakokili Pournara",
+    "Ying Ao",
+    "Ziliang Huang",
+    "H Y Zhang",
+    "Yongjian Zhang",
+    "Sheng Liu",
+    "Alvis Brāzma",
+    "Irene Papatheodorou",
+    "Xinlu Yang",
+    "Ming Shi",
+    "Zhichao Miao"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Integrating single-cell omics data at an atlas scale enhances our understanding of cell types and disease mechanisms. However, the integration of data processed by different normalization methods can lead to biases, such as unexpected batch effects and gene expression distortion, leading to misinterpretations in downstream analysis. To address these challenges, we present scDenorm, an algorithm that reverts delta-method normalized single-cell omics data to raw counts, preserving the integrity of the original measurements and ensuring consistent data processing during integration. We evaluated scDenorm's performance on large-scale datasets and benchmarked its impact on data integration and downstream analysis across 3 datasets.",
+  "data_availability": "Data Availability StatementThe 10×3k PBMC data were downloaded from the 10x Genomics website [49]. The dataset with both the normalized expression and the raw count matrix was downloaded from the UCSC Cell Browser autism dataset [50]. Forty processed datasets (Supplementary Table S1) were downloaded from the UCSC Cell Browser [51]. Sixty processed datasets (Supplementary Table S2) were downloaded from the Brain Cell Atlas [52]. Datasets used in the article have been deposited at Zenodo [53].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13142155?pdf=render"
+}

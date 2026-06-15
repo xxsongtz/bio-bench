@@ -1,0 +1,21 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Utilizing offspring genotype-by-proxy Mendelian randomization to investigate the causal effect of offspring perinatal traits on maternal health",
+  "doi": "10.1093/ije/dyag030",
+  "openalex_id": "https://openalex.org/W7134832053",
+  "pmcid": "PMC13017718",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag030",
+  "authors": [
+    "Alesha A Hatton",
+    "Caroline Brito Nunes",
+    "Deborah A Lawlor",
+    "David M Evans"
+  ],
+  "published": "2026-02-18",
+  "abstract": "BACKGROUND: During the perinatal period, the fetus can exert profound effects on processes that alter pre- and postnatal maternal physiology. It is possible to investigate the causal effect of offspring perinatal exposures on their mother's health using Mendelian randomization (MR). However, analyses need to be adjusted for maternal genotype to avoid confounding. Such analyses are difficult to perform at scale because of the paucity of cohorts across the world with large numbers of genotyped maternal-offspring dyads and parent-offspring trios. METHODS: We introduce the \"offspring genotype-by-proxy\" MR framework which can be employed in the absence of offspring genetic information to complement existing approaches in the triangulation of causal inference. The basic idea is to use paternal genotypes to proxy the direct effect of their offspring's genotype on their offspring's own exposures. RESULTS: We compare our framework to other MR designs and investigate the consequences of model misspecification and spousal misclassification on statistical power, consistency, and bias. In addition, we discuss the key MR assumptions that prevent these approaches from being appropriate for investigating the effect of many offspring postnatal and later life exposures on maternal health. CONCLUSION: Given the increasing availability of datasets such as the UK Biobank that (incidentally) include tens of thousands of genome-wide genotyped spousal pairs and large population biobanks with linked health record data for first-degree relatives, the offspring genotype-by-proxy MR approach could augment causal analyses of offspring perinatal exposures on their mother's outcomes as implementation is not restricted to datasets with mother-offspring genotype information.",
+  "data_availability": "Data Availability StatementNo new data were generated or analyzed in support of this research.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13017718?pdf=render"
+}

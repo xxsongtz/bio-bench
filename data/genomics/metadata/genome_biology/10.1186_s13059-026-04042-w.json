@@ -1,0 +1,34 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "ER tethering and active transport govern condensate diffusion during hyperosmotic stress",
+  "doi": "10.1186/s13059-026-04042-w",
+  "openalex_id": "https://openalex.org/W7140160695",
+  "pmcid": "PMC13134243",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04042-w",
+  "authors": [
+    "Bisal Halder",
+    "Guoming Gao",
+    "Armin Ahnoud",
+    "Shelby Stakenas",
+    "Emily R. Sumrall",
+    "Nils G. Walter"
+  ],
+  "published": "2026-03-24",
+  "abstract": "BACKGROUND: Hyperosmotic shock and the resulting cell volume compression are commonly experienced by organs such as the kidneys, causing rapid formation of hyperosmotic phase separation (HOPS) condensates in the cytoplasm and nucleoplasm. Although the causal relationship between hyperosmotic shock and condensation has been characterized, the diffusion dynamics of biomolecular condensates in hyperosmotically compressed cells and their underlying mechanisms remain largely unknown. RESULTS: We systematically characterize the dynamics of HOPS condensates formed by model protein mRNA decapping enzyme 1A (DCP1A) through live-cell fluorescent single-particle tracking (SPT) across timescales. We find that HOPS condensates predominantly exhibit sub-diffusion rather than free diffusion, while a small fraction undergo bursts of super-diffusion. Using imaging to measure spatial accessibility inside cells and fluorescence labels for specific cellular organelles, we show that sub-diffusion arises from endoplasmic reticulum (ER) attachment, whereas super-diffusion reflects microtubule-dependent active transport. We further reconstruct spatial accessibility within hyperosmotically compressed cells using trajectories of genetically encoded multimeric nanoparticles (GEMs) and find that, despite compression, the cytoplasm remains accessible via diffusion and does not exhibit physical corralling. This indicates that restricted condensate mobility arises primarily from specific molecular interactions rather than from physical barriers. CONCLUSIONS: Our findings challenge the view that the cytosol becomes static and constrained during hyperosmotic compression. Instead, it remains dynamic, while condensates are spatially organized through docking to membrane structures with intermittent episodes of long-range transport. This model reshapes our understanding of the physical environment within stressed cells and provides a framework for how condensates achieve spatiotemporal organization through interactions with cellular structures and active processes.",
+  "data_availability": "Data Availability StatementAll live-cell fluorescence microscopy data generated in this study, including raw imaging files, single-particle tracking movies, holotomography datasets, extracted trajectory files, and all processed datasets used for quantitative analysis, have been deposited in Deep Blue Data under DOI: (https://doi.org/10.7302/bq1h-wn22) [47].The custom Python scripts used for image processing, trajectory extraction, and quantitative analysis are available under the MIT License at GitHub: (https://github.com/walterlab-um/Hyperosmotic/_Confinement-Jump) [48]. The exact version of the code used in this study (v1.0) is permanently archived on Zenodo: (https://doi.org/10.5281/zenodo.18727987) [46].",
+  "datasets": [
+    {
+      "url": "https://github.com/walterlab-um/Hyperosmotic/_Confinement-Jump",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll live-cell fluorescence microscopy data generated in this study, including raw imaging files, single-particle tracking movies, holotomography datasets, extracted trajectory files, and all processed datasets used for quantitative analysis, have been deposited in Deep Blu"
+    },
+    {
+      "url": "https://github.com/walterlab-um/Hyperosmotic_Confinement-Jump",
+      "platform": "GitHub",
+      "context": "48.Halder B GG, Ahnoud A, Stakenas S, Sumrall ER, Walter NG. Github. ER tethering and active transport govern condensate diffusion during hyperosmotic stress. Github; 2026. https://github.com/walterlab-um/Hyperosmotic_Confinement-Jump."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13134243?pdf=render"
+}

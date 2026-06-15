@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Colles’ Fracture",
+  "doi": "10.1056/nejmicm2518866",
+  "openalex_id": "https://openalex.org/W7162524234",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmicm2518866",
+  "authors": [
+    "Dongshuai Su",
+    "Xiang Song"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

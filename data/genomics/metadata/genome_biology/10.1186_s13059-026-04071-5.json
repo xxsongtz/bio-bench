@@ -1,0 +1,56 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Benchmarking component choices for unpaired single cell RNA and epigenomic integration",
+  "doi": "10.1186/s13059-026-04071-5",
+  "openalex_id": "https://openalex.org/W7154508970",
+  "pmcid": "PMC13192178",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04071-5",
+  "authors": [
+    "Fnu Naqing",
+    "Qiuyue Yuan",
+    "Zhana Duren"
+  ],
+  "published": "2026-04-15",
+  "abstract": "BACKGROUND: Single-cell multi-omics sequencing technologies enable profiling various cellular aspects, offering valuable biological insights. Integrating unpaired multi-omics data, which involves profiling different modalities from distinct cells within the same overall population, remains challenging yet crucial for a comprehensive understanding of cell states and molecular dynamics. Although numerous computational methods for integrating such unpaired data exist, a systematic evaluation of the choices at each step is lacking. The recent emergence of technologies simultaneously profiling multiple modalities within the same cell provides paired datasets, allows for the systematic evaluation of unpaired pipelines. RESULTS: We leverage paired scRNA-seq with scATAC-seq and histone modifications (ChIP-seq) to systematically evaluate methods for unpaired scRNA and peak-based epigenomic (ATAC-seq and ChIP-seq) data integration to establish a robust, general pipeline. We benchmark individual steps, including feature linking, dimension reduction, and clustering, and evaluate their combinatorial effects on pipeline performance by testing various choices at each stage. Our findings reveal that while gene activity scores show limited correlation with gene expression, they effectively preserve cellular neighborhoods for clustering. Dimension reduction emerges as the most critical step, with non-linear methods generally offering better performance and linear methods providing robustness. Optimal transport (OT)-based label transfer consistently outperforms other strategies across various embeddings. CONCLUSIONS: This benchmark of unpaired integration provides valuable insights for developing methods suited for increasingly complex multi-omics study designs.",
+  "data_availability": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/datasets. The human bone marrow mononuclear cell (BMMC) dataset is available in the Gene Expression Omnibus (GEO) under accession GSE194122 [27]. SHARE-seq datasets for mouse skin (RNA: GSM4156608 [30]; ATAC: GSM4156597 [31]) and mouse brain (RNA: GSM4156610 [28]; ATAC: GSM4156599 [29]) were downloaded from GEO. RNA and histone modification (H3K4me1, H3K4me3, H3K27ac) data from adult mouse frontal cortex are available under GEO accession GSE152020 [32]. All code used in this study is available at Github: https://github.com/Durenlab/UnPairBench [67] and archived in Zenode: https://doi.org/10.5281/zenodo.19188899 [68] and is distributed under the MIT License.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194122",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4156608",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4156597",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4156610",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4156599",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152020",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    },
+    {
+      "url": "https://github.com/Durenlab/UnPairBench",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll datasets used in this study are publicly available. 10 × Genomics datasets, including PBMC [21], human brain [22], embryonic mouse brain [23], human and mouse kidney cancer [24, 25], and human small intestine [26], were obtained from https://www.10xgenomics.com/dataset"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13192178?pdf=render"
+}

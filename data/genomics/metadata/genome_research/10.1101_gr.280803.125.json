@@ -1,0 +1,21 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Unified integration of spatial transcriptomics across platforms with LLOKI",
+  "doi": "10.1101/gr.280803.125",
+  "openalex_id": "https://openalex.org/W4416179848",
+  "pmcid": "PMC12667708",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280803.125",
+  "authors": [
+    "Ellie Haber",
+    "Ajinkya Deshpande",
+    "Jian Ma",
+    "Spencer Krieger"
+  ],
+  "published": "2025-11-13",
+  "abstract": "Spatial transcriptomics (ST) has transformed our understanding of tissue architecture and cellular interactions, but integrating ST data across platforms remains challenging due to differences in gene panels, data sparsity, and technical variability. Here, we introduce LLOKI, a novel framework for integrating imaging-based ST data from diverse platforms without requiring shared gene panels. LLOKI addresses ST integration through two key alignment tasks: feature alignment across technologies and batch alignment across data sets. Optimal transport-guided feature propagation adjusts data sparsity to match scRNA-seq references through graph-based imputation, enabling single-cell foundation models such as scGPT to generate unified features. Batch alignment then refines scGPT-transformed embeddings, mitigating batch effects while preserving biological variability. Evaluations on mouse brain samples from five different technologies demonstrate that LLOKI outperforms existing methods and is effective for cross-technology spatial gene program identification, and tissue slice alignment. Applying LLOKI to five ovarian cancer data sets, we identify an integrated gene program indicative of tumor-infiltrating T cells across gene panels. Together, LLOKI provides a robust foundation for cross-platform ST studies, with the potential to scale to large atlas data sets, enabling deeper insights into cellular organization and tissue environments.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12667708?pdf=render"
+}

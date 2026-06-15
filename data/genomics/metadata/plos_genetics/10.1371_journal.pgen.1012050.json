@@ -1,0 +1,30 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Regulatory rewiring drives intraspecies competition in Bacillus subtilis",
+  "doi": "10.1371/journal.pgen.1012050",
+  "openalex_id": "https://openalex.org/W7129549708",
+  "pmcid": "PMC12935306",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012050",
+  "authors": [
+    "Margarita Kalamara",
+    "Alistair Bonsall",
+    "Jonathan Griffin",
+    "Joana Carneiro",
+    "Marek Gierliński",
+    "Lukas Eigentler",
+    "David Stevenson",
+    "Amy Wood",
+    "Michael Porter",
+    "Helge C. Dorfmueller",
+    "Cait E. MacPhee",
+    "James Abbott",
+    "Nicola R. Stanley-Wall"
+  ],
+  "published": "2026-02-17",
+  "abstract": "Intraspecies interactions shape microbial community structure and evolution, yet the mechanisms determining competitive outcomes among closely related strains remain unclear. The soil bacterium Bacillus subtilis is a model for microbial social interactions, where quorum-sensing systems regulate cooperation and antagonism. Here, we take a multifaceted approach to dissect the role of quorum-sensing regulation in competitive fitness. Isolate NCIB 3610 carries a signal unresponsive RapP-PhrP module that alters quorum-sensing control and promotes faster growth. Modelling and mutant analysis demonstrate that the small differences in growth rate conferred by RapP-PhrP3610 are sufficient to drive competitive exclusion. The importance of quorum sensing control is further exemplified by experimental evolution of distinct wild isolates, which revealed recurrent mutations in the sensor kinase comP, which phenocopy complete comP or comA deletions and confer a growth-linked competitive advantage. Key quorum sensing mechanisms are abandoned even in structured microbial communities, where it might be expected that communal traits are favoured. Furthermore, a phylogenomic survey of 370 B. subtilis genomes identified disruptive comP mutations in ~16% of isolates. However, growth rate alone does not explain all interaction outcomes as even isogenic strains with equivalent doubling times differ in competitiveness. Transcriptomic profiling and validation experiments implicated a type VII secretion system toxin as an additional effector. These findings reveal that disruption of quorum-sensing pathways, whether naturally or through selection, provides a rapid route to competitive advantage, highlighting a fundamental trade-off between communal signalling and individual fitness in microbial populations.",
+  "data_availability": "Data Availability StatementCode used to analyse the data and generate figures are available at https://doi.org/10.5281/zenodo.17463645. Experimental datasets have been deposited at https://doi.org/10.5281/zenodo.17463729 and https://www.ebi.ac.uk/biostudies/studies/S-BSST2262. Interactive phylogenetic trees are available through the Interactive Tree of Life: https://itol.embl.de/shared/2mG3crJad7HbC.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12935306?pdf=render"
+}

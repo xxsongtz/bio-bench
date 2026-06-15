@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Minimizing Adverse Effects in Hypertension Treatment",
+  "doi": "10.1001/jama.2026.7685",
+  "openalex_id": "https://openalex.org/W7162691035",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7685",
+  "authors": [
+    "Mary M. McDermott",
+    "Stephen D. Persell"
+  ],
+  "published": "2026-05-28",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

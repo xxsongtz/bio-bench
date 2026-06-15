@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "mTOR signaling regulates demand-adapted hematopoiesis and metabolic reprogramming required for an effective cellular immune response in Drosophila melanogaster larvae",
+  "doi": "10.1371/journal.pgen.1012094",
+  "openalex_id": "https://openalex.org/W7140167910",
+  "pmcid": "PMC13038113",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012094",
+  "authors": [
+    "Ines Anderl",
+    "Jens-Ola Ekström",
+    "Tea Tuomela",
+    "Mika Rämet",
+    "Tiina Susanna Salminen",
+    "Laura Vesala"
+  ],
+  "published": "2026-03-24",
+  "abstract": "The evolutionarily conserved mechanistic Target of Rapamycin (mTOR) pathway connects energy and nutrient availability to growth, proliferation, differentiation, immunity and survival. Here, we investigated the role of the mTOR pathway in Drosophila hematopoiesis and immunity using genetic and transcriptomic analyses of peripheral larval blood cells (hemocytes). We show that blood cell-directed mTor expression induced lamellocyte differentiation as seen after parasitoid wasp infection. Genetic epistasis revealed that lamellocyte hematopoiesis downstream of mTor is mediated by the JNK and p38 pathways. Transcriptomic profiling showed largely similar changes in gene expression patterns of wasp infected and mTor overexpressing hemocytes. While mTOR signaling is necessary for proper lamellocyte differentiation, mTOR Complex 1 (mTORC1) activity is suppressed in mature lamellocytes. Our transcriptome data indicated that hemocyte activation is accompanied by a shift in metabolism towards aerobic glycolysis for energy production, the oxidative pentose phosphate pathway for NADPH recycling, ROS production and detoxification as well as glutaminolysis for glutathione production. Our data highlight the key role of mTOR in controlling blood cell fate in Drosophila.",
+  "data_availability": "Data Availability StatementThe transcriptomics data is available in Supporting information Table S1 and at GEO database with access number GSE237065. other relevant data are within the manuscript and its Supporting Information files.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13038113?pdf=render"
+}

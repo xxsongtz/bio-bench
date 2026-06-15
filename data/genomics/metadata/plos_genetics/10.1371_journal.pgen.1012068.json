@@ -1,0 +1,37 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Topological stratification of continuous genetic variation in large biobanks",
+  "doi": "10.1371/journal.pgen.1012068",
+  "openalex_id": "https://openalex.org/W7137266556",
+  "pmcid": "PMC13008251",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012068",
+  "authors": [
+    "Alex Diaz-Papkovich",
+    "Shadi Zabad",
+    "Hannah Snell",
+    "Chief Ben-Eghan",
+    "Luke Anderson-Trocmé",
+    "Georgette Femerling",
+    "Vikram Nathan",
+    "Jenisha Patel",
+    "Simon Gravel"
+  ],
+  "published": "2026-03-16",
+  "abstract": "Biobanks now contain genetic data from millions of individuals. Dimensionality reduction, visualization and clustering are standard when exploring data at these scales; while efficient and tractable methods exist for the first two, clustering remains challenging because of the many ways in which demography and sampling can affect structure. In practice, clustering is commonly performed by drawing shapes around dimensionally reduced data or assuming populations have \"type\" genomes or allele frequencies that represent a population. We propose to use dimensionality reduction with UMAP followed by clustering with HDBSCAN to identify sets of points forming relatively dense subsets in genotype space. The approach is fast, easy to implement, and integrates with existing pipelines. When applied to simulated data or data from three biobanks, the approach identifies groups of individuals enriched for shared features correlated with ancestry, including country of birth, ethnicity, and sampling location, without requiring strong assumptions about the number or size of clusters, or the sources of population structure. Because it does not rely on proximity to a specific point in genetic space, this topological approach can form clusters that continuously span long distances in genetic space. This can help distinguish admixed populations, which can exhibit wide ancestry variation within populations and overlap of ancestry proportions across populations. Such clusters can highlight and account for interpretable sources of genetic, demographic, or sampling heterogeneity in a dataset that would otherwise have required a range of specialized techniques. We illustrate how topological genetic strata can further help us understand structure within biobanks, evaluate distributions of genotypic and phenotypic data, examine polygenic score transferability, identify potential influential alleles, and perform quality control.",
+  "data_availability": "Data Availability StatementAll code is available at https://github.com/diazale/topstrat. 1000 Genomes Project data is available to the public. We used the genotype file ALL.wgs.nhgri_coriell_affy_6.20140825.genotypes_has_ped.vcf.gz and population labels affy_samples.20141118.panel 20131219.populations.tsv, available at http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/supporting/hd_genotype_chip/ UKB genotype data can be accessed through the process specified at: https://www.ukbiobank.ac.uk/about-our-data/types-of-data/genetic-data/ CARTaGENE data is accessible at https://cartagene.qc.ca/en/researchers/access-request.html after scientific and ethical review.",
+  "datasets": [
+    {
+      "url": "https://github.com/diazale/topstrat",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll code is available at https://github.com/diazale/topstrat. 1000 Genomes Project data is available to the public. We used the genotype file ALL.wgs.nhgri_coriell_affy_6.20140825.genotypes_has_ped.vcf.gz and population labels affy_samples.20141118.panel 20131219.populatio"
+    },
+    {
+      "url": "https://www.ukbiobank.ac.uk/about-our-data/types-of-data/genetic-data/",
+      "platform": "UK Biobank",
+      "context": "Data Availability StatementAll code is available at https://github.com/diazale/topstrat. 1000 Genomes Project data is available to the public. We used the genotype file ALL.wgs.nhgri_coriell_affy_6.20140825.genotypes_has_ped.vcf.gz and population labels affy_samples.20141118.panel 20131219.populatio"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13008251?pdf=render"
+}

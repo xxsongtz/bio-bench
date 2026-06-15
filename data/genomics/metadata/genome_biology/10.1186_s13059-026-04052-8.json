@@ -1,0 +1,25 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Sex and tissue resolved co-expression networks reveal a female placental–brain axis protective against prenatal PCB exposure",
+  "doi": "10.1186/s13059-026-04052-8",
+  "openalex_id": "https://openalex.org/W7150709832",
+  "pmcid": "PMC13188613",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04052-8",
+  "authors": [
+    "Kelly Chau",
+    "Kari Neier",
+    "Anthony E. Valenzuela",
+    "Rebecca J. Schmidt",
+    "Blythe Durbin-Johnson",
+    "Pamela J. Lein",
+    "Ian Korf",
+    "Janine M. LaSalle"
+  ],
+  "published": "2026-04-07",
+  "abstract": "BACKGROUND: Neurodevelopmental disorders have a strong male bias that is poorly understood. The placenta provides molecular information about environmental interactions with genetics (including biological sex) that shape developmental processes in the brain. We investigate placental-brain transcriptional responses in an established mouse model of prenatal exposure to a human-relevant mixture of polychlorinated biphenyls (PCBs). RESULTS: To understand sex, tissue, and dosage effects in embryonic (E18) brain and placenta RNAseq data, we use weighted gene correlation network analysis (WGCNA) to create gene networks that could be compared across sex or tissue. WGCNA reveals that expression within most correlated gene networks is significantly and strongly associated with PCB exposure, but frequently in opposite directions between male-female and placenta-brain comparisons. In WGCNA and differentially expressed gene analyses, more transcriptional changes are observed in male brain than placenta, but the reverse is seen in females. Furthermore, female X-inactive specific transcript (Xist) levels correlate with sex-specific and non-monotonic PCB dose response, suggesting an X-linked protective epigenetic mechanism. The transcriptomic effects of low-dose PCB exposure are significantly opposed by dietary folic acid supplementation across both sexes but are strongest in female placentas. PCB and folic acid interacting gene networks are enriched in metabolic pathways involved in energy usage and translation, with female-specific protective effects enriched in PPAR, thermogenesis, glycerolipid, and O-glycan biosynthesis, as opposed to toxicant responses in male brain. CONCLUSIONS: A female protective effect in response to prenatal PCB exposure appears to be mediated by dose-dependent sex differences in transcriptional modulation of placental metabolic pathways.",
+  "data_availability": "Supplementary Information Additional file 1. RNA-seq quality control reports for each sample.Additional file 2: Supplementary Figures S1-S12. Fig. S1. Sample-to-Sample Spearman Correlation Heatmap of gene expression, annotated by tissue, sex, PCB dose, litter, and uterine horn position. Fig. S2. Analysis of variance by experimental variable an PCA analysis of litter effects. Fig. S3. Examples of select PCB dose responsive DEGs. Fig. S4. PCB sex-consensus networks for brain. Fig. S5. PCB sex-consensus network for placenta. Fig. S6. PCB tissue-consensus networks for males. Fig. S7. PCB tissue-consensus networks for females. Fig. S8. Folic Acid sex-consensus network for brains. Fig. S9. Folic Acid sex-consensus networks for placenta. Fig. S10. Folic Acid tissue-consensus networks for males. Fig. S11. Folic Acid tissue-consensus networks for females. Fig. S12. Additional pairwise comparisons for sex-consensus folic acid networks. This is an expanded version of Fig. 6 but with all the pairwise comparisons. Fig. S13. Additional pairwise comparisons for tissue-consensus folic acid networks. This is an expanded version of Fig. 7 but with all the pairwise comparisons.Additional file 3: Supplementary Table S1-S16.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13188613?pdf=render"
+}

@@ -1,0 +1,31 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Unraveling the complexity of the histone code: implications for gene regulation and disease",
+  "doi": "10.1186/s13059-026-04011-3",
+  "openalex_id": "https://openalex.org/W7140230330",
+  "pmcid": "PMC13134275",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04011-3",
+  "authors": [
+    "Kiera L. Malone",
+    "Ajit K. Singh",
+    "James M. Lignos",
+    "Elizabeth D. Cook",
+    "Margaret Phillips",
+    "Brian W. Boyle",
+    "Isabelle A. Kressy",
+    "Mirabella Vulikh",
+    "Annika K. Lathrop",
+    "Kyle T. McKay",
+    "Hassan Zafar",
+    "Janet L. Stein",
+    "Gary S. Stein",
+    "Karen C. Glass"
+  ],
+  "published": "2026-03-24",
+  "abstract": "Histone post-translational modifications epigenetically regulate gene expression by modulating nucleosome structure and DNA accessibility. This review outlines how unique patterns of modifications on canonical and variant histones generate a combinatorial histone code. Interplay between multiple modifications increases the complexity as distinct histone proteoforms and nucleoforms can drive context-dependent outcomes. The histone code is highly dynamic, and we examine how histone modifications fluctuate with environmental cues, metabolic state, and cell-cycle progression. Finally, we discuss how dysregulation of histone modifications contributes to disease, and how emerging technologies to decipher the histone code are yielding new biological insights and opportunities for therapeutic development.",
+  "data_availability": "Supplementary Information Additional file 1: Figure S1. Common names of biologically-relevant post-translational modifications and their chemical structures. Tables S1a-S1d. Post-translational modifications present on the N-terminal tails of histone proteins. Tables S1a-S1d list histone post-translational modifications (PTMs) that are mainly present on the N-terminal tail region of histone proteins, and are organized by modification. The table includes the histone, which is color-coded in the canonical colors (H3: blue, H4: green, H2A: yellow, H2B: red), the location of the modification (Location) with the extent of the methylation modification (in Table S1c), the proposed function, and associated references (References). Table S2. Histone mutations that phenocopy deletion of the associated writer enzyme. Figure S2. Interplay of histone modifications on the binding activity of the ATAD2 and ATAD2B bromodomains. The bromodomains of ATAD2 and ATAD2B preferentially bind di-acetylated H4K5acK12ac over other di-acetyllysine combinations such as H4K5acK8ac [153]. b. The presence of adjacent PTMs with a different shape, size, and charge, located close to an acetylated lysine residue can have a significant impact on bromodomain binding activity. Di-methylation of Arg 3 on histone H4 considerably decreases the binding affinity of the ATAD2 bromodomain for the H4K5ac modification from 58 μM to 211 μM (orange dashed line). However, the ATAD2B bromodomain still binds to H4R3me2aK5ac robustly (green check mark and arrow). c. The ATAD2B bromodomain shows strong affinity for the acetylated histone variants H2A.XK5ac and H2A.ZK4ac (green check mark and arrow), while the ATAD2 bromodomain preferentially interacts with the acetylated version of canonical histone H2AK5ac. The ATAD2 bromodomain binds much weaker to histone H2A.XK5ac than the ATAD2B bromodomain (orange slash and dashed line), and does not interact with acetylated histone H2A.Z ligands (depicted as a red X) [153, 324–362].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13134275?pdf=render"
+}

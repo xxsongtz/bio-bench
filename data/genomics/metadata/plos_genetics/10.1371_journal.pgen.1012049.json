@@ -1,0 +1,18 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Lack of ANKMY2 suppresses kidney cystogenesis in embryonic- and adult-onset polycystic kidney disease",
+  "doi": "10.1371/journal.pgen.1012049",
+  "openalex_id": "https://openalex.org/W7129717902",
+  "pmcid": "PMC12912616",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012049",
+  "authors": [
+    "The PLOS Genetics Staff"
+  ],
+  "published": "2026-02-17",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1012008.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12912616?pdf=render"
+}

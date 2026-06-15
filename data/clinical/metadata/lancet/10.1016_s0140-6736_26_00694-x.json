@@ -1,0 +1,21 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Towards precision medicine: electroconvulsive therapy as a treatment option in a rare disease",
+  "doi": "10.1016/s0140-6736(26)00694-x",
+  "openalex_id": "https://openalex.org/W7163163324",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00694-x/fulltext",
+  "authors": [
+    "Jana de Villiers",
+    "Jennifer Mulle",
+    "Sujatha Maiya",
+    "Adannaya Igwe"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

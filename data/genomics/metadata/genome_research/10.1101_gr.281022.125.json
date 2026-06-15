@@ -1,0 +1,24 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Age-dependent mutational loads in human tRNA genes are tumor-specific and result in chimeric tRNA sequences that could disrupt the genetic code",
+  "doi": "10.1101/gr.281022.125",
+  "openalex_id": "https://openalex.org/W7154475100",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281022.125",
+  "authors": [
+    "Marina Murillo",
+    "Marina Salvadores",
+    "Aina Vaquer Picó",
+    "Lina Tsapanou",
+    "Adrián Gabriel Torres",
+    "Fran Supek",
+    "Lluı́s Ribas de Pouplana"
+  ],
+  "published": "2026-04-15",
+  "abstract": "Transfer RNA genes (tDNAs) are essential genomic elements that safeguard translational fidelity. Using the T2T version of the human genome we have mapped the position of human tDNAs and analyzed their individual transcriptional activities. Then we have characterized, at single base resolution, the impact of somatic mutations in human tDNAs and its relationship to the transcriptional status of each gene. We confirm that tDNAs are hotspots for somatic mutagenesis, and show that they display mutational loads that are directly proportional to their transcription rates. Highly transcribed tDNAs in tumors or healthy tissues accumulate mutations at rates up to nine-fold higher than highly transcribed protein-coding genes. Mutational loads at tDNAs are tumor-specific, and increase with patient age. Mutations at structurally conserved tRNA positions appear to be under negative selection. Anticodon nucleotides crucial for decoding frequently acquire somatic mutations, readily generating chimeric tRNA species capable of systematically introducing amino acid substitutions across the proteome. Our results reveal a previously unrecognized source of somatic heterogeneity in human cancer and aging tissues that may directly impact upon translation efficiency and fidelity, and cause cell-specific proteostasis degeneration.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

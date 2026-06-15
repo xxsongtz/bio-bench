@@ -1,0 +1,21 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Case 16-2026: A 14-Year-Old Girl with Hypertension",
+  "doi": "10.1056/nejmcpc2517866",
+  "openalex_id": "https://openalex.org/W7164210247",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmcpc2517866",
+  "authors": [
+    "Rachel Osborn",
+    "Jonathan S. Hausmann",
+    "Weizhen Tan",
+    "Evan J. Zucker"
+  ],
+  "published": "2026-06-10",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

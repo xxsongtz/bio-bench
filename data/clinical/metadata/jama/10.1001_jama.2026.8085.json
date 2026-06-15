@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Medical Licensing and State Police Power",
+  "doi": "10.1001/jama.2026.8085",
+  "openalex_id": "https://openalex.org/W7162664148",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.8085",
+  "authors": [
+    "Lawrence O. Gostin",
+    "William N. Eskridge"
+  ],
+  "published": "2026-05-28",
+  "abstract": "This Viewpoint discusses the US Supreme Court’s decision in Chiles v Salazar and offers suggestions for state professional regulation that protect patient safety and autonomy while respecting constitutional boundaries.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

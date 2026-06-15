@@ -1,0 +1,33 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Duration of vaccine-induced immunity following MMR2 vaccination in a measles and rubella-eliminated country",
+  "doi": "10.1093/ije/dyag076",
+  "openalex_id": "https://openalex.org/W7162503962",
+  "pmcid": "PMC13215090",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag076",
+  "authors": [
+    "June Young Chun",
+    "Kim Ah-Ra",
+    "Hwichang Jeong",
+    "You-Jin Kim",
+    "Hae Ji Kang",
+    "Hye-Sook Jeong",
+    "Gi‐eun Rhie",
+    "Youngmee Jee",
+    "Yongdai Kim",
+    "Junewoo Lee"
+  ],
+  "published": "2026-04-17",
+  "abstract": "BACKGROUND: The measles, mumps, and rubella (MMR) vaccine is generally considered to provide lifelong immunity against measles and rubella. However, occasional measles outbreaks in countries with high vaccine coverage have raised concerns about waning immunity. In this study, we aimed to estimate the duration of vaccine-induced immunity following MMR2 vaccination in settings where measles and rubella have been eliminated. METHODS: Using 2019 national serosurvey data, this study estimated antibody waning (decay) rates for each antigen after MMR2 vaccination, with age as a proxy for time since vaccination. In South Korea, MMR2 coverage has exceeded 95% from the 1995 birth cohort, and no significant measles or rubella outbreaks have occurred since 2001, allowing for homogeneous cohorts. Additionally, the time required for the geometric mean titers of each antibody to reach the seronegative cutoff levels was calculated. RESULTS: The average antibody decay rates for MMR were 8.71%, 12.02%, and 5.48% per year, respectively, after MMR2 vaccination. The duration of vaccine-induced immunity was estimated to be 19 years for measles, 9.71 years for mumps, and 31.57 years for rubella when equivocal results were considered negative. If equivocal results were considered positive, the duration would be 27.32 years for measles, 15.25 years for mumps, and 39.77 years for rubella. CONCLUSION: Here, we found that individuals who have not experienced natural infection exhibited age-dependent waning of vaccine-induced immunity. While vaccination remains the most effective way to prevent disease, continued vigilance is necessary even in countries with high vaccine coverage.",
+  "data_availability": "Data Availability StatementData and code to reproduce the analyses are available at https://github.com/Hwichang/Duration-of-Vaccine-induced-Immunity-Following-MMR2-Vaccination.",
+  "datasets": [
+    {
+      "url": "https://github.com/Hwichang/Duration-of-Vaccine-induced-Immunity-Following-MMR2-Vaccination",
+      "platform": "GitHub",
+      "context": "Data Availability StatementData and code to reproduce the analyses are available at https://github.com/Hwichang/Duration-of-Vaccine-induced-Immunity-Following-MMR2-Vaccination."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13215090?pdf=render"
+}

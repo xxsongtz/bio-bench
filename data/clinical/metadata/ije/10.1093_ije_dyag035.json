@@ -1,0 +1,39 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Paternal snus use in puberty and increased risk for asthma and allergies in offspring: a RHINE/RHINESSA two-generation study",
+  "doi": "10.1093/ije/dyag035",
+  "openalex_id": "https://openalex.org/W7142286387",
+  "pmcid": "PMC13032824",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag035",
+  "authors": [
+    "Juan Pablo López-Cervantes",
+    "Randi J Bertelsen",
+    "Vivi Schlünssen",
+    "M Holm",
+    "Andrei Malinovschi",
+    "Lars Modig",
+    "A Oudin",
+    "Francisco Javier Callejas-González",
+    "Shyamali C Dharmage",
+    "Nils Oskar Jõgi",
+    "Ane Johannessen",
+    "Valentina Lando",
+    "Elin Helga Thorarinsdottir",
+    "Christer Janson",
+    "S Accordini",
+    "Cecilie Svanes"
+  ],
+  "published": "2026-02-18",
+  "abstract": "BACKGROUND: Evidence suggests that a father's smoking in puberty may adversely impact respiratory health in offspring, possibly through epigenetic changes in germ cells. This study investigates whether snus use starting in or after puberty influences respiratory health in future offspring. METHODS: We analysed Swedish data from RHINE (Respiratory Health in Northern Europe) parents and RHINESSA (Respiratory Health in Northern Europe, Spain and Australia) offspring by using mixed-effect logistic regression to assess the links between paternal snus initiation around puberty and offspring asthma, chronic bronchitis, rhinitis, and eczema, adjusting for paternal and offspring smoking. RESULTS: We identified 1090 offspring-father pairs. The offspring's median age was 29 years (17-51) and 55% were women. The maternal line (n = 1421) was not analysed, as <1% of mothers used snus in puberty. The offspring of fathers starting snus use in puberty (n = 89) had a higher risk of current allergic asthma [odds ratio (OR) 1.42; 95% confidence interval (CI) 1.02-1.97], at least three asthma symptoms with allergy (OR 1.13; 95% CI 1.10-1.21), chronic bronchitis (OR 2.17; 95% CI 1.04-4.54), and eczema (OR 1.45; 95% CI 1.27-1.65). Fathers' snus use starting after puberty (n = 252) showed no consistent associations with offspring outcomes. The effect estimates were consistent after excluding offspring using snus in puberty. CONCLUSION: Paternal snus use starting in puberty was associated with a higher risk of asthma and other respiratory and allergic symptoms in offspring. These findings support the hypothesis that exposures in puberty may impact future generations' respiratory health, possibly through epigenetic changes. This highlights the need for research on exposures during this period and actions to prevent habits that could negatively impact future offspring's health.",
+  "data_availability": "Data Availability StatementData are available upon reasonable request. Requests for access to data can be made to the RHINE coordinator Professor A.J. (ane.johannessen@uib.no) and to the RHINESSA steering committee PI Professor C.S. (cecilie.svanes@hesle-bergen.no) or vice PI Professor V.S. (vs@ph.au.dk). Reuse of the data must be done in collaboration with the RHINE and RHINESSA study teams. Further information including issues on data security and the sharing of data can be found at www.rhinessa.net. The code used to conduct this analysis can be found at https://github.com/JuanPLopezC/snus_2gen.",
+  "datasets": [
+    {
+      "url": "https://github.com/JuanPLopezC/snus_2gen",
+      "platform": "GitHub",
+      "context": "Data Availability StatementData are available upon reasonable request. Requests for access to data can be made to the RHINE coordinator Professor A.J. (ane.johannessen@uib.no) and to the RHINESSA steering committee PI Professor C.S. (cecilie.svanes@hesle-bergen.no) or vice PI Professor V.S. (vs@ph.a"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13032824?pdf=render"
+}

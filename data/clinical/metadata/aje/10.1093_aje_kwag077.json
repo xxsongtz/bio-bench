@@ -1,0 +1,32 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Maternal oxidative stress biomarkers across pregnancy in relation to fetal growth: evidence from the TIDES cohort",
+  "doi": "10.1093/aje/kwag077",
+  "openalex_id": "https://openalex.org/W7152444259",
+  "pmcid": "PMC13245150",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag077",
+  "authors": [
+    "Hediyeh Baghsheikhi",
+    "Leonardo Trasande",
+    "Robbie S J Manuel",
+    "Sarvenaz Shahin",
+    "Kim N Cajachagua-Torres",
+    "Carol Duh-Leong",
+    "Kurunthachalam Kannan",
+    "Emily S Barrett",
+    "Nicole R Bush",
+    "Ruby H.N. Nguyen",
+    "Shanna H. Swan",
+    "Sheela Sathyanarayana",
+    "Danielle Stevens",
+    "Kelly K. Ferguson",
+    "Whitney Cowell"
+  ],
+  "published": "2026-04-03",
+  "abstract": "Oxidative stress, an imbalance between reactive oxygen species and antioxidants, has been linked to impaired placental function and suboptimal fetal growth, yet trimester-specific associations remain poorly understood. We examined 561 mother-infant pairs from The Infant Development and Environmental Study (TIDES), measuring maternal urinary biomarkers of DNA oxidation (8- hydroxydeoxyguanosine (8-OHdG)), lipid peroxidation (malondialdehyde (MDA), and F2-isoprostanes), and protein oxidation (dityrosine (diY)) at first and second trimesters. Using generalized linear models, we examined prospective associations between oxidative stress and ultrasound-derived growth velocities. Early pregnancy oxidative stress biomarkers were persistently associated with reduced second and third trimester growth velocities. First trimester lipid peroxidation markers (8-PGF2α, 15-PGF2α, and 8,15-PGF2α) were associated with slower estimated fetal weight growth velocity in both second trimester (-0.81, -0.93, and -1.72 g/week per log-unit increase, respectively) and third trimester (-4.25, -5.60, and -6.74 g/week). Similarly, first trimester 8-OHdG and diY were associated with both second trimester (-1.31 and -1.17 g/week, respectively) and third trimester estimated fetal weight velocity (-8.01 and -6.75 g/week, respectively). Second trimester 8-OHdG and MDA were associated with slower third trimester estimated fetal weight velocity (-8.57 and -9.25 g/week, respectively). These results provide novel insights into trimester-specific associations between oxidative stress and fetal growth.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13245150?pdf=render"
+}

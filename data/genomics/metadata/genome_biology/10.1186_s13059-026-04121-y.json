@@ -1,0 +1,29 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "DNA methylation-based immune cell profiling in mouse blood using MouseRS-CMD",
+  "doi": "10.1186/s13059-026-04121-y",
+  "openalex_id": "https://openalex.org/W7163715717",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04121-y",
+  "authors": [
+    "Samuel R. Reynolds",
+    "Hannah Stolrow",
+    "Min Kyung Lee",
+    "Steven C. Pike",
+    "Fred W. Kolling",
+    "Jacqueline Y. Channon",
+    "Mielcarz Daniel W.",
+    "Gary A. Ward",
+    "Steven Fiering",
+    "Jennifer Fields",
+    "Lucas A. Salas",
+    "Brock C. Christensen"
+  ],
+  "published": "2026-06-05",
+  "abstract": "We present MouseRS-CMD, a murine DNA methylation-based immune cell deconvolution tool. Neutrophils, monocytes, natural killer cells, B cells, CD4 + and CD8 + T cells were purified. DNA methylation was measured with the Illumina Mouse Methylation BeadChip at > 285,000 CpG loci for reference library development and in eye and terminal bleed whole blood with flow cytometry measurements for validation. The IDOL algorithm identified an optimal reference library of 300 CpGs with RMSE < 2.7 for four cell types and < 3.5 for all cell types. MouseRS-CMD enables immune profiling in archival samples and reduces confounding from cell type heterogeneity in molecular studies.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

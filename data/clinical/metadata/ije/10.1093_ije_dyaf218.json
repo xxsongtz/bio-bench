@@ -1,0 +1,21 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Multimorbidity trends in Catalonia, 2010–21: a population-based cohort study",
+  "doi": "10.1093/ije/dyaf218",
+  "openalex_id": "https://openalex.org/W7118103985",
+  "pmcid": "PMC12758007",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf218",
+  "authors": [
+    "Iñaki Permanyer",
+    "Jordi Gumà",
+    "Sergi Trias-Llimós",
+    "Aïda Solé-Auró"
+  ],
+  "published": "2025-12-09",
+  "abstract": "BACKGROUND: With rising longevity, multimorbidity is an increasingly important challenge for healthcare systems. We describe trends in the prevalence and incidence of multimorbidity across socioeconomic groups in Catalonia. METHODS: We use a random sample of 1 551 126 individuals (22% of the Catalan population, for whom we have the complete primary care health records) and follow them from 2010 until 2021. We document the age- and sex-specific prevalence and incidence of multimorbidity stratifying by income groups and birth cohorts. Logistic regression models are used to estimate the association between multimorbidity and mortality. RESULTS: Between 2010 and 2021, the prevalence of multimorbidity, higher among women, has increased for both sexes and all cohorts in our analysis. Importantly, each cohort attains the same ages, with higher multimorbidity prevalence than their predecessors had 10 years ago. Older generations are mostly affected by degenerative diseases, while younger age groups are more affected by mental health problems. Incidence tends to be higher among the older cohorts across all adult ages. We observe a strong socioeconomic gradient, with lower-income individuals experiencing worse multimorbidity prevalence and incidence. Such a gradient is persistent and becomes more pronounced at the end of the study period. Across all age groups, individuals experiencing multimorbidity have a higher risk of dying than those who do not. CONCLUSION: The documented increases in multimorbidity alongside its socioeconomic gradients suggest that preventive strategies are urgently needed to defer or prevent its onset and slow its progression-especially among younger generations.",
+  "data_availability": "Data Availability StatementFor confidentiality reasons, the HEALIN cohort data are not publicly accessible. Anyone interested in accessing the data is encouraged to contact Iñaki Permanyer (ipermanyer@ced.uab.es) or Aïda Solé-Auró (aida.sole@upf.edu).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12758007?pdf=render"
+}

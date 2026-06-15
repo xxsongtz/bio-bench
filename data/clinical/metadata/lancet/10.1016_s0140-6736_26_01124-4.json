@@ -1,0 +1,22 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Single-dose mRNA vaccines against Andes hantavirus",
+  "doi": "10.1016/s0140-6736(26)01124-4",
+  "openalex_id": "https://openalex.org/W7164120668",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01124-4/fulltext",
+  "authors": [
+    "Michelle Meyer",
+    "Ivan V Kuzmin",
+    "Emmett A. Dews",
+    "Matthew A. Hyde",
+    "Alexander Bukreyev"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

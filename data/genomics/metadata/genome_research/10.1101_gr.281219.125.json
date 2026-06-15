@@ -1,0 +1,29 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "A scalable computational framework for predicting gene expression from candidate <i>cis</i> -regulatory elements",
+  "doi": "10.1101/gr.281219.125",
+  "openalex_id": "https://openalex.org/W7124461044",
+  "pmcid": "PMC12863192",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281219.125",
+  "authors": [
+    "Qinhu Zhang",
+    "Siguo Wang",
+    "Zhipeng Li",
+    "Wenzheng Bao",
+    "Wenjian Liu",
+    "De-Shuang Huang"
+  ],
+  "published": "2026-01-16",
+  "abstract": "Deciphering the relationships between cis -regulatory elements (CREs) and target gene expression has been a long-standing unsolved problem in molecular biology, and the dynamics of CREs in different cell types make this problem more challenging. To address this challenge, we propose a sc alable computational framework for p redicting g ene e xpression (ScPGE) from discrete candidate CREs (cCREs). ScPGE assembles DNA sequences, transcription factor (TF) binding scores, and epigenomic tracks from discrete cCREs into three-dimensional tensors, and then models the relationships between cCREs and genes by combining convolutional neural networks with transformers. Compared with current state-of-the-art models, ScPGE exhibits superior performance in predicting gene expression and yields higher accuracy in identifying active enhancer–gene interactions through attention mechanisms. By comprehensively analyzing ScPGE's predictions, we find a pattern in true positives (TPs) that the regulatory effect of cCREs on genes decreases with distance. Inspired by the pattern, we design two methods to enhance the ability to capture distal cCRE–gene interactions by incorporating chromatin loops into the ScPGE model. Furthermore, ScPGE accurately discovers some crucial TF motifs within prioritized cCREs and reveals the different regulatory types of these cCREs.",
+  "data_availability": "Code availabilityThe ScPGE algorithm was implemented in PyTorch. The source code is available at GitHub (https://github.com/turningpoint1988/ScPGE) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/turningpoint1988/ScPGE",
+      "platform": "GitHub",
+      "context": "Code availabilityThe ScPGE algorithm was implemented in PyTorch. The source code is available at GitHub (https://github.com/turningpoint1988/ScPGE) and as Supplemental Code."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12863192?pdf=render"
+}

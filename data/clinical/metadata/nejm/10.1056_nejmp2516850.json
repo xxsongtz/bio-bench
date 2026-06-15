@@ -1,0 +1,23 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Cardiovascular Risk Factors — Hypertension",
+  "doi": "10.1056/nejmp2516850",
+  "openalex_id": "https://openalex.org/W7161796731",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmp2516850",
+  "authors": [
+    "Holly Biola",
+    "S Khan",
+    "Donald Lloyd-Jones",
+    "Neha J. Pagidipati",
+    "Willie McDonald",
+    "Patrick G. O’Malley"
+  ],
+  "published": "2026-05-20",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

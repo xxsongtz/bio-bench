@@ -1,0 +1,37 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "A near telomere-to-telomere genome assembly of the Jinhua pig: enabling more accurate genetic research",
+  "doi": "10.1093/gigascience/giaf048",
+  "openalex_id": "https://openalex.org/W4410382963",
+  "pmcid": "PMC12080228",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf048",
+  "authors": [
+    "Caiyun Cao",
+    "Jian Miao",
+    "Qinqin Xie",
+    "Jiabao Sun",
+    "H. Cheng",
+    "Zhenyang Zhang",
+    "Fen Wu",
+    "Shuang Liu",
+    "Xiaowei Ye",
+    "Huanfa Gong",
+    "Zhe Zhang",
+    "Qishan Wang",
+    "Yuchun Pan",
+    "Zhen Wang"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Pigs are crucial sources of meat and protein, valuable animal models, and potential donors for xenotransplantation. However, the existing reference genome for pigs is incomplete, with thousands of segments and centromeres and telomeres missing, which limits our understanding of the important traits in these genomic regions. FINDINGS: We present a near-complete genome assembly for the Jinhua pig (JH-T2T) and provide a set of diploid Jinhua reference genomes, constructed using PacBio HiFi, ONT long reads, and Hi-C reads. This assembly includes all 18 autosomes and the X and Y sex chromosomes, with only 6 gaps. It features annotations of 46.90% repetitive sequences, 33 telomeres, 17 centromeres, and 23,924 high-confident genes. Compared to the Sscrofa11.1, JH-T2T closes nearly all gaps, extends sequences by 177 Mb, predicts more intact telomeres and centromeres, and gains 799 more genes and loses 114 genes. Moreover, it enhances the mapping rate for both Western and Chinese local pigs, outperforming Sscrofa11.1 as a reference genome. Additionally, this comprehensive genome assembly will facilitate large-scale variant detection. CONCLUSIONS: This study produced a near-gapless assembly of the pig genome and provides a set of haploid Jinhua reference genomes. Our findings represent a significant advance in pig genomics, providing a robust resource that enhances genetic research, breeding programs, and biomedical applications.",
+  "data_availability": "Data Availability StatementThe genomic and transcriptomic sequence data (genome assembly, ONT, PacBio HiFi, Illumina, Hi-C and Transcripts) generated in this study are available under the NCBI BioProject accession PRJNA1238047. The genotype datasets generated and/or analyzed during the current study are available at PHARP [29] and at NCBI under project PRJEB9922, PRJNA343658, PRJNA398176, PRJNA550237, PRJNA531381, PRJNA260763, PRJCA000169, PRJCA016012, PRJEB58030, PRJEB9115, PRJNA186497, PRJNA239399, PRJNA309108, PRJNA322309, PRJNA378496, PRJNA41185, PRJNA487172, PRJNA488327, PRJNA507853, PRJNA530874, PRJNA626370, PRJNA842867, PRJNA843521. The RNA-seq dataset are available at NCBI under BioProject accession number PRJNA311523. All additional supporting data are available in the GigaScience repository, GigaDB [74]. The scripts used to process our datasets have been upload in github [75].",
+  "datasets": [
+    {
+      "url": "https://github.com/CCyeah/JH-T2T",
+      "platform": "GitHub",
+      "context": "75. JH-T2T . GitHub. https://github.com/CCyeah/JH-T2T. Accessed 3 March 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12080228?pdf=render"
+}

@@ -1,0 +1,76 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Convergent evolution of complex structural variants drives therapy resistance in metastatic prostate cancer",
+  "doi": "10.1186/s13059-026-04074-2",
+  "openalex_id": "https://openalex.org/W7154489405",
+  "pmcid": "PMC13191960",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04074-2",
+  "authors": [
+    "Thaidy Moreno-Rodriguez",
+    "M ZHANG",
+    "Arian Lundberg",
+    "Raunak Shrestha",
+    "Martin Sjöström",
+    "Anupama Pasam",
+    "Joanna Chan",
+    "Lisa Devereux",
+    "Adam Foye",
+    "Xiaolin Zhu",
+    "Alana S. Weinstein",
+    "Anna S. Trigos",
+    "Alexander W. Wyatt",
+    "Joshi J. Alumkal",
+    "Eric J. Small",
+    "Rahul Aggarwal",
+    "Scott M. Dehm",
+    "Matthew L. Bootsma",
+    "Shuang G. Zhao",
+    "Mathieu Lupien",
+    "Felix Y. Feng",
+    "Shahneen Sandhu",
+    "David A. Quigley"
+  ],
+  "published": "2026-04-15",
+  "abstract": "BACKGROUND: Targeted therapy prolongs the lives of men with metastatic castration-resistant prostate cancer (mCRPC) but mCRPC is ultimately lethal. DNA copy gains that amplify the Androgen Receptor (AR) gene locus are a key driver of resistance to targeted therapy in mCRPC. Our group has recently shown that extra-chromosomal DNA (ecDNA) frequently drives this amplification. We hypothesized that ecDNA and other complex structural variants (cSVs) also affect other established drivers of therapy resistance in mCRPC and continue to evolve over time. To test this hypothesis, we reconstructed cSV profiles in 193 mCRPC tumors using whole genome and transcriptome sequencing, with matched Hi-C data for 77 tumors. RESULTS: We identify ecDNA in more than half of mCRPC biopsies and show it frequently amplifies driver genes such as AR and MYC and their non-coding enhancers. The presence of ecDNA is significantly associated with whole genome doubling, chromothripsis, and inactivating TP53 alterations. Deep sequencing analysis of 53 rapid autopsy samples shows cSVs amplifying AR can arise independently within distinct tumors in a single patient. Phylogenetic analysis of tumor evolution implicates this cSV as an early event during metastatic spread. Additionally, a paired analysis of mCRPC samples as patients developed resistance to AR pathway inhibitor (ARPI) therapy demonstrates cSVs evolve in response to ARPI and can be detected in both tumor tissue and circulating tumor DNA. CONCLUSIONS: We conclude that cSVs, particularly ecDNA, are a pervasive contributor to intra-patient heterogeneity in late-stage mCRPC and a key driver of targeted therapy resistance.",
+  "data_availability": "Data Availability StatementCode to reproduce figures and analysis is available at https://github.com/DavidQuigley/CASCADE_MCRPC [96], released under the MIT open source license. Raw data from the WCDT WGS, RNA, and Hi-C sequencing samples are available at dbGAP (accession number phs001648 [97]) and the European Genome-Phenome Archive (EGA) (accession numbers EGAS00001006649 [98], EGAD00001008487 [99], EGAS00001006604 [100]). The deep WGS from ctDNA from prostate cancer patients has been previously published11 under the accession code EGAS00001005783 [101] and is available under standard EGA controlled release. Raw data from the CASCADE cohort are available at EGA (accession EGAS00001007147 [102]). Additional data to reproduce analysis in this manuscript was deposited in Zenodo (zenodo.org) at 10.5281/zenodo.8347487 [103].",
+  "datasets": [
+    {
+      "url": "https://github.com/DavidQuigley/CASCADE_MCRPC",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode to reproduce figures and analysis is available at https://github.com/DavidQuigley/CASCADE_MCRPC [96], released under the MIT open source license. Raw data from the WCDT WGS, RNA, and Hi-C sequencing samples are available at dbGAP (accession number phs001648 [97]) and "
+    },
+    {
+      "url": "https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001648.v2.p1",
+      "platform": "dbGaP",
+      "context": "97.Quigley DA, et al. Genomic Hallmarks and Structural Variation in Metastatic Prostate Cancer. database of Genotypes and Phenotypes. 2018. https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001648.v2.p1."
+    },
+    {
+      "url": "https://ega-archive.org/studies/EGAS00001006649",
+      "platform": "EGA",
+      "context": "98.Lundberg A, et al. The genomic and epigenomic landscape of double-negative metastatic prostate cancer. 2023. https://ega-archive.org/studies/EGAS00001006649."
+    },
+    {
+      "url": "https://ega-archive.org/datasets/EGAD00001008487",
+      "platform": "EGA",
+      "context": "99.Lundberg A, et al. The genomic and epigenomic landscape of double-negative metastatic prostate cancer. European Genome Phenome Archive. 2023. https://ega-archive.org/datasets/EGAD00001008487."
+    },
+    {
+      "url": "https://ega-archive.org/studies/EGAS00001006604",
+      "platform": "EGA",
+      "context": "100.Zhao SG, et al. Integrated analyses highlight interactions between the three-dimensional genome and DNA, RNA and epigenomic alterations in metastatic prostate cancer. European Genome Phenome Archive. 2024. https://ega-archive.org/studies/EGAS00001006604."
+    },
+    {
+      "url": "https://ega-archive.org/studies/EGAS00001005783",
+      "platform": "EGA",
+      "context": "101.Herberts C, et al. Deep whole-genome ctDNA chronology of treatment-resistant prostate cancer. European Genome Phenome Archive. 2022. https://ega-archive.org/studies/EGAS00001005783."
+    },
+    {
+      "url": "https://ega-archive.org/studies/EGAS00001007147",
+      "platform": "EGA",
+      "context": "102.Moreno-Rodriguez T, et al. Convergent evolution of complex structural variants drives therapy resistance in metastatic prostate cancer. European Genome Phenome Archive. 2026. https://ega-archive.org/studies/EGAS00001007147."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13191960?pdf=render"
+}

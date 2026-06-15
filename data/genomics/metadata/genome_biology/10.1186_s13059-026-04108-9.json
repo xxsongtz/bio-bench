@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "ReSkmer: modeling repeats allows k-mer-based alignment-free methods to calculate population genomic distances",
+  "doi": "10.1186/s13059-026-04108-9",
+  "openalex_id": "https://openalex.org/W7162197711",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04108-9",
+  "authors": [
+    "Eduardo Charvel",
+    "I Thomas",
+    "Homère J. Alves Monteiro",
+    "Shahab Sarmashghi",
+    "Glenn Dunshea",
+    "Vineet Bafna",
+    "Siavash Mirarab"
+  ],
+  "published": "2026-05-23",
+  "abstract": "Understanding ecological change requires robust, inexpensive methods for monitoring populations. One approach is using low-coverage genome sequencing (genome skimming) to compute genetic diversity via assembly-free, alignment-free, k-mer-based methods to compute genomic distances from shotgun sequences using the intersection of k-mer sets. Skmer extended this approach to genome skims by modeling coverage and error. However, these methods ignore genome repetitiveness, hampering population genetic distance calculation. Here, we mathematically derive the expected intersection size between k-mers sampled from two repetitive genomes, accounting for repeats, coverage, and errors, leading to the method ReSkmer. Our experiments show highly accurate distances despite sampling highly repetitive genomes.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,26 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Cohort Profile Update: The Harmonised Cognitive Assessment Protocol sub-study of the Northern Ireland Cohort for the Longitudinal Study of Ageing (NICOLA-HCAP)",
+  "doi": "10.1093/ije/dyag029",
+  "openalex_id": "https://openalex.org/W7133955356",
+  "pmcid": "PMC13016766",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag029",
+  "authors": [
+    "Calum Marr",
+    "Leeanne O’Hara",
+    "Nicola Ward",
+    "Stanley Simoes",
+    "Michael McAlinden",
+    "Charlotte Sterling",
+    "Claire Potter",
+    "David R Weir",
+    "Bernadette McGuinness"
+  ],
+  "published": "2026-02-17",
+  "abstract": "",
+  "data_availability": "Data Availability StatementThe data underlying this article are available via the NICOLA Data Access Committee at https://www.qub.ac.uk/sites/NICOLA/ForResearchers/ and through public repositories including the Dementias Platform UK data portal (https://portal.dementiasplatform.uk/) and the Gateway to Global Aging Data platform (https://g2aging.org/home).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13016766?pdf=render"
+}

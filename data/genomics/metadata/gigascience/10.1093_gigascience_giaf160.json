@@ -1,0 +1,29 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Haplotype-resolved chromosome-level genome assemblies of four <i>Diamesa</i> species reveal the genetic basis of cold tolerance and high-altitude adaptations in arctic chironomids",
+  "doi": "10.1093/gigascience/giaf160",
+  "openalex_id": "https://openalex.org/W7116984829",
+  "pmcid": "PMC12908713",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf160",
+  "authors": [
+    "Sarah L F Martin",
+    "Renato La Torre",
+    "Bram Danneels",
+    "Ave Tooming-Klunderud",
+    "Morten Skage",
+    "Spyridon Kollias",
+    "Ole K. Tørresen",
+    "Mohsen Falahati Anbaran",
+    "Elisabeth Stur",
+    "Kjetill S Jakobsen",
+    "MD Martin",
+    "Torbjørn Ekrem"
+  ],
+  "published": "2025-12-19",
+  "abstract": "BACKGROUND: Arctic and alpine insects experience extreme environmental stressors, yet the genomic basis of their adaptation is poorly understood. Diamesa midges (Diptera: Chironomidae) are cold-adapted insects inhabiting glacial and high-altitude freshwater ecosystems, but no chromosome-level genomes have been available to date. FINDINGS: We present the first haplotype-resolved, chromosome-level genomes for four Diamesa species (Diamesa hyperborea, Diamesa lindrothi, Diamesa serratosioi, and Diamesa tonsa), assembled using PacBio HiFi sequencing and Hi-C scaffolding. The assemblies show high completeness and k-mer representation. Phylogenomic analyses place Diamesinae as sister to other Chironomidae except Podonominae, and comparisons suggest introgression between the distinct species D. hyperborea and D. tonsa. Comparative genomic analyses across 20 Diptera species identified significant gene family contractions in Diamesa related to oxygen transport and metabolism, consistent with adaptation to high-altitude, low-oxygen environments. Expansions were observed in histone-related and Toll-like receptor gene families, suggesting roles in chromatin remodeling and immune regulation under cold stress. A glucose dehydrogenase gene family was significantly expanded across all cold-adapted species studied, implicating it in cryoprotectant synthesis and oxidative stress mitigation. Diamesa exhibited the largest gene family contraction at any phylogenetic node, with limited overlap in expansions with other cold-adapted Diptera, indicating lineage-specific adaptation. CONCLUSIONS: Our findings support the hypothesis that genome size condensation and selective gene family changes underpin survival in cold environments. These new genome assemblies provide a valuable resource for studying adaptation, speciation, and conservation in cold-specialist insects. Future integration of gene expression and population genomics will further clarify the evolutionary resilience of Diamesa in a warming world.",
+  "data_availability": "Data Availability StatementThe raw sequencing data for the 4 Diamesa species are deposited in the European Nucleotide Archive under accession numbers PRJEB65317, PRJEB96507, PRJEB94282, PRJEB96362, and PRJEB96360. Assembled and annotated genomes, along with protein files, are available on Zenodo [95]. All additional supporting data can be accessed via the GigaScience repository, GigaDB [96].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12908713?pdf=render"
+}

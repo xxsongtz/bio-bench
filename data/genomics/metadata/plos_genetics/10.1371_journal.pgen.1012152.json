@@ -1,0 +1,25 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Why recombination hotspots?",
+  "doi": "10.1371/journal.pgen.1012152",
+  "openalex_id": "https://openalex.org/W7161736346",
+  "pmcid": "",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012152",
+  "authors": [
+    "Julien Joseph",
+    "Thomas Brazier",
+    "Marie Raynaud",
+    "Sylvain Glémin",
+    "Frédéric Baudat",
+    "Bernard de Massy",
+    "Nicolas Lartillot",
+    "Laurent Duret"
+  ],
+  "published": "2026-05-19",
+  "abstract": "Meiotic recombination is the process by which DNA is exchanged between parental chromosomes during the production of gametes in eukaryotes. This phenomenon has important implications for fertility, genetic diversity and genome stability. Intriguingly, not all regions of the genome are equally susceptible to recombine during meiosis. Instead, in many eukaryotes, recombination events are concentrated in short genomic segments called recombination hotspots. Since the first discovery of recombination hotspots, several theories have emerged to explain their existence. In this review, we discuss the relevance of these theories in regards of recent advances in characterizing the diversity and determinants of fine-scale recombination landscapes. Finally, we outline new research avenues for elucidating the evolutionary origins of recombination hotspots.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

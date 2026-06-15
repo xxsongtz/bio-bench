@@ -1,0 +1,21 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "The Rogan-Gladen estimator for outcome misclassification",
+  "doi": "10.1093/aje/kwag057",
+  "openalex_id": "https://openalex.org/W7143455624",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag057",
+  "authors": [
+    "Jessie K Edwards",
+    "Paul N Zivich",
+    "Bonnie E Shook-Sa",
+    "Stephen R Cole"
+  ],
+  "published": "2026-03-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

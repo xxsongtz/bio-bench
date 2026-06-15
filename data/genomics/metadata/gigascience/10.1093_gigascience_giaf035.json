@@ -1,0 +1,32 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Spatial integration of multi-omics data from serial sections using the novel Multi-Omics Imaging Integration Toolset",
+  "doi": "10.1093/gigascience/giaf035",
+  "openalex_id": "https://openalex.org/W4410360856",
+  "pmcid": "PMC12077394",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf035",
+  "authors": [
+    "Maximilian Wess",
+    "Maria Andersen",
+    "Elise Midtbust",
+    "Juan Carlos Cabellos Guillem",
+    "Trond Viset",
+    "Øystein Størkersen",
+    "Sebastian Krossa",
+    "Morten Beck Rye",
+    "May‐Britt Tessem"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Truly understanding the cancer biology of heterogeneous tumors in precision medicine requires capturing the complexities of multiple omics levels and the spatial heterogeneity of cancer tissue. Techniques like mass spectrometry imaging (MSI) and spatial transcriptomics (ST) achieve this by spatially detecting metabolites and RNA but are often applied to serial sections. To fully leverage the advantage of such multi-omics data, the individual measurements need to be integrated into 1 dataset. RESULTS: We present the Multi-Omics Imaging Integration Toolset (MIIT), a Python framework for integrating spatially resolved multi-omics data. A key component of MIIT's integration is the registration of serial sections for which we developed a nonrigid registration algorithm, GreedyFHist. We validated GreedyFHist on 244 images from fresh-frozen serial sections, achieving state-of-the-art performance. As a proof of concept, we used MIIT to integrate ST and MSI data from prostate tissue samples and assessed the correlation of a gene signature for citrate-spermine secretion derived from ST with metabolic measurements from MSI. CONCLUSION: MIIT is a highly accurate, customizable, open-source framework for integrating spatial omics technologies performed on different serial sections.",
+  "data_availability": "Data Availability StatementA reduced and anonymized exemplary test dataset for exploring the use and functionality of MIIT can be found on Zenodo [66]. The full data utilized and analyzed in this study include sensitive information, and their management must comply with the General Data Protection Regulation (GDPR), Norwegian law, and specific patient consent and ethical approval. Consequently, the data are legally subjected to restricted access. Raw and processed transcriptomics data have been deposited at Federated European Genome-Phenome Archive (FEGA) Norway and are findable on the EGA portal (ega-archive.org) under the study ID EGAS50000000413. The spatial transcriptomics is deposited with the accession number EGAD50000000603. Data access can be requested through the EGA portal, where any data request will be processed through a data access committee at NTNU. Mass spectrometry data, stained images, and tissue annotations are not externally archived as there is currently no suitable public data repository that allows storage of these data that meets the data-sharing criteria postulated by the study’s ethical approval, patient consent, GDPR, and Norwegian law. Mass spectrometry data, stained images, and tissue annotations can be requested via email to maria.k.andersen@ntnu.no and may-britt.tessem@ntnu.no. For both archived and nonarchived data, access will only be granted after the following steps have been achieved: (i) The data requester and the intended use of the data must comply with GDPR regulation, Norwegian law, and the specific patient consent; (ii) data sharing with the specific data requester must be approved by the regional ethical committee (REC) in Norway; (iii) the Data Protection Impact Assessment (DPIA) may require revision; and (iv) there must be a signed data transfer agreement between the institution of the data requester and NTNU. Depending on the intended use of the data, the data requester can also be required to establish a collaboration agreement with NTNU before data sharing.",
+  "datasets": [
+    {
+      "url": "https://ega-archive.org",
+      "platform": "EGA",
+      "context": "Data Availability StatementA reduced and anonymized exemplary test dataset for exploring the use and functionality of MIIT can be found on Zenodo [66]. The full data utilized and analyzed in this study include sensitive information, and their management must comply with the General Data Protection R"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12077394?pdf=render"
+}

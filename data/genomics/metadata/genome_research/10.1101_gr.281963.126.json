@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Erratum: Expanded methylome and quantitative trait loci detection by long-read profiling of personal DNA",
+  "doi": "10.1101/gr.281963.126",
+  "openalex_id": "https://openalex.org/W7133209437",
+  "pmcid": "PMC12951944",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281963.126",
+  "authors": [
+    "Cristian Alexandru Groza",
+    "Bing Ge",
+    "Warren A. Cheung",
+    "Tomi Pastinen",
+    "Guillaume Bourque"
+  ],
+  "published": "2026-03-01",
+  "abstract": "Owing to production errors, the panel label of Figure 1E was missing and the hyphen in SV-CpG was incorrectly rendered as a square;",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12951944?pdf=render"
+}

@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "LINE1 RNA demethylation sensitizes cancer cells to PARPi through global chromatin remodeling",
+  "doi": "10.1186/s13059-026-04102-1",
+  "openalex_id": "https://openalex.org/W7160606186",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04102-1",
+  "authors": [
+    "Zihong Kang",
+    "Ruimeng Li",
+    "Lei Xu",
+    "Yunfan Xiang",
+    "Yuhang Qiu",
+    "Yue Zhou",
+    "Lei Wang",
+    "Xuerui Yang",
+    "Jun Liu"
+  ],
+  "published": "2026-05-08",
+  "abstract": "BACKGROUND: Repression of DNA damage repair by PARP inhibitors (PARPi) has shown great efficacy in cancer treatment. However, therapy resistance remains a significant clinical challenge. RESULTS: A on L1 RNAs increases H3K9me3 levels, leading to reduced chromatin accessibility. This, in turn, inhibits DNA end resection at damage sites and prevents PARP1 dissociation, ultimately impairing homologous recombination repair and enhancing tumor sensitivity to PARPi. CONCLUSIONS: A that governs the DNA damage repair response, providing a potential strategy of targeting METTL3 in combination with PARPi for cancer therapy.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

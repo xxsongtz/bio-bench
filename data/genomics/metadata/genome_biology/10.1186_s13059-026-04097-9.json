@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "EvoRMD: integrating biological context and evolutionary RNA language models for interpretable prediction of RNA modifications",
+  "doi": "10.1186/s13059-026-04097-9",
+  "openalex_id": "https://openalex.org/W7159965236",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04097-9",
+  "authors": [
+    "B Wang",
+    "Hailong Zhang",
+    "Taoyong Cui",
+    "Xiaoyu Wang",
+    "Jiangning Song",
+    "Hao Xu"
+  ],
+  "published": "2026-05-02",
+  "abstract": "RNA modifications regulate post transcriptional gene expression, yet most computational methods model each modification independently and overlook competition among modification types at a single site. We present EvoRMD, a biologically contextualized and interpretable framework for RNA modification prediction. EvoRMD combines RNA language model embeddings with structured metadata, including species, organ, cell type, and subcellular localization, and uses attention to identify informative sequence positions. A shared multiclass classifier produces context conditioned predictions across 11 modification types. EvoRMD achieves strong performance and provides interpretable insights through attention patterns and motif analyses, supporting biologically grounded prioritization of candidate RNA modifications.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,18 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "Statin therapy increased risk for 4 of 66 adverse outcomes listed in product labels compared with placebo at a median 4.5 y",
+  "doi": "10.7326/annals-26-01782-jc",
+  "openalex_id": "https://openalex.org/W7163030824",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01782-jc",
+  "authors": [
+    "Michael Tanner"
+  ],
+  "published": "2026-06-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP: [Formula: see text] Cardiology: [Formula: see text] Endocrinology: [Formula: see text] Public Health: [Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,32 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Human SRD5A1 as a case of gene expression indel-resistance in triple-coding region",
+  "doi": "10.1186/s13059-026-04106-x",
+  "openalex_id": "https://openalex.org/W7161558095",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04106-x",
+  "authors": [
+    "Martina M. Yordanova",
+    "Jack A. S. Tierney",
+    "Kyle A. Meiklejohn",
+    "Conor Slattery",
+    "Michał Świrski",
+    "Mirriam Baranova-Gurvich",
+    "Manon Engels",
+    "Oscar Ting",
+    "Ananth Prakash",
+    "Håkon Tjeldnes",
+    "Jonathan M. Mudge",
+    "Gary Loughran",
+    "Juan Antonio Vizcaíno",
+    "Dmitry E. Andreev",
+    "Pavel V. Baranov"
+  ],
+  "published": "2026-05-18",
+  "abstract": "BACKGROUND: Nucleotide sequence can be translated in three reading frames producing distinct protein products. Many examples of RNA translation in two reading frames (dual coding) have been identified so far. RESULTS: We report translation of mRNA transcripts derived from SRD5A1 locus in all three reading frames that result in the synthesis of long polypeptides. This occurs due to initiation at three nearby AUG codons occurring in all three reading frames. Only one of the three proteoforms contains the conserved catalytical domain of SRD5A1 produced either from the second or the third AUG codon depending on the transcript. Paradoxically, ribosome profiling data and expression reporters indicate that the most efficient translation would produce catalytically inactive polypeptide. While phylogenetic analysis suggests that the long triple decoding region is specific to primates, occurrence of nearby AUGs in all three reading frames is ancestral to placental mammals. This suggests that their evolutionary significance belongs to regulation of translation rather than biological role of their products. By analysing multiple publicly available ribosome profiling data and with gene expression assays carried out in different cellular environments, we show that relative expression of these proteoforms is mutually dependent and varies across environments supporting this conjecture. We show that a remarkable feature of triple decoding is its resistance to frameshift causing variants with apparent implications to clinical interpretation of genomic sequence variants. CONCLUSIONS: We argue for the importance of identification, characterisation and annotation of productive RNA translation irrespective of the presumed biological roles of its products.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

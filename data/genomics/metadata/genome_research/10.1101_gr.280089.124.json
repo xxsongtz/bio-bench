@@ -1,0 +1,33 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Degrees of convergent evolution in rodent adaptations to arid environments",
+  "doi": "10.1101/gr.280089.124",
+  "openalex_id": "https://openalex.org/W7125426350",
+  "pmcid": "PMC12951959",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280089.124",
+  "authors": [
+    "Domitille Chalopin",
+    "Carine Rey",
+    "Jérémy Ganofsky",
+    "Juliana Blin",
+    "Pascale Chevret",
+    "Marion Mouginot",
+    "Laurent Guéguen",
+    "Bastien Boussau",
+    "Sophie Pantalacci",
+    "Marie Sémon"
+  ],
+  "published": "2026-01-21",
+  "abstract": "Species adapting to a similar lifestyle may undergo convergent changes in organ structure and cellular function, themselves relying or not on these convergent genetic changes. The extent of genomic convergence is thus debated and may further depend on the interplay between temporal factors, such as species relatedness or the age of the transition. Rodents have repeatedly adapted to life in arid conditions, notably with altered renal morphology and physiology. By analyzing kidney transcriptomes from 33 species, we find convergence at all examined biological levels, from the whole kidney transcriptome down to the coding sequences and expression level of individual genes. Transcriptome-level signatures reflect convergent changes in cell proportions, suggesting convergent structural adaptations of the kidney. A large proportion of genes shows convergent substitutions, but those happened in small subsets of species, showing that there are multiple genetic paths repeatedly taken in a mosaic manner. A similar mosaic signal of convergence is found comparing gene expression in species spanning the Rodentia order, but convergence is more widely shared at the lower level of the Murinae family. Therefore, we test more directly the influence of temporal factors. We observe more convergent changes when we select species independently adapted from more closely than more distantly related ancestors and when we select older transitions rather than recent transitions. Our study shows that there are many different, yet repeatedly selected, ways to adapt to aridity and that the degree of convergent evolution increases with both the age of the transitions and species relatedness.",
+  "data_availability": "Data accessAll raw sequencing data generated in this study have been submitted to the European Nucleotide Archive (ENA; https://www.ebi.ac.uk/ena/browser/) under accession number PRJEB54931. Previously published cDNA libraries and expression raw data are listed with accession numbers in Supplemental Table S3. All codes are available in a GitLab repository (https://gitbio.ens-lyon.fr/LBMC/cigogne/convergent_aridity_2024) and in the Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/ena/browser/",
+      "platform": "ENA",
+      "context": "Data accessAll raw sequencing data generated in this study have been submitted to the European Nucleotide Archive (ENA; https://www.ebi.ac.uk/ena/browser/) under accession number PRJEB54931. Previously published cDNA libraries and expression raw data are listed with accession numbers in Supplemental"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951959?pdf=render"
+}

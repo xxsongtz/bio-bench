@@ -1,0 +1,33 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Socioeconomic inequalities in life expectancy within and between native-born and foreign-born populations: a comparative study of 10 European countries",
+  "doi": "10.1093/ije/dyag045",
+  "openalex_id": "https://openalex.org/W7138856618",
+  "pmcid": "PMC13089551",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag045",
+  "authors": [
+    "Su Yeon Jang",
+    "Frank van Lenthe",
+    "Mikko Myrskyla",
+    "Anna Oksuzyan",
+    "Silvia Loi",
+    "Matthias Bopp",
+    "Henrik Brønnum-Hansen",
+    "Patrick Deboosere",
+    "Ramune Kalediene",
+    "Mall Leinsalu",
+    "Pekka Martikainen",
+    "Olof Östergren",
+    "Sophie Psihoda",
+    "Enrique Regidor",
+    "Nicolàs Zengarini",
+    "Wilma Nusselder"
+  ],
+  "published": "2026-03-14",
+  "abstract": "BACKGROUND: Foreign-born residents in high-income countries often outlive the native-born population, but it remains unclear how this advantage varies across countries and socioeconomic groups. We aimed to assess socioeconomic inequalities in the life expectancy advantage of foreign-born populations across 10 European countries. METHODS: Using national population registers and census, we collected data on mortality by country of birth and educational attainment in 10 European countries from 2010 to 2019. Based on these data, we estimated partial life expectancy between ages 35 and 80 years for native-born and foreign-born populations in each country, both overall and by education. We then decomposed the overall gap between native- and foreign-born populations into differences in education-specific mortality and the educational composition of the population. RESULTS: Foreign-born populations had higher partial life expectancies than native-born populations in all countries except Sweden and Estonia, especially among individuals with low-level education. Decomposition analyses revealed that the overall longevity advantage of foreign-born populations was largely attributable to their lower mortality in less-educated groups. However, in most countries-except Estonia, Lithuania, and Spain-the overrepresentation of less-educated individuals among the foreign-born partially cancelled out these advantages. CONCLUSIONS: The longevity advantages among foreign-born populations in European countries may reflect socioeconomic barriers that concentrate relatively healthy, resource-rich immigrants into lower socioeconomic groups. Improving how societies recognize and use the skills and resources of foreign-born populations can help reduce these barriers, benefiting their longevity outcomes and contributing to more inclusive societies.",
+  "data_availability": "Data Availability StatementDue to data protection regulations of the national register-holders providing the data, we are not allowed to make the data available to third parties.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13089551?pdf=render"
+}

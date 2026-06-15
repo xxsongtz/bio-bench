@@ -1,0 +1,19 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Building genomic data structures from compressed representations using prefix-free parsing",
+  "doi": "10.1101/gr.281245.125",
+  "openalex_id": "https://openalex.org/W7161259503",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281245.125",
+  "authors": [
+    "Rahul Varki",
+    "Christina Boucher"
+  ],
+  "published": "2026-05-15",
+  "abstract": "Advances in high-throughput sequencing have lowered the cost and complexity of genome sequencing, making it possible for the first time to assemble large pangenomic data sets for many species. These data sets, comprising thousands of individuals, already span from hundreds of gigabytes to petabytes, far exceeding the memory capacity of most machines, and are expected to continue growing in scale over time. Already, many traditional bioinformatics tools fail on inputs at this scale because they cannot construct their necessary data structures within memory limits. There is a growing need for methods that can construct these structures directly from compressed representations. Prefix-free parsing (PFP) addresses this challenge. PFP serves as a preprocessing step that compresses sufficiently repetitive text, yet still permits building important data structures for the original data set from its compressed output. This survey offers an overview of PFP, covering its core principles, the primary data structures it enables, current applications, and future research directions.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,30 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Comparative centromere genomics reveals evolutionary divergence in Solanaceae genomes",
+  "doi": "10.1186/s13059-026-04028-8",
+  "openalex_id": "https://openalex.org/W7134943958",
+  "pmcid": "PMC13097598",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04028-8",
+  "authors": [
+    "Penglong Wan",
+    "Ming Hu",
+    "Hongyu Jin",
+    "Shuyuan Tang",
+    "Min Zhong",
+    "Jiaowen Cheng",
+    "Zhangsheng Zhu",
+    "Bihao Cao",
+    "Guoju Chen",
+    "Changming Chen",
+    "Chengjie Chen",
+    "Jianwen Song",
+    "Yi Liao"
+  ],
+  "published": "2026-03-11",
+  "abstract": "BACKGROUND: Centromeres are chromosomal loci epigenetically specified by the histone variant CENH3, where kinetochores assemble to ensure accurate chromosome segregation during cell division. Their repetitive and rapidly evolving DNA has long impeded large-scale characterization. Advances in long-read sequencing now enable complete genome assemblies across species and within populations, providing opportunities to investigate how centromeres evolve and diversify over timescales from thousands to millions of years. RESULTS: Here, we generate near-telomere-to-telomere genome assemblies for eggplant, African eggplant, and wild pepper. Using CENH3 ChIP-seq, we delineate functional centromeric chromatin in these assemblies and in the cultivated pepper 'CA59', tomato 'Heinz 1706', and a wild tomato accession. These genomes harbor satellite-free centromeres across all chromosomes except chromosome 3 in tomato and its wild progenitor. Instead, centromeres are primarily composed of Ty3/Gypsy LTR retrotransposons, whose clade composition, abundance, recent activity, and spatial distribution differ among species. Centromere size scales with genome size in Solanaceae crops. Comparisons of closely related genomes reveal frequent centromere positional shifts driven by pericentromeric inversions and centromere repositioning. Synteny decays more rapidly around centromeres, consistent with elevated breakage within CENH3-binding regions. Finally, centromere haplotypes vary within species, exemplified by multiple haplotypes on four African eggplant chromosomes. CONCLUSIONS: These findings highlight the remarkable evolutionary dynamics and within-species variation of centromeres in Solanaceae crops, revealing distinct species-specific organizational patterns. This study positions Solanaceae as a promising model for comparative analyses of plant centromere evolution and provides a foundation for future research exploring how centromere variation contributes to phenotypic diversity.",
+  "data_availability": "Supplementary Information Additional file 1: Tables S1-S12. Table S1. Summary of sequencing data generated in this study. Table S2. Summary statistics and quality metrics for the new genome assemblies. Table S3. Summary of repeat and gene annotation. Table S4. Genomic coordinates of CENH3 ChIP–seq–defined functional centromeric regions across Solanaceae genomes. Table S5. Numbers of synteny breakpoints identified from three genome datasets relative to the tomato reference ‘SL5’. Table S6. Enrichment of synteny breakpoints in centromeric and pericentromeric regions relative to the genome-wide background. Table S7. Sequence composition within functional centromeric regions across the analyzed Solanaceae genomes. Table S8. Classification and summary of intact LTR-retrotransposonsacross the analyzed Solanaceae genomes. Table S9. Functional annotation of genes in functional centromeric regions. Table S10. Mapping quality of CENH3 ChIP-seq reads. Table S11. Sources and accession IDs of CENH3 protein sequences from 12 plant species. Table S12. Primers used for FISH probe preparation.Additional file 2: Figs. S1-S22. Fig. S1: CENH3 ChIP–seq mapping profile of African eggplant. Fig. S2: CENH3 ChIP-seq mapping profile of eggplant. Fig. S3: CENH3 ChIP-seq mapping profile of wild pepper. Fig. S4: CENH3 ChIP-seq mapping profile of pepper. Fig. S5: CENH3 ChIP-seq mapping profile of wild tomato. Fig. S6: CENH3 ChIP–seq mapping profile of tomato. Fig. S7: Synteny maps of chromosomes Chr01–Chr06 among wild pepper ‘Chiltepin 12’, cultivated pepper ‘CA59’, and the T2T assembly ‘G1-36,576’. Fig. S8: Comparison of CENH3-binding profiles between two pepper accessions. Fig. S9: Comparison of CENH3 ChIP–seq mapping profiles in eggplantbetween two divergent accessions. Fig. S10: Comparison of CENH3 ChIP–seq mapping profiles in tomatobetween two divergent accessions. Fig. S11: CENH3 ChIP-seq mapping profile of tobacco. Fig. S12: Genome-wide synteny and CENH3 ChIP–seq mapping profiles between African eggplantand eggplant. Fig. S13: Examples of synteny breakpoint verification using Hi-C contact maps. Fig. S14: Alignment of synteny blocks from 28 distantly related Solanum species relative to tomato. Fig. S15: Conservation of syntenic sequence and distribution of synteny breaks along chromosomes inferred from alignments between tomato ‘SL5’ and three genome sets spanning different divergence levels. Fig. S16: Enrichment analysis of synteny breaks around CENH3-binding regions. Fig. S17: Sequence composition of the functional centromeric regions across eight Solanaceae genomes. Fig. S18: Pairwise sequence similarity between the 6-Mb pericentromeric regions of tomatoand wild tomato Solanum pimpinellifolium. Fig. S19: Distribution of large arrays of 211-bp satellite repeats in the tomato genome. Fig. S20: Relationship between coding-gene expression and CENH3-binding intensity. Fig. S21: Pairwise sequence similarity around the functional centromeres of African eggplant. Fig. S22: Centromere diversity across seven African eggplant accessions.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13097598?pdf=render"
+}

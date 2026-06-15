@@ -1,0 +1,27 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "SVScope improves somatic structural variations detection via graph-genome optimization",
+  "doi": "10.1186/s13059-026-04076-0",
+  "openalex_id": "https://openalex.org/W7155185212",
+  "pmcid": "PMC13238139",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04076-0",
+  "authors": [
+    "Kailing Tu",
+    "Qilin Zhang",
+    "Yang Li",
+    "Yucong Li",
+    "Lanfang Yuan",
+    "Jing Wang",
+    "Jie Tang",
+    "Lin Xia",
+    "Wei Huang",
+    "Dan Xie"
+  ],
+  "published": "2026-04-23",
+  "abstract": "Somatic structural variations (SVs) are critical in cancer genomes, yet their detection from long-read sequencing remains challenging due to alignment errors in repetitive regions. We develop SVScope, leveraging full-length reads and local graph-genome optimization with a random forest strategy to improve somatic SV calling. We also provide ScopeVIZ, a companion pipeline for visualizing read clustering at breakpoints. Across seven benchmark cell lines sequenced with ONT and PacBio platforms, as well as simulated datasets, SVScope consistently outperforms state-of-the-art methods, achieving up to 23.64% improvement in F1-score. Using SVScope, we validate 32 somatic SVs, expanding the ground-truth dataset by 47.06%.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13238139?pdf=render"
+}

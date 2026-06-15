@@ -1,0 +1,30 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "MIRAGE: A Bayesian statistical method for gene-level rare-variant analysis incorporating functional annotations",
+  "doi": "10.1016/j.ajhg.2025.11.013",
+  "openalex_id": "https://openalex.org/W4417505662",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.11.013",
+  "authors": [
+    "Shengtong Han",
+    "Xiaotong Sun",
+    "Laura Sloofman",
+    "F. Kyle Satterstrom",
+    "Xizhi Xu",
+    "Lifan Liang",
+    "Nicholas Knoblauch",
+    "Wenhui Sheng",
+    "Siming Zhao",
+    "Tan-Hoang Nguyen",
+    "Gao Wang",
+    "Joseph Buxbaum",
+    "Xin He"
+  ],
+  "published": "2025-12-19",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,28 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Breaking the cold chain: solutions for room temperature preservation of mosquitoes leading to high quality reference genomes",
+  "doi": "10.1093/gigascience/giag061",
+  "openalex_id": "https://openalex.org/W4412054107",
+  "pmcid": "PMC13221836",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag061",
+  "authors": [
+    "Fiona Teltscher",
+    "Petra Korlević",
+    "Edel Sheerin",
+    "Alex Makunin",
+    "Mara Lawniczak"
+  ],
+  "published": "2025-07-05",
+  "abstract": "BACKGROUND: The Earth BioGenome Project (EBP) is a global endeavour to produce reference genomes for all described eukaryotic species. The majority of described species are arthropods, which tend to be small and require taxonomic expertise to identify at species level. Therefore, the ability to collect and preserve specimens in a suitable way for long read and Hi-C data generation using very simple approaches with minimal infrastructure will be important in scaling up reference genome generation. Field collections requiring dry ice or dry shippers can be logistically challenging to arrange, are notoriously expensive, and DNA degrades rapidly if ultra-cold temperature is not maintained, which is devastating given how expensive and time consuming fieldwork can be. FINDINGS: Using Anopheles mosquitoes as an insect representative, we evaluate how well different preservation liquids protect high molecular weight DNA, RNA, and nuclei for Hi-C at room temperature when mosquitoes are held intact versus slightly squished. We find that squished samples stored in 100% ethanol and Allprotect held at room temperature for 1 week result in excellent preservation of both high molecular weight DNA and nuclei for Hi-C. Other tested buffers, including RNAlater, EDTA at several pHs, and dimethyl sulfoxide EDTA salt solution (DESS), performed satisfactorily for long read data generation and RNA retrieval, but less ideally for Hi-C, which may have bigger negative impacts when aiming to generate data for organisms with larger genomes. CONCLUSIONS: We present multiple viable options for room temperature collection and/or shipment for arthropod samples, with direct suggestions for shipment and storage of mosquitoes and similarly sized specimens. Further exploration across a broader range of species will hopefully enable cheaper and more widely available reference genome generation globally.",
+  "data_availability": "Data Availability StatementRaw sequencing data are available in ENA study PRJEB98990. All additional Supplementary material are available in the GigaScience repository, GigaDB [27].",
+  "datasets": [
+    {
+      "url": "https://gigadb.org/dataset/102799/",
+      "platform": "GigaDB",
+      "context": "27. Teltscher F, Korlević P, Sheerin E et al. Supporting data for “breaking the cold chain: solutions for room temperature preservation of mosquitoes leading to high quality reference genomes”. GigaScience database. https://gigadb.org/dataset/102799/. Accessed 20 May 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13221836?pdf=render"
+}

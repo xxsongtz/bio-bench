@@ -1,0 +1,31 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "ZmSKIP enhances drought tolerance by reducing stomatal aperture in maize",
+  "doi": "10.1371/journal.pgen.1012077",
+  "openalex_id": "https://openalex.org/W7154046098",
+  "pmcid": "PMC13075797",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012077",
+  "authors": [
+    "Yao Wang",
+    "Yujiao Zhou",
+    "Qimeng Li",
+    "Yanyan Zhang",
+    "Yang Li",
+    "Qiao Zhou",
+    "Wen Xu",
+    "Tianhong Liu",
+    "Yaxi Liu",
+    "Fengkai Wu",
+    "Guangchao Sun",
+    "Wei Guo",
+    "Yanli Lu",
+    "Jie Xu"
+  ],
+  "published": "2026-04-13",
+  "abstract": "SKI-INTERACTING PROTEINS (SKIPs), primarily known as splicing factors, control gene expression at the post-transcriptional level in stress responses in plants. However, little is known about SKIPs in regulating plant drought stress at the transcriptional level, particularly in maize (Zea mays L.). Here, we discover that ZmSKIP enhances drought tolerance in maize. ZmSKIP transgenic plants were generated to study how ZmSKIP positively regulates drought tolerance. Overexpression of ZmSKIP promoted stomatal closure and reduced water loss, whereas the opposite effect was observed in skip-aa mutants. ZmSKIP directly binds to the \"TAATA\" motif in the promoter of B-cell lymphoma 2-associated athanogene 8 (ZmBAG8). bag8 mutants exhibit the decreased water loss and reduced stomatal aperture phenotype under drought stress. Additionally, ZmSKIP can be recruited by ZmBAG8 in stress granules (SGs) to decrease its protein abundance in the nucleus. Increased ZmBAG8 expression leads to larger stomatal aperture and normal plant growth. Under drought stress, the interaction between ZmSKIP and ZmBAG8 was abolished, while ZmSnRK2.3 phosphorylates ZmSKIP at Ser236 and Ser244 to enhances drought tolerance by strengthening the ability of ZmSKIP to suppress ZmBAG8 expression. Thus, our findings demonstrate that ZmSnRK2.3-mediated phosphorylation of ZmSKIP reduces ZmBAG8 expression and stomatal aperture, thereby enhancing drought tolerance in maize.",
+  "data_availability": "Supporting informationS1 FigCharacterization of the expression pattern and the relationship between ZmSKIP and drought tolerance in maize.(TIFF)S2 FigPhenotypic analysis of ZmSKIP transgenic maize at the seedling stage.(TIF)S3 FigPlant hormone response to ZmSKIP and reactive oxygen species staining in ZmSKIP transgenic maize.(TIF)S4 FigRNA-seq analysis of the differentially expressed genes (DEGs) in the coleoptile of ZmSKIP-OE transgenic maize.(TIF)S5 FigCharacterization of the expression pattern and its relationship with ZmBAG8 drought tolerance in maize.(TIF)S6 FigCharacterization of ZmSKIP protein.(TIF)S7 FigCharacterization of the expression pattern in ZmSnRK2.3 in response to drought.(TIF)S8 FigAnalysis of the subcellular localization of ZmBAG8 and mutated ZmSKIP proteins.(TIF)S1 DataThe water loss rate of 98 inbred lines in maize.(XLS)S2 DataThe stomatal aperture of ZmSKIP transgenic plants.(XLS)S3 DataThe yield of ZmSKIP transgenic plants.(XLS)S4 DataDifferentially expressed genes (DEGs) in the maize coleoptile libraries were identified using RNA-seq analysis (ZmSKIP OE2 vs. WT).(XLS)S5 DataThe stomatal aperture of bag8 mutant plants.(XLS)S6 DataProteins identified by yeast two-hybrid library analysis using ZmSKIP protein.(XLS)S7 DataThe BiFC images included in Fig 5c.(RAR)S8 DataProteins identified in ZmSKIP-OE transgenic maize by Co-IP analysis using anti-FLAG antibody.(XLS)S9 DataThe BiFC images in Fig 6b of ZmSKIP-nGFP + PAB2-cGFP group.(RAR)S10 DataThe BiFC images in Fig 6b of nGFP + cGFP group.(RAR)S11 DataThe BiFC images in Fig 6b of ZmSKIP-nGFP + ZmBAG8-cGFP water-stressed group.(RAR)S12 DataThe BiFC images in Fig 6b of ZmSKIPS236DS244D-nGFP + ZmBAG8-cGFP group.(RAR)S13 DataThe BiFC images in Fig 6b of ZmSKIP-nGFP + ZmBAG8-cGFP well-watered group.(RAR)S14 DataThe BiFC images included in Fig 6c.(RAR)S15 DataPrimers and probes used in the experiments.(XLS)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13075797?pdf=render"
+}

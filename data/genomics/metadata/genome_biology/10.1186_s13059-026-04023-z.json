@@ -1,0 +1,30 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "IFDlong: a model-based isoform and fusion detector for accurate annotation and quantification of long-read RNA-seq data",
+  "doi": "10.1186/s13059-026-04023-z",
+  "openalex_id": "https://openalex.org/W7139044765",
+  "pmcid": "PMC13113378",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04023-z",
+  "authors": [
+    "Wenjia Wang",
+    "Jia-Jun Liu",
+    "Yuzhen Li",
+    "Sungjin Ko",
+    "Ning Feng",
+    "Manling Zhang",
+    "Qingqi Lin",
+    "Mengying Xia",
+    "Yan P. Yu",
+    "Jian-Hua Luo",
+    "Pedro L. Baldoni",
+    "George C. Tseng",
+    "Silvia Liu"
+  ],
+  "published": "2026-03-18",
+  "abstract": "Long-read transcriptome sequencing (long-RNA-seq) revolutionizes transcriptome research by enabling full-length transcript analysis for comprehensive exploration of isoform diversity. We developed IFDlong, a probabilistic framework and software suite for detecting isoform and fusion transcripts from bulk or single-cell long-RNA-seq data. IFDlong annotates each long read, identifies novel isoforms, quantifies expression via an expectation-maximization algorithm, and profiles fusion transcripts. In large-scale simulation and real data analyses, IFDlong outperforms existing tools and demonstrated high accuracy and robustness across multiple in-house and public datasets, including healthy tissues, cell lines, and different diseases.",
+  "data_availability": "Supplementary Information Additional file 1: Supplementary tables. Tables S1 to S12.Additional file 2: Supplementary figures. Figs. S1 to S28.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13113378?pdf=render"
+}

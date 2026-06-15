@@ -1,0 +1,30 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Allelic structural variation at the NLR25-1 locus enhances defense against Pseudomonas syringae in kiwifruit",
+  "doi": "10.1186/s13059-026-04068-0",
+  "openalex_id": "https://openalex.org/W7152701503",
+  "pmcid": "PMC13173888",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04068-0",
+  "authors": [
+    "Ying Wu",
+    "Yingzhen Wang",
+    "Yunzhi Lin",
+    "Meng Zhao",
+    "Yuyu Huo",
+    "Tao Zhang",
+    "Hongtao Wang",
+    "Yanyan Zhu",
+    "Lihuan Wang",
+    "Pengpeng Zheng",
+    "Junyang Yue",
+    "Songhu Wang",
+    "Ying Liu"
+  ],
+  "published": "2026-04-09",
+  "abstract": "BACKGROUND: Canker disease caused by Pseudomonas syringae pv. actinidiae (Psa) poses a major threat to cultivated kiwifruit, and utilization of wild relatives are key to improve resistance. However, comprehensive comparative genomic analyses between cultivated kiwifruit and their wild relatives with enhanced resistance to Psa remain limited. RESULTS: Here we generate chromosome-scale genome assemblies for eleven wild Actinidia eriantha accessions and one interspecific hybrid between Actinidia eriantha and cultivated Actinidia chinensis var. chinensis. Integrating these with twelve previously released genomes including three Actinidia eriantha and nine Actinidia chinensis var. chinensis, we construct a reference-unbiased graph-based pangenome. These datasets reveal extensive genomic variation, including 31,790,044 SNPs, 13,512,079 InDels and 623,478 structural variations, and provide a landscape of structural variations within and between the two species. Leveraging these datasets, we identify a wild allele showing allele-specific expression, AeNLR25-1, which enhances Psa resistance in cultivated kiwifruit. Genetic and molecular analyses demonstrate that a transposable element-induced structural variation in the AeNLR25-1 promoter introduces a species-specific WRKY binding site, conferring enhanced defense against Psa. CONCLUSIONS: Pangenome across cultivated species and wild relatives provides a theoretical framework for accelerating kiwifruit genetic improvement through pangenome-enabled identification of favorable wild alleles.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13173888?pdf=render"
+}

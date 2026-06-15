@@ -1,0 +1,29 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Author Correction: Challenges and future directions for Mendelian randomization",
+  "doi": "10.1038/s41588-026-02609-8",
+  "openalex_id": "https://openalex.org/W7156589306",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02609-8",
+  "authors": [
+    "Eleanor Sanderson",
+    "Michael G. Levin",
+    "Venexia Walker",
+    "Shuai Yuan",
+    "Isabella Badini",
+    "Julia Dolce",
+    "Karina J. Mahida",
+    "Ju-Woo Nho",
+    "Jean-Baptiste Pingault",
+    "Scott M. Damrauer",
+    "Gibran Hemani",
+    "Neil M. Davies"
+  ],
+  "published": "2026-04-28",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

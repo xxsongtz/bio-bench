@@ -1,0 +1,35 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Patterns of aDNA damage through time and environments—lessons from herbarium specimens",
+  "doi": "10.1093/gigascience/giag026",
+  "openalex_id": "https://openalex.org/W7133971173",
+  "pmcid": "PMC13108254",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag026",
+  "authors": [
+    "Stefano Porrelli",
+    "Alice Fornasiero",
+    "Hong Phuong Le",
+    "Wenzhe Yin",
+    "María E Navarrete Rodríguez",
+    "Nahed Mohammed",
+    "Axel Himmelbach",
+    "Andrew Clarke",
+    "Nils Stein",
+    "Paul Kersey",
+    "Rod A. Wing",
+    "Rafal M. Gutaker"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Herbarium collections are a vast but underutilized resource for ancient DNA research, containing over 400 million specimens with detailed metadata and spanning centuries of global biodiversity. Understanding patterns of DNA preservation in natural collections is crucial for optimizing ancient DNA studies and informing future curation practices. We analysed genomic data for 573 herbarium specimens from 6 plant species from the genera Hordeum and Oryza collected from the Americas and Eurasia over 220 years. Using standardized laboratory protocols and shotgun sequencing, we quantified DNA degradation and elucidated factors that accelerate it. RESULTS: We find significant age-dependent DNA fragmentation rates, indicating temporal degradation processes not detected in prehistoric samples. In our analysis, DNA decay rates in herbarium specimens were almost 8 times faster than in moa bones, reflecting fundamental differences in tissue composition and preservation environments. Environmental conditions at the time of specimen collection emerged as the major determinants of post-mortem damage rates, with the interaction term between temperature and genus being the dominant driver of cytosine deamination. We find no effect of sample storage on DNA damage and degradation. CONCLUSIONS: These findings provide insights into how climatic origin, preservation environment, taxonomic identity, and age influence DNA preservation while highlighting opportunities for improving institutional preservation practices. Due to standardized preservation conditions, museum collections can provide better insights into DNA damage and degradation over time than archaeological and paleontological samples.",
+  "data_availability": "Data availabilityRaw FASTQ DNA sequences of all samples processed at the Royal Botanic Gardens, Kew (UK), are deposited on the sequence reads archive (SRA) on NCBI: Hordeum vulgare sequences are deposited under BioProject PRJNA1288534. Hordeum spontaneum sequences are deposited under BioProject PRJNA1289164. Oryza rufipogon sequences are deposited under BioProject PRJNA1288425. Oryza grandiglumis sequences are deposited under BioProject PRJNA1288424. Oryza latifolia sequences are deposited under BioProject PRJNA1288423. All remaining raw FASTQ DNA sequences of Oryza are deposited on the SRA under BioProject PRJNA1302186. Scripts and datasets to reproduce the analyses are available at GitHub website [68]. All additional Supplementary Material is available in the GigaScience repository, GigaDB [69].",
+  "datasets": [
+    {
+      "url": "https://github.com/Stefano-Porrelli/Herbaria_aDNA_Damage",
+      "platform": "GitHub",
+      "context": "68. Herbaria_aDNA_Damage . https://github.com/Stefano-Porrelli/Herbaria_aDNA_Damage."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13108254?pdf=render"
+}

@@ -1,0 +1,22 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Associations of genetic variants with gene expression factors reveal biological pathways underlying complex traits",
+  "doi": "10.1016/j.ajhg.2026.03.004",
+  "openalex_id": "https://openalex.org/W7148462412",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.03.004",
+  "authors": [
+    "Xiaotong Sun",
+    "Nathan LaPierre",
+    "Jing Gu",
+    "Wenchang Tan",
+    "Xin He"
+  ],
+  "published": "2026-04-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

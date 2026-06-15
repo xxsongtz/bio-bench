@@ -1,0 +1,21 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Best practices for improving alignment and variant calling on human sex chromosomes",
+  "doi": "10.1016/j.ajhg.2026.02.019",
+  "openalex_id": "https://openalex.org/W7139006323",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.019",
+  "authors": [
+    "Angela M. Taravella Oill",
+    "Seema B. Plaisier",
+    "Tanya N. Phung",
+    "Melissa A. Wilson"
+  ],
+  "published": "2026-03-19",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

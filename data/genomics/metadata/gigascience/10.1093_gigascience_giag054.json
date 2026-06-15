@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Synchrotron radiation micro-computed tomography of the small-spotted catshark embryonic development (Chondrichthyes: <i>Scyliorhinus canicula</i> )",
+  "doi": "10.1093/gigascience/giag054",
+  "openalex_id": "https://openalex.org/W7160545718",
+  "pmcid": "PMC13240850",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag054",
+  "authors": [
+    "Elio Escamilla-Vega",
+    "Ann‐Katrin Koch",
+    "Louk W G Seton",
+    "Andrea P. Murillo‐Rincón",
+    "Stella Kyomen",
+    "Jörg U Hammel",
+    "Timo Moritz",
+    "Markéta Kaucká"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Sharks occupy a key position on vertebrate phylogeny, making them essential for understanding the early origins of jawed vertebrates (gnathostomes) and the functional adaptation of vertebrate traits like jaws or complex sensory systems. As such, sharks are important model organisms in evolutionary developmental biology (evo-devo), but sparse data and limited availability of samples hinder their inclusion in contemporary evo-devo research. The knowledge of their distinctive morphology will not only shed light on the anatomical architecture and physiology of basal living gnathostomes but also reveal the evolutionary divergence of developmental processes that establish the foundational vertebrate blueprint. FINDINGS: We performed synchrotron radiation micro-computed tomography (SRµCT) scanning of the small-spotted catshark (Scyliorhinus canicula) embryonic development, spanning from gastrulation (Stage 12) to late organogenesis (Stage 31), enhanced by tissue contrasting with phosphotungstic acid. We obtained 36 whole-embryo scans that encompass the formation of key embryonic structures, such as sensory organs, fins, muscles, and skeletal elements. The achieved resolution allows for segmentation of all tissue types and both internal and external structures. CONCLUSIONS: We present a comprehensive dataset of 4D high-resolution SRµCT of the small-spotted catshark embryonic development. The dataset spans consecutive embryonic stages, allowing the reconstruction and morphometric analyses of tissues, organs, and structures, along with the tracking of their development. The deposited data are publicly available and provide a valuable resource for comparative research, additionally allowing the identification of conserved and derived developmental processes and features and understanding the evolution of vertebrates.",
+  "data_availability": "Data availabilityThe SRµCT dataset behind this manuscript is available in the Electron Microscopy Public Image Archive (EMPIAR, accession number: EMPIAR-12984). We provide the raw reconstructed SRµCT data as well as the pre-processed files. Because of the large size of the raw reconstructed files, we recommend using the pre-processed data instead. If using the raw reconstructed files, please note that small misalignments of the vertical tiles may appear due to stitching artifacts and will need to be manually corrected by the operator. All data analysis and segmentations were performed on a workstation equipped with the following hardware components: an NVIDIA Quadro P5000 graphics processing unit (GPU), an Intel Xeon W-2145 central processing unit (CPU), and 64 GB of system memory (RAM). Based on our experience with this configuration, we recommend resampling the files to obtain a final working image stack of less than 2 GB in size, or ideally less than 1 GB when extensive segmentation is expected. However, file size limitations may vary depending on the specification of the workstation used. The dataset is presented as TIFF stacks of the corresponding tomographic slices. Each folder contains the information for one single embryo. The naming of files is as follows: ScCan_stage_replicate_32b.tiff for raw reconstructed files and ScCan_stage_replicate_8b.tiff for pre-processed files. Information about the voxel size for each sample can be found in Supplementary Table 2. For the production, curation, and analysis of this SRµCT dataset, we used ImageJ/Fiji [79] and Avizo3D Pro Software. However, other software options are available to segment, visualize, and analyze this dataset, such as 3D Slicer [88], Amira (Thermo Fisher Scientific), VG Studio MAX (Volume Graphics GmbH, Germany), Mimics (Materialize NV), Dragonfly 3D (Object Research Systems Inc., Comet group), or MeshLab [89]. All additional Supplementary Materials [90] are available in the GigaScience repository, GigaDB [91].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13240850?pdf=render"
+}

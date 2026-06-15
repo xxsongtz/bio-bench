@@ -1,0 +1,26 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Oral contraceptive use and risk of melanoma in a large cohort of Dutch nurses",
+  "doi": "10.1093/ije/dyaf213",
+  "openalex_id": "https://openalex.org/W7118065795",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf213",
+  "authors": [
+    "Linske de Bruijn",
+    "Henriëtte M. van Duijne",
+    "Nina E. Berentzen",
+    "Roel C H Vermeulen",
+    "Jelle Vlaanderen",
+    "Hans Kromhout",
+    "Katarzyna Jóźwiak",
+    "Flora E. van Leeuwen",
+    "Michael Schaapveld"
+  ],
+  "published": "2025-11-27",
+  "abstract": "BACKGROUND: Epidemiological studies evaluating the potential association between oral contraceptive (OC) use and melanoma risk have reported conflicting results. We assessed the association of OC use with melanoma risk in a large prospective cohort. METHODS: The Nightingale Study comprises 59 944 Dutch female nurses at ages 19-65 years (mean, 46.9 years; SD, 11.0) who completed a baseline questionnaire in 2011, including information on lifetime OC use. Melanoma incidence was retrieved through linkage with the Netherlands Cancer Registry. Associations between lifetime OC use and risk of melanoma were assessed by using Cox proportional hazard models. Women who used OCs at baseline were considered current users and women who had used OCs but stopped before baseline were considered former users. Never OC users were defined as the reference. RESULTS: During 10 years of follow-up, 447 women were diagnosed with melanoma. Melanoma risk was not increased among women who used OCs for a duration of <9, 10-15, or ≥16 years compared with never CO users. Melanoma risk was increased for current OC users [hazard ratio (HR), 1.53; 95% confidence interval (CI), 1.03-2.29], without a trend with duration of use (P-trend = .42) and age at cohort entry (P-trend = .05). Melanoma risk was not increased among former OC users (HR, 0.99; 95% CI, 0.72-1.38) nor when they had last used OC <2 years before baseline (HR, 0.69; 95% CI, 0.36-1.32). CONCLUSION: Current OC use was associated with increased melanoma risk, irrespective of the duration or recency of use.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

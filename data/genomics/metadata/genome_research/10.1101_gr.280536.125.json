@@ -1,0 +1,40 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "OMKar automates genome karyotyping using optical maps to identify constitutional abnormalities",
+  "doi": "10.1101/gr.280536.125",
+  "openalex_id": "https://openalex.org/W4416214958",
+  "pmcid": "PMC12667390",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280536.125",
+  "authors": [
+    "Siavash R. Dehkordi",
+    "Zhaoyang Jia",
+    "Joey Estabrook",
+    "Jen Hauenstein",
+    "Neil R. Miller",
+    "Naz Güleray-Lafci",
+    "Jürgen Neesen",
+    "Alex Hastie",
+    "Alka Chaubey",
+    "Andy Wing Chun Pang",
+    "Paul Dremsek",
+    "Vineet Bafna"
+  ],
+  "published": "2025-11-14",
+  "abstract": "The whole-genome karyotype refers to the sequence of large chromosomal segments comprising an individual's genotype. Karyotype analysis, which includes identifying aneuploidies and structural rearrangements, is essential for understanding genetic risk factors, informing diagnosis and treatment, and guiding genetic counseling in constitutional disorders. The current karyotyping standard relies on microscopic chromosome examination, a complex and expertise-dependent process with megabase-scale resolution. Optical genome mapping (OGM) technology offers an efficient approach to detect large-scale genomic lesions. Here, we introduce OMKar, a computational method that generates virtual karyotypes from OGM data. OMKar integrates structural variants (SVs) and copy number (CN) variants into a breakpoint graph representation. It re-estimates CNs using integer linear programming to enforce CN balance and then identifies constrained Eulerian paths corresponding to full chromosome structures. OMKar is evaluated on 38 whole-genome simulations of constitutional disorders, achieving 88% precision and 95% recall for SV concordance and a 95% Jaccard score for CN concordance. We further apply OMKar to 154 clinical samples including 50 prenatal, 41 postnatal, and 63 parental genomes collected across 10 sites. It correctly reconstructs the karyotype in 144 cases, including 25 of 25 aneuploidies, 32 of 32 balanced translocations, and 72 of 82 unbalanced rearrangements. Identified disorders include cri-du-chat, Wolf-Hirschhorn, Prader-Willi, Down, and Turner syndromes. Notably, OMKar uncovers plausible genetic mechanisms in five previously unexplained cases. These results demonstrate the accuracy and utility of OMKar for OGM-based constitutional karyotyping.",
+  "data_availability": "Data accessThe optical genome mapping (OGM) data sets generated in this study have been submitted to the European Nucleotide Archive (ENA; https://www.ebi.ac.uk/ena/browser/home) under accession number PRJEB90248, and the European Genome-phenome Archive (EGA; https://ega-archive.org/) under accession number EGAS00001008245. All raw data used for karyotype reconstruction are included under these accession numbers. Metadata and analysis files are organized per sample, and detailed instructions for accessing and interpreting the data are provided in the repositories.",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/ena/browser/home",
+      "platform": "ENA",
+      "context": "Data accessThe optical genome mapping (OGM) data sets generated in this study have been submitted to the European Nucleotide Archive (ENA; https://www.ebi.ac.uk/ena/browser/home) under accession number PRJEB90248, and the European Genome-phenome Archive (EGA; https://ega-archive.org/) under accessio"
+    },
+    {
+      "url": "https://ega-archive.org/",
+      "platform": "EGA",
+      "context": "Data accessThe optical genome mapping (OGM) data sets generated in this study have been submitted to the European Nucleotide Archive (ENA; https://www.ebi.ac.uk/ena/browser/home) under accession number PRJEB90248, and the European Genome-phenome Archive (EGA; https://ega-archive.org/) under accessio"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12667390?pdf=render"
+}

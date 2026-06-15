@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Dbp7 interacts with RNA exosome component Dis3 to mediate CENP-A loading to centromeres",
+  "doi": "10.1186/s13059-026-04133-8",
+  "openalex_id": "https://openalex.org/W7163190174",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04133-8",
+  "authors": [
+    "Jinxin Gao",
+    "Fengying Gao",
+    "Qianhua Dong",
+    "Zhe Li",
+    "Lening Mao",
+    "M Obaidulla Ibne Ali",
+    "Junwei Liao",
+    "Jinpu Yang",
+    "Fei Li"
+  ],
+  "published": "2026-06-02",
+  "abstract": "BACKGROUND: Centromeres are crucial for proper chromosome segregation during cell division. Centromeres in most eukaryotes are epigenetically defined by the histone H3 variant, CENP-A. Centromeric regions are typically transcribed into non-coding RNAs that contribute to centromere functions. However, the precise role of centromeric RNAs in CENP-A loading, in particular the formation of R-loops, remains poorly understood and the mechanisms that safeguard centromeres from R-loop-associated defects are still largely unclear. RESULTS: results in CENP-A mislocalization, defects in chromosome segregation, and impaired centromere silencing. Domain-deletion analysis demonstrates that both DEAD-box helicase domain and the C-terminal extension motif contribute to its centromere function. We further show that its catalytic activity is crucial for its role at centromeres. Mechanistically, Dbp7 interacts with the key exosome subunit Dis3, which promotes CENP-A centromere loading by interacting with the CENP-A chaperone Sim3. CONCLUSIONS: Together, this study uncovers a previously unrecognized CENP-A loading mechanism, by which Dbp7 and Dis3 act together to bind to centromeric transcripts and in turn mediate recruitment of CENP-A via the CENP-A chaperone Sim3, providing mechanistic insight into R-loop resolution at centromeres.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

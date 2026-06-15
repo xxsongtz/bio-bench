@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "INS-17 acts as a nutrient deprivation signal to mediate adult IIS-regulated associative behaviors in C. elegans",
+  "doi": "10.1371/journal.pgen.1012130",
+  "openalex_id": "https://openalex.org/W7158310895",
+  "pmcid": "PMC13143180",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012130",
+  "authors": [
+    "Emily J Leptich",
+    "Priyadharshini Vijayakumar",
+    "Edward W. Pietryk",
+    "Meredith I. Williams",
+    "Rachana Rajupalem",
+    "Rachel N. Arey"
+  ],
+  "published": "2026-04-28",
+  "abstract": "Insulin/Insulin-like growth factor 1 (IGF-1) signaling (IIS) is a pleiotropic signaling pathway that functions across tissues to coordinate phenotypic changes in response to nutrient status. Thus, the ubiquity of the IIS pathway hinders efforts to elucidate the mechanisms driving specific IIS-related phenotypes. Previous research in the nematode worm C. elegans has demonstrated that loss of function of the IIS transmembrane receptor (IR) ortholog, DAF-2, results in a doubled lifespan and enhanced learning and memory behaviors in young and aged animals. However, these findings are the result of reducing DAF-2 receptor function rather than modulating ligand-receptor interactions. In the current study, we aimed to dissect ligand-receptor interactions that may regulate associative behaviors apart from canonical IIS lifespan phenotypes in C. elegans. To this end, we performed targeted genetic screening of Insulin-like Peptides (ILPs) previously identified as DAF-2 antagonists to test their role in learning and memory phenotypes. We discovered that only a single uncharacterized ILP, INS-17, is required for learning and memory. We also demonstrate that INS-17 is sufficient to confer extended memory ability and can promote the maintenance of learning and memory with age. Additionally, we observe that INS-17 regulates associative behaviors independent of lifespan, uncoupling some IIS-mutant phenotypes. We find that regulation of the ins-17 genetic locus explains its unique requirement among ILPs for learning and memory behaviors. Finally, we found that INS-17 acts to signal a state of nutrient deprivation. This activity is required to properly process stimulus valence to promote advantageous behaviors. Our findings deepen the understanding of how IIS can regulate specific phenotypic outputs in response to changes in internal metabolic states.",
+  "data_availability": "Data Availability StatementAll relevant data are within the manuscript and its Supporting Information files.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13143180?pdf=render"
+}

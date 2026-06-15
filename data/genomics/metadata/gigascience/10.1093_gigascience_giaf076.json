@@ -1,0 +1,37 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "SeuratExtend: streamlining single-cell RNA-seq analysis through an integrated and intuitive framework",
+  "doi": "10.1093/gigascience/giaf076",
+  "openalex_id": "https://openalex.org/W4412110473",
+  "pmcid": "PMC12236070",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf076",
+  "authors": [
+    "Yichao Hua",
+    "Linqian Weng",
+    "Fang Zhao",
+    "Florian Rambow"
+  ],
+  "published": "2025-01-01",
+  "abstract": "Single-cell RNA sequencing (scRNA-seq) has revolutionized the study of cellular heterogeneity, but the rapid expansion of analytical tools has proven to be both a blessing and a curse, presenting researchers with significant challenges. Here, we present SeuratExtend, a comprehensive R package built upon the widely adopted Seurat framework, which streamlines scRNA-seq data analysis by strategically integrating essential tools and databases. SeuratExtend offers a user-friendly and intuitive interface for performing a wide range of analyses, including functional enrichment, trajectory inference, gene regulatory network reconstruction, and denoising. The package integrates multiple databases, such as Gene Ontology and Reactome, and incorporates popular Python tools like scVelo, Palantir, and SCENIC through a unified R interface. We illustrate SeuratExtend's capabilities through case studies investigating tumor-associated high-endothelial venules and autoinflammatory diseases, as well as showcase its novel applications in pathway-level analysis and cluster annotation. SeuratExtend enhances data visualization with optimized plotting functions and carefully curated color schemes, ensuring both aesthetic appeal and scientific rigor. The package's effectiveness has been demonstrated through successful workshops and training programs, establishing its value in both research and educational contexts. SeuratExtend empowers researchers to harness the full potential of scRNA-seq data, making complex analyses accessible to a wider audience. The package, along with comprehensive documentation, tutorials, and educational resources, is freely available at GitHub, providing a valuable resource for the single-cell genomics community.",
+  "data_availability": "Data Availability StatementThe SeuratExtend package is freely available in the GitHub repository (https://github.com/huayc09/SeuratExtend) and has been deposited to Figshare [33]. A version of record snapshot of the GitHub repository has been archived in the Software Heritage Library with the PID swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin (https://github.com/huayc09/SeuratExtend) [32]. The repository also contains comprehensive documentation and tutorials (https://huayc09.github.io/SeuratExtend/) to help users get started with the package and understand its functionalities. The example datasets used in the tutorials are available on Zenodo [34]. SeuratExtend has been registered in WorkflowHub [31]. SeuratExtend Chatbot (beta version, powered by ChatGPT): https://chatgpt.com/g/g-8scQjmzkd-scrna-seq-assistant",
+  "datasets": [
+    {
+      "url": "https://github.com/huayc09/SeuratExtend",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe SeuratExtend package is freely available in the GitHub repository (https://github.com/huayc09/SeuratExtend) and has been deposited to Figshare [33]. A version of record snapshot of the GitHub repository has been archived in the Software Heritage Library with the PID sw"
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend",
+      "platform": "GitHub",
+      "context": "32. Hua Y, Weng L, Zhao F, et al. SeuratExtend: an enhanced toolkit for scRNA-seq analysis (Version 1) [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend.Accessed 30 May "
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend.Accessed",
+      "platform": "GitHub",
+      "context": "32. Hua Y, Weng L, Zhao F, et al. SeuratExtend: an enhanced toolkit for scRNA-seq analysis (Version 1) [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend.Accessed 30 May "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12236070?pdf=render"
+}

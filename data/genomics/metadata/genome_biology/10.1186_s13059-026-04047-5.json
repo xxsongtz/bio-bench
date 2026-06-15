@@ -1,0 +1,32 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Profiling the transcriptional regulatory network reveals putative shared regulatory elements within homoeologs in polyploid Brassica napus",
+  "doi": "10.1186/s13059-026-04047-5",
+  "openalex_id": "https://openalex.org/W7150930162",
+  "pmcid": "PMC13188692",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04047-5",
+  "authors": [
+    "Yue Hu",
+    "Yupeng Jia",
+    "Zhiquan Yang",
+    "Wei Lin",
+    "Lei Zhang",
+    "Feifan Yin",
+    "Chuchuan Fan",
+    "Yongming Zhou",
+    "Qingyong Yang"
+  ],
+  "published": "2026-04-07",
+  "abstract": "BACKGROUND: Regulatory elements and their interactions underpin transciptional control and are essential for plant growth and development. Yet, in the allopolyploid crop Brassica napus, the global regulatory landscape and the architecture of its complex regulatory networks remain elusive. RESULTS: Here we integrate chromatin accessibility and DNA methylation profiles from four representative accessions to generate a comprehensive atlas of 38,068 regulatory elements in Brassica napus. By coupling these regulatory features with expression quantitative trait locus data, we construct a genome-wide regulatory network comprising 24,541 regulatory elements and 791,512 associations between regulatory elements and genes during seed development. Incorporating 3D genome data reveals that spatial proximity promotes co-expression of cross-chromosomal homoeologous gene pairs through putative shared regulatory elements. Moreover, we uncover pronounced subgenome asymmetry, with the regulatory elements on the An subgenome exerting a disproportionately stronger regulatory influence than those on the Cn subgenome. CONCLUSIONS: This study provides valuable resources for studying the intricate regulatory network governed by regulatory elements and sheds new light on exploring the cross-chromosomal regulation in polyploid plants.",
+  "data_availability": "Data Availability StatementAll sequencing data, including ATAC-seq, RNA-seq, BS-seq, and Hi-C, are deposited in the NCBI Sequence Read Archive under BioProject accession PRJNA951906 [116]. The genome resequencing data used for eQTL analysis are available in the Genome Sequence Archive (GSA; https://bigd.big.ac.cn/gsa/) under BioProject ID PRJCA002835 [117], and the seed transcriptome data are available in GSA under BioProject ID PRJCA002836 [118]. The transcriptome data from 91 different tissue samples used for co-expression correlation analysis of homoeologous gene pairs are available in the NCBI Sequence Read Archive under BioProject accession PRJNA722877 [119]. The code and datasets used in this study are publicly accessible under the MIT License via the following repositories: Zenodo (https://doi.org/10.5281/zenodo.18923427) [120] and GitHub (https://github.com/YupengJia1022/Brassica-Napus-sequencing-data-pipeline) [121]. Additionally, these data can be viewed interactively through the BnIR web interface (https://yanglab.hzau.edu.cn/BnIR/jbrowse and https://yanglab.hzau.edu.cn/BnIR/DNA_methylation).",
+  "datasets": [
+    {
+      "url": "https://github.com/YupengJia1022/Brassica-Napus-sequencing-data-pipeline",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll sequencing data, including ATAC-seq, RNA-seq, BS-seq, and Hi-C, are deposited in the NCBI Sequence Read Archive under BioProject accession PRJNA951906 [116]. The genome resequencing data used for eQTL analysis are available in the Genome Sequence Archive (GSA; https://"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13188692?pdf=render"
+}

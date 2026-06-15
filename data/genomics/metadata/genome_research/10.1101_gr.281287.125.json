@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Lignature provides a curated resource of ligand-induced transcriptomic signatures for signaling inference",
+  "doi": "10.1101/gr.281287.125",
+  "openalex_id": "https://openalex.org/W7152093782",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281287.125",
+  "authors": [
+    "Ying Xin",
+    "Md Amanullah",
+    "Cheng Qian",
+    "Chingmo Zhou",
+    "Jiang Qian"
+  ],
+  "published": "2026-04-08",
+  "abstract": "Ligand-receptor interactions mediate intercellular communication, inducing transcriptional changes that regulate physiological and pathological processes. Ligand-induced transcriptomic signatures can be used to infer ligand activity; however, the absence of a comprehensive set of ligand-response signatures has limited their practical application in predicting ligand-receptor interactions. To bridge this gap, we develop Lignature, a curated database encompassing intracellular transcriptomic signatures for 362 human ligands, significantly expanding the repertoire of ligands with available intracellular response signatures such as CytoSig and ImmuneDictionary. Lignature compiles signatures from published transcriptomic data sets, generating both gene- and pathway-based signatures for each ligand. We apply Lignature to prioritize ligand-associated transcriptional activity in controlled in vitro experiments and real-world single-cell sequencing data sets. Across these settings, Lignature consistently improves the prioritization of experimentally supported ligands compared with existing approaches. We additionally develop a regression-based framework to model combinatorial regulation by multiple ligands. These results establish Lignature as a robust platform for ligand signaling inference, providing a powerful tool to explore ligand-receptor interactions across diverse experimental and physiological contexts.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Designing genome editing experiments with EditABLE",
+  "doi": "10.1186/s13059-026-04095-x",
+  "openalex_id": "https://openalex.org/W7160754861",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04095-x",
+  "authors": [
+    "MS Demetrios Maxim",
+    "Juliet Sostena",
+    "Najani Shanee Johnson",
+    "David Wu",
+    "Vivek Charu",
+    "Jennefer N. Carter",
+    "Shuchi Anand",
+    "George M. Church",
+    "Vivek Bhalla"
+  ],
+  "published": "2026-05-11",
+  "abstract": "While many computational tools exist for designing CRISPR-Cas experiments, there is a need for a centralized resource that combines individual tools to predict the most efficient genome editing strategy for a given application. To fill this gap, we develop EditABLE (EditABLE-app.stanford.edu), an online resource that provides optimal CRISPR editors and guide RNAs based on user provided sequence data with functionalities for base editing, prime editing, and integrase-mediated editing. We demonstrate the utility of EditABLE by applying it to one of the most common monogenic disorders, autosomal dominant polycystic kidney disease (ADPKD), identifying specific editing tools across the ADPKD mutation landscape.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

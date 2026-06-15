@@ -1,0 +1,23 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Five misconceptions about categorizing exposure variables measured with error in epidemiological research",
+  "doi": "10.1093/aje/kwag071",
+  "openalex_id": "https://openalex.org/W7143510325",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag071",
+  "authors": [
+    "Anne C. M. Thiébaut",
+    "Hendriek C Boshuizen",
+    "D. Midthune",
+    "Michael P. Wallace",
+    "Victor Kipnis",
+    "Paul Gustafson"
+  ],
+  "published": "2026-03-28",
+  "abstract": "In the analysis of epidemiological studies, categorizing continuous exposures, using either data-driven quantiles or predefined thresholds, is a common practice. Although an abundant literature describes pitfalls of categorization, substantial concerns which have not been adequately addressed arise when the original continuous exposure is measured with error. Measurement error in a continuous exposure leads to misclassification following categorization. This paper aims to dispel five misconceptions regarding the impact of measurement error in a continuous exposure that is categorized. First, that categorization could help infer the functional form of an exposure-outcome association. Second, that misclassification resulting from categorizing a continuous exposure with nondifferential measurement error will also be nondifferential (i.e., independent from the outcome). Third, that categorization will necessarily mitigate the impact of measurement error compared to the continuous case. Fourth, that comparing extreme quantiles instead of comparing adjacent quantiles may reduce bias. Finally, that an estimated association is necessarily attenuated (towards the null), which we argue only holds in regressions with one mismeasured exposure (and may even be reversed in the presence of error-prone confounders). Consequently, epidemiologists who categorize continuous error-prone exposures should be aware of those misconceptions and appropriately discuss the expected impact of categorization on the estimated exposure-outcome associations.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

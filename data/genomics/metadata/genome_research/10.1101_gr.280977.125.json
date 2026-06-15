@@ -1,0 +1,29 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "EnDeep4mC predicts DNA <i>N</i> <sup>4</sup> -methylcytosine sites using a dual-adaptive feature encoding framework in deep ensembles",
+  "doi": "10.1101/gr.280977.125",
+  "openalex_id": "https://openalex.org/W7129348948",
+  "pmcid": "PMC12951953",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280977.125",
+  "authors": [
+    "Shuyu Zhang",
+    "Quan Zou",
+    "Mengting Niu",
+    "Zhibin Lv",
+    "Antony Stalin",
+    "Ximei Luo"
+  ],
+  "published": "2026-02-17",
+  "abstract": "-methylcytosine (4mC), a key epigenetic modification regulating DNA repair and replication, requires efficient computational detection methods due to experimental limitations. Although machine learning predictors have been proposed, their performance could be enhanced through systematic optimization of feature encoding schemes. Here, we propose EnDeep4mC, a dual-adaptive framework integrating species-specific modeling with ensemble deep learning architectures to systematically optimize feature encoding schemes. Evaluated across six species, EnDeep4mC demonstrates commendable prediction performance and significantly outperforms current state-of-the-art predictors. Cross-species validation confirms its robust transferability from animal to microbe groups. Evolutionary analysis further uncovers the functional differentiation of 4mC sequences in biological evolution: Prokaryotic 4mC relies on stable patterns, whereas eukaryotes achieve regulatory plasticity through dynamic sequence combinations, which provides experimental evidence for species-adaptive encoding strategies.",
+  "data_availability": "Code availabilityAn integrated web server combining the ensemble framework and DFS module was implemented for public access at http://lab.malab.cn/~lxm/EnDeep4mC. The platform supports species selection and accepts DNA 4mC sequence inputs either through FASTA-formatted text entry or through file upload. Prediction results are generated as interactive web reports or downloadable text documents, providing systematic analysis of 4mC modifications. The server architecture ensures user-friendly operation while maintaining the computational accuracy demonstrated in our methodology. The source code and data sets are publicly available at GitHub (https://github.com/RaySYZhang/EnDeep4mC) (release v1.0), with detailed implementation and usage described in the Supplemental Methods. EnDeep4mC source code is also available as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/RaySYZhang/EnDeep4mC",
+      "platform": "GitHub",
+      "context": "Code availabilityAn integrated web server combining the ensemble framework and DFS module was implemented for public access at http://lab.malab.cn/~lxm/EnDeep4mC. The platform supports species selection and accepts DNA 4mC sequence inputs either through FASTA-formatted text entry or through file upl"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951953?pdf=render"
+}

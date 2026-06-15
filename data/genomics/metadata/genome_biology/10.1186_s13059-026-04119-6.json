@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Aging mechanisms and rejuvenation strategies for hematopoietic stem cells",
+  "doi": "10.1186/s13059-026-04119-6",
+  "openalex_id": "https://openalex.org/W7162767927",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04119-6",
+  "authors": [
+    "Yan Zhang",
+    "Yanhua Xu",
+    "Wanyu Shi",
+    "Dandan Cao",
+    "De-an Guo",
+    "Rui Yue"
+  ],
+  "published": "2026-05-29",
+  "abstract": "Hematopoietic stem cells (HSCs) transition through different functional states throughout life from emergence and expansion in the fetus, homeostasis maintenance in adulthood, and progressive functional decline with age. Aged HSCs are characterized by increased phenotypic number, decreased self-renewal and long-term reconstitution capacity, myeloid-biased differentiation, and clonal hematopoiesis. In this review, we summarize the life cycle of HSCs, integrate recent advances in understanding the cell-intrinsic and extrinsic mechanisms that drive HSC aging, and highlight innovative rejuvenation strategies that could be harnessed to delay HSC and systemic aging.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

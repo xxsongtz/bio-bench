@@ -1,0 +1,23 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Spatial inequities in COVID-19 vaccination coverage across Kenya: a geospatial analysis of structural determinants and Development Index patterns",
+  "doi": "10.1093/ije/dyaf208",
+  "openalex_id": "https://openalex.org/W7118075519",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf208",
+  "authors": [
+    "Larry Niño",
+    "Agnes Kiragga",
+    "F Dewolfe Miller",
+    "Samuel Mwalili",
+    "Godfrey Musuka",
+    "Diego F. Cuadros"
+  ],
+  "published": "2025-12-02",
+  "abstract": "BACKGROUND: By mid-2024, >13 billion COVID-19 vaccine doses had been administered globally, with totals continuing to rise into 2025, yet persistent inequities remain in low- and middle-income countries (LMICs). We examined spatial determinants of COVID-19 vaccination uptake (proportion of eligible persons vaccinated) in Kenya by using the most recent nationally representative survey, the Kenya Demographic and Health Survey 2022. Our central contribution is the detection of seven spatially concentrated vulnerability clusters, complemented by using a Development Index (DI) and equity auditing to guide targeted action. METHODS: We integrated socioeconomic, healthcare, environmental, and demographic measures at the Demographic and Health Survey cluster level; quantified spatial dependence (Moran's I; spatial lag models); identified socio-geographic clusters (K-means); estimated variable importance (random forest); and synthesized a DI. Equity was assessed by using the Erreygers Concentration Index (ECI) along two axes: wealth-based (poorest→richest) and immunization-linked (lowest→highest routine child immunization coverage). RESULTS: Our results reveal stark geographic disparities: vaccination rates range from 5.93% in Garissa to 46.02% in Nyeri, with urban clusters achieving significantly higher uptake. Key predictors include bank access (financial inclusion), household crowding, and environmental factors (nitrogen dioxide levels, precipitation). The DI correlated positively with uptake and the ECI indicated modest immunization-linked inequality and more pronounced wealth-related inequality. CONCLUSION: This study underscores the need for targeted interventions, including mobile vaccination units, financial inclusion programs (e.g. M-Pesa subsidies), and the integration of COVID-19 vaccines into routine immunization programs. As Kenya and many LMICs integrate COVID-19 vaccination into routine immunization, our spatial approach, combining DI, cluster detection, and equity metrics, provides an operational toolkit to prioritize underserved areas, inform the placement of service points/mobile teams, and monitor equity as programs transition from campaigns to routine delivery.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

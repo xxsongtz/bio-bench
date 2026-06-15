@@ -1,0 +1,20 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Transcatheter or Surgical Aortic-Valve Replacement at 7 Years",
+  "doi": "10.1056/nejmc2604007",
+  "openalex_id": "https://openalex.org/W7162560220",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmc2604007",
+  "authors": [
+    "Joshua G Crane",
+    "Mark S Slaughter",
+    "Michele Gallo"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

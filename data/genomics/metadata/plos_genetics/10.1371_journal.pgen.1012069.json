@@ -1,0 +1,42 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Evolutionary turnover of key amino acids explains conservation of function without conservation of sequence in transcriptional activation domains",
+  "doi": "10.1371/journal.pgen.1012069",
+  "openalex_id": "https://openalex.org/W7137006588",
+  "pmcid": "PMC13004512",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012069",
+  "authors": [
+    "Claire J. LeBlanc",
+    "Jordan Stefani",
+    "Melvin Soriano",
+    "Angelica Lam",
+    "Marissa Zintel",
+    "Sanjana R. Kotha",
+    "Emily Chase",
+    "Giovani Pimentel-Solorio",
+    "Aditya Vunnum",
+    "G.F. Hu",
+    "Katherine Flug",
+    "Aaron Fultineer",
+    "Niklas F. C. Hummel",
+    "Max V. Staller"
+  ],
+  "published": "2026-03-16",
+  "abstract": "In folded protein domains, protein function is frequently more conserved than amino acid sequence because highly diverged sequences can fold into equivalent 3D structures with identical function. During evolution, intrinsically disordered protein regions (IDRs) often experience rapid amino acid sequence divergence, but because they do not fold into stable 3D structures, it remains largely unknown when and how function is conserved. As a model system for studying the evolution of IDRs, we examined transcriptional activation domains, the regions of transcription factors that bind to coactivator complexes. We systematically identified activation domains on 502 homologs of the transcriptional activator Gcn4 spanning 600 MY of fungal evolution in the Ascomycota. We found that the central activation domain shows strong conservation of function without conservation of sequence. This conservation of function without conservation of sequence arises from evolutionary turnover (gain and loss) at two length scales. Within the central activation domain, we see turnover of acidic and aromatic residues, but primarily loss of short linear motifs. In the full-length transcription factor, we see turnover of entire activation domains. Stabilizing selection and evolutionary turnover at multiple length scales are likely a general mechanism for conservation of function without conservation of sequence in IDRs.",
+  "data_availability": "Data Availability StatementAll the raw sequencing data has been deposited at NIH SRA Accession #PRJNA1186961: http://www.ncbi.nlm.nih.gov/bioproject/1186961 All the analysis scripts are deposited on github and Zenodo: 10.5281/zenodo.14201918 https://github.com/staller-lab/Gcn4-evolution https://github.com/staller-lab/labtools/tree/main/src/labtools/adtools All the processed data are attached in supplemental tables (S6, S11, and S12 Tables). Processed sequencing read counts are in S13 Table.",
+  "datasets": [
+    {
+      "url": "https://github.com/staller-lab/Gcn4-evolution",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll the raw sequencing data has been deposited at NIH SRA Accession #PRJNA1186961: http://www.ncbi.nlm.nih.gov/bioproject/1186961 All the analysis scripts are deposited on github and Zenodo: 10.5281/zenodo.14201918 https://github.com/staller-lab/Gcn4-evolution https://gith"
+    },
+    {
+      "url": "https://github.com/staller-lab/labtools/tree/main/src/labtools/adtools",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll the raw sequencing data has been deposited at NIH SRA Accession #PRJNA1186961: http://www.ncbi.nlm.nih.gov/bioproject/1186961 All the analysis scripts are deposited on github and Zenodo: 10.5281/zenodo.14201918 https://github.com/staller-lab/Gcn4-evolution https://gith"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13004512?pdf=render"
+}

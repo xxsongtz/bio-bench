@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Chasing Zebras",
+  "doi": "10.1001/jama.2026.7703",
+  "openalex_id": "https://openalex.org/W7163567238",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7703",
+  "authors": [
+    "Shaun C. Desai"
+  ],
+  "published": "2026-06-04",
+  "abstract": "In this narrative medicine essay, a facial plastic surgeon who specializes in treating rare and complex operations, so-called zebras , describes how the excruciating pain in his right leg turned out to be a zebra.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

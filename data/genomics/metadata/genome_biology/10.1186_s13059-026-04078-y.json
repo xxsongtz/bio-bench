@@ -1,0 +1,51 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Herpes simplex virus type 1 R-loops are targets for APOBEC-mediated mutagenesis",
+  "doi": "10.1186/s13059-026-04078-y",
+  "openalex_id": "https://openalex.org/W7154238623",
+  "pmcid": "PMC13185267",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04078-y",
+  "authors": [
+    "Márton Miskei",
+    "Dóra Varga",
+    "Lilla Hornyák",
+    "Éva Sipos",
+    "Éva Nagy",
+    "Qiuzhen Li",
+    "Zsolt Karányi",
+    "Zoltán Szabó",
+    "Rachel DeWeerd",
+    "Abby M. Green",
+    "Dávid Szüts",
+    "Eszter Csoma",
+    "Lóránt Székvölgyi"
+  ],
+  "published": "2026-04-14",
+  "abstract": "APOBEC3 enzymes are key effectors of antiviral immunity that introduce mutations into viral genomes. We show that viral R-loops serve as preferred substrates for APOBEC3-mediated mutagenesis during herpes simplex virus type 1 (HSV-1) infection. APOBEC3 enzymes are recruited to viral R-loops, generating clustered C-to-T mutations in genes critical for viral assembly. Importantly, R-loops alone are not mutagenic, and APOBEC3 enzymes do not edit HSV-1 without an R-loop; mutagenesis occurs when R-loops and APOBEC3 enzymes interact. These findings identify endogenous R-loops formed during the HSV-1 life cycle as focal vulnerabilities and highlight R-loop-APOBEC3 coupling as a mechanism for antiviral mutagenesis.",
+  "data_availability": "Data Availability StatementNGS datasets generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession numbers GSE277995 [71], GSE277996 [72], GSE284474 [73], and GSE312648 [74]. Microscopy image data have been deposited in Zenodo [75]. Shell scripts used for data processing have also been deposited in Zenodo [76].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277995",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementNGS datasets generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession numbers GSE277995 [71], GSE277996 [72], GSE284474 [73], and GSE312648 [74]. Microscopy image data have been deposited in Zenodo [75]. Shell scripts used for data p"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277996",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementNGS datasets generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession numbers GSE277995 [71], GSE277996 [72], GSE284474 [73], and GSE312648 [74]. Microscopy image data have been deposited in Zenodo [75]. Shell scripts used for data p"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284474",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementNGS datasets generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession numbers GSE277995 [71], GSE277996 [72], GSE284474 [73], and GSE312648 [74]. Microscopy image data have been deposited in Zenodo [75]. Shell scripts used for data p"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE312648",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementNGS datasets generated in this study have been deposited in the Gene Expression Omnibus (GEO) under accession numbers GSE277995 [71], GSE277996 [72], GSE284474 [73], and GSE312648 [74]. Microscopy image data have been deposited in Zenodo [75]. Shell scripts used for data p"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13185267?pdf=render"
+}

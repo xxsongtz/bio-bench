@@ -1,0 +1,21 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Open RGB imaging workflow for morphological and morphometric analysis of fruits using deep learning: a case study on almonds",
+  "doi": "10.1093/gigascience/giaf157",
+  "openalex_id": "https://openalex.org/W4417500666",
+  "pmcid": "PMC12970599",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf157",
+  "authors": [
+    "Jorge Mas-Gomez",
+    "M. Rubio",
+    "F. Dicenta",
+    "Pedro J. Martínez‐García"
+  ],
+  "published": "2025-12-19",
+  "abstract": "BACKGROUND: High-throughput phenotyping is addressing the current bottleneck in phenotyping within breeding programs. Imaging tools are becoming the primary resource for improving the efficiency of phenotyping processes and providing large datasets for genomic selection approaches. The advent of artificial intelligence (AI) brings new advantages by enhancing phenotyping methods using imaging, making them more accessible to breeding programs. In this context, we have developed an open Python workflow for analyzing morphology, color, and morphometric traits using AI, which can be applied to fruits and other plant organs. RESULTS: The workflow was implemented in almond (Prunus dulcis (Mill.) D. A. Webb), a species where breeding efficiency is critical due to its long breeding cycle. Over 25,000 kernels, more than 20,000 nuts, and over 600 individuals were phenotyped, making this the largest morphological study conducted in almond so far. The best segmentation and reconstruction approaches achieved error rates below 1%. Weight and area variables enabled accurate estimation of kernel thickness, with a root mean squared error of 0.47. Fifty-five heritable morphological, morphometric, and color traits were identified, highlighting their potential as target traits in breeding programs. CONCLUSION: The proposed workflow demonstrated robust performance across diverse datasets and was effective with limited training data for fine-tuning. Its compatibility with the output of AI-based labeling tools allows users to fully leverage the advantages of these technologies-reducing manual effort, accelerating dataset preparation, and streamlining the fine-tuning process of segmentation models. This flexibility enhances the scalability and practical applicability of the workflow in real-world phenotyping scenarios, especially in the context of breeding programs.",
+  "data_availability": "Data AvailabilityThe data supporting the results of this article are available in the Zenodo repository [73]. All additional supporting data are available in the GigaScience repository, GigaDB [74] .",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12970599?pdf=render"
+}

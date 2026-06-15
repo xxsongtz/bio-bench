@@ -1,0 +1,22 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "NEJM Outbreaks Update — Andes Hantavirus",
+  "doi": "10.1056/nejme2505379",
+  "openalex_id": "https://openalex.org/W7162549554",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejme2505379",
+  "authors": [
+    "Eric J. Rubin",
+    "Lindsey R. Baden",
+    "Angela Hewlett",
+    "Steve Kornfeld",
+    "Stephen Morrissey"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

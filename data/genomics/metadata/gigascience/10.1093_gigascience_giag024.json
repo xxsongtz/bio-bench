@@ -1,0 +1,31 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "HYMET: a hybrid metagenomic pipeline for accurate and efficient taxonomic classification",
+  "doi": "10.1093/gigascience/giag024",
+  "openalex_id": "https://openalex.org/W7133189246",
+  "pmcid": "PMC13042306",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag024",
+  "authors": [
+    "Jorge Miguel Silva",
+    "Inês Branco Martins",
+    "João Rafael Almeida"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Reliable taxonomic classification of metagenomic sequences remains constrained by high mutation rates, fragmented assemblies, and large heterogeneous reference databases. HYMET (Hybrid Metagenomic Tool) was developed to overcome these challenges through a 2-stage hybrid design combining adaptive Mash-based screening with Minimap2 alignment and a coverage-weighted Lowest Common Ancestor classifier. Its sample-adaptive thresholds and on-the-fly reference database construction enable efficient, domain-agnostic classification while maintaining accuracy across divergent genomes. RESULTS: Across 7 CAMI assembly datasets in contig mode, HYMET achieved a mean F1 of 83.89%, with genus-level F1 of 76.75% and species-level F1 of 60.18%, while averaging 115.93 s runtime and a mean peak memory of 6.24 GB. Performance remained stable under mutation rates up to 30% for most domains (F1 $\\ge$ 0.8), with viral sequences showing the expected decline (F1 $\\approx$ 0.5 at 30%). Read and contig inputs produced nearly identical results when sharing reference caches, and real-world datasets confirmed robustness with the human gut metagenome, which reproduced typical anaerobic profiles, while in the ZymoBIOMICS mock community, HYMET recovered all bacterial members; a further ground-truth evaluation on the ZymoBIOMICS Gut Microbiome Standard (D6331) yielded near-perfect genus-level concordance (Pearson $r = 0.998$, Bray-Curtis $= 0.04$) across bacteria, fungi, and archaea. CONCLUSIONS: HYMET achieves a practical balance of accuracy, efficiency, and scalability for metagenomic classification. Its adaptive candidate selection, alignment-anchored taxonomy, and reproducible reference caching collectively enhance performance across domains. HYMET source code is fully available at https://github.com/ieeta-pt/HYMET.",
+  "data_availability": "Data availabilityThe supplementary material describes the full reproducibility workflow (environment setup, scripts, execution logs, and additional figures). Digital resources used in the manuscript are listed below.HYMET source code, CAMI/reads-vs.-contigs/case manifests, runtime logs, and aggregated TSV/figure outputs are versioned in the project repository (see the “Availability of source code” section; results/, bench/, and case/ subdirectories).The Syst_Review repository retains the systematic benchmark harness for third-party tools, including installation recipes and evaluation scripts [75].The Mash sketch databases used for candidate selection (sketch1.msh, sketch2.msh, sketch3.msh) are deposited at Zenodo [76]; checksums are mirrored in the repository (sketch_sha256.txt).Numerical data underlying Figs 2–8 and Supplementary Figs S6–S10 are deposited at Zenodo [77], with a detailed README describing each file.CAMI contig assemblies used in the benchmark are enumerated in bench/cami_manifest.tsv; running bench/fetch_cami.sh downloads the official CAMI I sample_0 bundle from the Publisso mirror [78], extracts the required assets into /data/cami/, caches the archive, and regenerates the lightweight subsets (cami_i_*, cami_ii_*) via tools/generate_cami_subsets.py so every benchmark run starts from the same inputs.The test and validation dataset (26,203 genomes, 14.76 GB) was derived from the NCBI RefSeq Assembly database [79]; assembly summary files and scripts for replication are provided in Supplementary Material Section 3.Reference genomes for dynamic database construction are retrieved from the NCBI Assembly database [80] using GCF and GCA accession numbers identified through Mash screening. GTDB r202 genomes included in the sketch databases are available from the Genome Taxonomy Database [81].Case-study inputs can be fetched with case/fetch_case_data.sh, which retrieves the Zymo mock assembly [82] and the MGnify gut assembly [83] before staging them under /data/case/. The manifest case/manifest.tsv records the same paths for reference.Zymo ablation outputs (candidate lists, cached references, evaluation tables, and figures) are versioned under results/ablation/canonical/run_20251031T191804Z/; the workflow can be rerun with case/run_ablation.sh as documented in Supplementary Section 6.ZymoGut D6331 case-study inputs comprise Oxford Nanopore SUP basecalls from the MicroBench collection (ENA accession ERR14251410) assembled with Flye, and manufacturer reference genomes from the Zymo Research D6331 RefSeq package. Ground-truth labels and evaluation scripts are provided in case/zymogut/; analysis outputs are versioned under results/cases/zymogut/.",
+  "datasets": [
+    {
+      "url": "https://github.com/inesbmartins02/Syst_Review",
+      "platform": "GitHub",
+      "context": "75. Martins I B, Silva J M, Almeida J R. Syst_Review: systematic benchmark harness for metagenomic classification tools. GitHub. 2024. https://github.com/inesbmartins02/Syst_Review."
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/",
+      "platform": "NCBI FTP",
+      "context": "79. NCBI . NCBI RefSeq Genomes FTP. 2025. https://ftp.ncbi.nlm.nih.gov/genomes/refseq/. Accessed 15 September 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13042306?pdf=render"
+}

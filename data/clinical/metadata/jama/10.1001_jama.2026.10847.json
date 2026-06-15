@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "What Is Ebola?",
+  "doi": "10.1001/jama.2026.10847",
+  "openalex_id": "https://openalex.org/W7163339314",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.10847",
+  "authors": [
+    "Shiwei Zhou",
+    "Preeti Malani"
+  ],
+  "published": "2026-06-03",
+  "abstract": "This JAMA Patient Page describes how Ebola is transmitted, how common the infection is and where outbreaks have occurred, risk factors and symptoms, and how it is diagnosed and treated.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

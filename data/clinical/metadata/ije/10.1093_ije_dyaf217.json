@@ -1,0 +1,31 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Reported problems and responses during the conduct of stepped-wedge cluster randomized trials in healthcare settings: a qualitative systematic review",
+  "doi": "10.1093/ije/dyaf217",
+  "openalex_id": "https://openalex.org/W7118092012",
+  "pmcid": "PMC12758014",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf217",
+  "authors": [
+    "Kathryn Taylor",
+    "Julie McLellan",
+    "Caroline Kristunas",
+    "Clare Bankhead",
+    "Nicola Pidduck",
+    "Nia Roberts",
+    "Rafael Perera",
+    "Karla Hemming"
+  ],
+  "published": "2025-12-04",
+  "abstract": "BACKGROUND: The stepped-wedge cluster randomized trial (SW-CRT) is a pragmatic complex design that can be difficult to implement. We aimed to summarize the reported problems and responses to problems in studies recently published after the publication of the reporting guidelines for SW-CRTs. METHODS: We searched the literature for SW-CRTs published between 9 November 2018 and 23 February 2021 to identify reported SW-CRT-related problems (defined as relating to the components of the design, i.e. involving clusters and the staggered intervention implementation) and responses to problems. We carried out a thematic analysis to derive descriptive themes and overarching analytical themes. RESULTS: Among 84 included SW-CRTs, 62 (74%) reported 107 problems related to the SW-CRT design and 38 responses to 36 problems were reported by 24 trials. The \"problems\" formed six descriptive problem themes: \"participant recruitment,\" \"cluster issues\" (e.g. cluster merger or dropout), \"internal factors\" (e.g. logistic or administrative issues), \"external factors\" (e.g. weather or religious events), \"outcome measurement\" (e.g. practicalities around measurement of repeated outcomes), and \"intervention implementation\" (e.g. delays or contamination). The \"responses\" formed six descriptive themes: \"adding new clusters,\" \"modifying the randomization,\" \"reducing contamination,\" \"changing outcomes,\" \"intention-to-treat,\" and \"modifying the analysis.\" CONCLUSION: SW-CRTs commonly run into problems. Two overarching and conflicting analytical problem themes emerged: the \"struggle to adhere to the protocol,\" given the defining features of the SW-CRT design, when faced against \"real-life pressures\" created by internal and external factors. Further research is needed to explore whether responses to these problems have resource or integrity ramifications.",
+  "data_availability": "Data Availability StatementData are presented or reported in published articles, which are publicly available. In addition, data from several supplementary tables were merged into an Excel file to facilitate manual searching. This file is available from GitHub at https://github.com/Kathy-Taylor/SWD-SR.",
+  "datasets": [
+    {
+      "url": "https://github.com/Kathy-Taylor/SWD-SR",
+      "platform": "GitHub",
+      "context": "Data Availability StatementData are presented or reported in published articles, which are publicly available. In addition, data from several supplementary tables were merged into an Excel file to facilitate manual searching. This file is available from GitHub at https://github.com/Kathy-Taylor/SWD-"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12758014?pdf=render"
+}

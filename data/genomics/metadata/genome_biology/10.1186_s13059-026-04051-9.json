@@ -1,0 +1,19 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "MRBEE-TL: improving causal effect estimation in multi-ancestry multivariable Mendelian randomization with transfer learning",
+  "doi": "10.1186/s13059-026-04051-9",
+  "openalex_id": "https://openalex.org/W7143474780",
+  "pmcid": "PMC13159297",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04051-9",
+  "authors": [
+    "Yihe Yang",
+    "Xiaofeng Zhu"
+  ],
+  "published": "2026-03-31",
+  "abstract": "Multivariable Mendelian randomization has been largely applied to individuals of European ancestry, due to the larger sample sizes available in European GWAS. We introduce MRBEE-TL, one of the first multi-ancestry multivariable Mendelian randomization methods, which combines transfer learning with bias-corrected estimating equations to improve power in underpowered ancestries and to assess cross-ancestry heterogeneity of disease risk factors. In simulations, MRBEE-TL consistently outperforms MR methods that rely solely on ancestry-specific GWAS data. In real data analyses, MRBEE-TL not only identifies ancestry-consistent and ancestry-specific causal effects missed by conventional methods, but also improves power in underpowered ancestries.",
+  "data_availability": "Supplementary Information Additional file 1. Supplementary materials of real data analysis, simulations, and methods, including supplementary figures.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13159297?pdf=render"
+}

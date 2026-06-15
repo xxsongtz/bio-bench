@@ -1,0 +1,26 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "System drift in the evolution of plant meristem development",
+  "doi": "10.1371/journal.pgen.1012089",
+  "openalex_id": "https://openalex.org/W7148660471",
+  "pmcid": "PMC13075796",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012089",
+  "authors": [
+    "Pjotr L. van der Jagt",
+    "Steven Oud",
+    "Renske M. A. Vroomans"
+  ],
+  "published": "2026-04-03",
+  "abstract": "Developmental system drift (DSD) is a process where a phenotypic trait is conserved over evolutionary time, while the genetic basis for the trait changes. DSD has been identified in models with simpler genotype-phenotype maps (GPMs), such as RNA folding, however the extent of DSD in more complex GPMs, such as developmental pattern formation, is debated. To investigate the occurrence of DSD in complex developmental GPMs, we constructed a multi-scale computational model of the evolution of gene regulatory networks (GRNs) governing plant meristem (stem cell niche) development. We found that, during adaptation, some regulatory interactions became essential for the correct expression of stem cell niche genes. These regulatory interactions were subsequently conserved for thousands of generations. Nevertheless, we observed that these deeply conserved regulatory interactions could be lost over an extended period of stabilising evolution. These losses were compensated by changes elsewhere in the GRN, which then became conserved as well. This gain and loss of regulatory interactions resulted in a continual cis-regulatory rewiring in which accumulated changes caused changes in the expression of several genes. Using two publicly available datasets we found frequent changes in conserved non-coding sequences across six evolutionarily divergent plant species, and showed that these changes do not correlate with changes in gene expression patterns, demonstrating the occurrence of DSD. These findings align with the results from our computational model, showing that DSD is pervasive in the evolution of complex developmental systems.",
+  "data_availability": "Data Availability StatementThe code and scripts for running and analysing the evolutionary simulations, and the bioinformatic analysis can be found at: https://gitlab.developers.cam.ac.uk/slcu/teamrv/publications/vanderjagt_2025. The publicly available datasets we used for our bioinformatic analysis are the Schuster dataset: https://github.com/schustischuster/evoGE/tree/master, and the Conservatory Project dataset: https://conservatorycns.com/dist/pages/conservatory/analysis.php.",
+  "datasets": [
+    {
+      "url": "https://github.com/schustischuster/evoGE/tree/master",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe code and scripts for running and analysing the evolutionary simulations, and the bioinformatic analysis can be found at: https://gitlab.developers.cam.ac.uk/slcu/teamrv/publications/vanderjagt_2025. The publicly available datasets we used for our bioinformatic analysis"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13075796?pdf=render"
+}

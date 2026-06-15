@@ -1,0 +1,53 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "A H3K27me3 reader complex couples H3K27me3 accumulation to nascent transcription of transposable elements in Paramecium",
+  "doi": "10.1186/s13059-026-04045-7",
+  "openalex_id": "https://openalex.org/W7143487155",
+  "pmcid": "PMC13159322",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04045-7",
+  "authors": [
+    "Thomas Balan",
+    "Ambre Petitalot",
+    "Julien Richard Albert",
+    "Louise Abbou",
+    "Guillaume Chevreux",
+    "Bassem Al-Sady",
+    "Bihter Özdemir Aygenli",
+    "Till Bartke",
+    "Raphaël Margueron",
+    "Sandra Duharcourt"
+  ],
+  "published": "2026-03-30",
+  "abstract": "BACKGROUND: The ability to deposit histone H3K27-trimethyl (me3) marks is essential for transcriptional repression by Polycomb Repressive Complex 2 (PRC2). This is largely attributed to Polycomb repressive complex 1 (PRC1), whose recruitment is H3K27me3-dependent. Yet it is unclear how H3K27me3 contributes to transcription regulation independently of PRC1. RESULTS: To address this question, we identified H3K27me3-binding proteins in the unicellular eukaryote Paramecium where PRC2 targets transposable elements (TEs) and PRC1 is absent. We show that the chromodomain protein Firefly is a H3K27me3 reader in vitro and accumulates onto TEs in a H3K27me3-dependent manner. We also identify Firefly interactors: Sleepy, a coiled-coil containing protein and TfIIs4, a transcription elongation factor. We show that Firefly, Sleepy and TfIIs4 are jointly required in vivo for correct H3K27me3 accumulation and nascent transcription at TEs. CONCLUSIONS: This positive feedback loop to enrich H3K27me3 at TEs is analogous to self-reinforcing loops leading to H3K9 methylation at repeats in fungi, plants and animals. Our work reveals a unique association between H3K27me3 readers and active transcription.",
+  "data_availability": "Data Availability StatementAll datasets described in this study are publicly available. The sequencing data generated during the current study are available in the European Nucleotide Archive (ENA) at https://www.ebi.ac.uk/ena/browser/view/PRJEB106600 [99]. Previously published datasets used in this study were retrieved from public repositories as described in the original publications [17, 20, 28, 39, 53, 62]. Additional file 1: Table S3 provides information regarding the sequencing data, accession numbers, and mapping statistics for all datasets, either generated in this study or previously published. All bioinformatics scripts used to analyse data in this study have been deposited on GitHub (https://www.github.com/ThomasBalan/Sleepy_paper/tree/v1) [100] under GNU General Public License v3.0 and archived in Zenodo (10.5281/zenodo.18860375) [101]. Mass spectrometry raw data generated during the current study were deposited in the PRoteomics IDEntifcations database (PRIDE) at https://www.ebi.ac.uk/pride/ under accession number PXD065449 [102]. A table with the statistical analysis of the quantitative proteomics data can be found in Zenodo (10.5281/zenodo.18267557) [48]. Plasmid maps, uncropped blots, statistical data, and numerical data used in this article can be found in Zenodo (10.5281/zenodo.18267557) [48]. Raw microscopy images displayed in the figures or used for quantification have been deposited on BioImage Archive (10.6019/S-BIAD3020) [103].",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB106600",
+      "platform": "ENA",
+      "context": "Data Availability StatementAll datasets described in this study are publicly available. The sequencing data generated during the current study are available in the European Nucleotide Archive (ENA) at https://www.ebi.ac.uk/ena/browser/view/PRJEB106600 [99]. Previously published datasets used in this"
+    },
+    {
+      "url": "https://www.github.com/ThomasBalan/Sleepy_paper/tree/v1",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll datasets described in this study are publicly available. The sequencing data generated during the current study are available in the European Nucleotide Archive (ENA) at https://www.ebi.ac.uk/ena/browser/view/PRJEB106600 [99]. Previously published datasets used in this"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/",
+      "platform": "PRIDE",
+      "context": "Data Availability StatementAll datasets described in this study are publicly available. The sequencing data generated during the current study are available in the European Nucleotide Archive (ENA) at https://www.ebi.ac.uk/ena/browser/view/PRJEB106600 [99]. Previously published datasets used in this"
+    },
+    {
+      "url": "https://github.com/ThomasBalan/Sleepy_paper/tree/v1",
+      "platform": "GitHub",
+      "context": "100. Balan T, al. Custom scripts for sequencing analysis for “A H3K27me3 reader complex couples H3K27me3 accumulation to nascent transcription of transposable elements in Paramecium”. Github. 2026. https://github.com/ThomasBalan/Sleepy_paper/tree/v1"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD065449",
+      "platform": "PRIDE",
+      "context": "102. Balan T, al. Proteomics raw data for “A H3K27me3 reader complex couples H3K27me3 accumulation to nascent transcription of transposable elements in Paramecium”. PRIDE. 2026. https://www.ebi.ac.uk/pride/archive/projects/PXD065449"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13159322?pdf=render"
+}

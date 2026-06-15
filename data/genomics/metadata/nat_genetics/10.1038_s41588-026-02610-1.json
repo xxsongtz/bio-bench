@@ -1,0 +1,23 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Accurate, scalable and cross-platform cell identification for high-resolution spatial transcriptomics",
+  "doi": "10.1038/s41588-026-02610-1",
+  "openalex_id": "https://openalex.org/W7161834837",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02610-1",
+  "authors": [
+    "Dongqing Sun",
+    "Lele Zhang",
+    "Tong Han",
+    "Qiu Wu",
+    "Peng Zhang",
+    "Chenfei Wang"
+  ],
+  "published": "2026-05-20",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

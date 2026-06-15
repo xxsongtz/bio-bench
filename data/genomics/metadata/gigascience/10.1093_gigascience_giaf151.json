@@ -1,0 +1,29 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Improved reference assembly and core collection resequencing to facilitate exploration of important agronomical traits for the improvement of oilseed crop, <i>Carthamus tinctorius</i> L",
+  "doi": "10.1093/gigascience/giaf151",
+  "openalex_id": "https://openalex.org/W4417241205",
+  "pmcid": "PMC12888819",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf151",
+  "authors": [
+    "Megha Sharma",
+    "Varun Bhardwaj",
+    "Praveen Kumar Oraon",
+    "Shivani Choudhary",
+    "Heena Ambreen",
+    "Rohit Shukla",
+    "Harsha Rayudu Jamedar",
+    "Ajitha Vijjeswarapu",
+    "Vandana Jaiswal",
+    "P. Kadirvel",
+    "Arun Jagannath",
+    "Shailendra Goel"
+  ],
+  "published": "2025-12-11",
+  "abstract": "BACKGROUND: Safflower (Carthamus tinctorius L.) is a drought-resilient oilseed crop. Besides producing edible oil rich in oleic and linoleic acids, it is also used in biofuels, cosmetics, coloring dyes, pharmaceuticals, and nutraceuticals. Despite its significant economic uses, the availability of genetic and genomic resources in safflower is limited. RESULTS: We report an improved de novo genome assembly of safflower (Safflower_A2). A chromosome-level assembly of 1.15 Gb with telomeres and centromeric repeats was constructed using PacBio HiFi reads, optical maps, Illumina short reads, and Hi-C sequencing. Safflower_A2 shows better contiguity, completeness, and high-quality annotation than previous assemblies. The assembly was further validated with the help of a single-nucleotide polymorphism (SNP)-based linkage map. A genome-wide survey identified genes for comprehensive exploration of disease resistance in the safflower. Employing the de novo genome assembly as a reference, we used resequencing data of a global core collection of 123 accessions to carry out an SNP-based genome-wide association study, which identified significant associations for several traits and their haplotypes of agronomic value, including seed oil content. Resequencing data were also applied for a pan-genome analysis, which provided critical insights into genome diversity, identifying an additional ~11,000 genes and their functional enrichment that will be useful for region-specific breeding lines. CONCLUSION: Our study provides insights into the genomic architecture of safflower by leveraging an improved genome assembly and annotation. Additionally, resources, including a high-density linkage map, marker-trait associations, and pan-genome development in this study, provide valuable resources for use in breeding and crop improvement programs by the global research community.",
+  "data_availability": "Data AvailabilityThe raw sequencing data and genome assembly generated during this study have been deposited at NCBI under the BioProject PRJNA1089929. Genome assembly, functional annotation, protein, and transcript sequence files of the pan-genome assembly and its annotation and PAV matrix are available at the Safflower Genome Resource (SGR) [155]. All additional supporting data are available in the GigaScience repository, GigaDB [156].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12888819?pdf=render"
+}

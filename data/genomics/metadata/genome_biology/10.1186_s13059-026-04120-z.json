@@ -1,0 +1,25 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Real-time search-assisted multiplexed quantitative proteomics reveals system-wide cryptic translation initiation in human cancer cells",
+  "doi": "10.1186/s13059-026-04120-z",
+  "openalex_id": "https://openalex.org/W7162540661",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04120-z",
+  "authors": [
+    "Hiroko Kozuka‐Hata",
+    "Tomoko Hiroki",
+    "Aya Kitamura",
+    "Naoaki Miyamura",
+    "Tetsu Akiyama",
+    "Jun-ichiro Inoue",
+    "Kouhei Tsumoto",
+    "Masaaki Oyama"
+  ],
+  "published": "2026-05-28",
+  "abstract": "BACKGROUND: It is generally considered that eukaryotic translation initiation prominently occurs from the first AUG codon by ribosomal scanning from the 5-cap end of each mRNA. In order to identify cryptic internal translation initiation sites defined by alternative AUG codons on a proteome-wide scale, we generate a customized amino acid sequence database which contain differential AUG-guided tryptic peptide fragments computationally predicted from well-curated Swiss-Prot human protein reference sequences and applied it for high-resolution mass spectrometry-based proteomic analysis. RESULTS: The ultra-deep proteomic detection based on the real-time search platform on Orbitrap Eclipse Tribrid mass spectrometry system leads to identification of not only more than 26,000 unique peptides from already annotated human protein coding sequences but also 794 novel peptide fragments defined by alternative downstream translation initiation in human cancer cells. Very notably, Tandem Mass Tag-based multiplex quantitative analysis of patient-derived glioblastoma initiating cells uncovers epidermal growth factor-dependent translational regulation on a wide range of differential AUG-guided non-canonical proteoforms as well as cancer-related transcription factors and cell cycle/cell division regulators in a cell-type specific manner. CONCLUSIONS: Our study provides the first proteome-wide evidence of downstream AUG-guided cryptic translation initiation dynamics in human cancer cells.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

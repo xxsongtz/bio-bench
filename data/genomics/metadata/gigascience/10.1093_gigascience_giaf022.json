@@ -1,0 +1,23 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "High-fidelity wheat plant reconstruction using 3D Gaussian splatting and neural radiance fields",
+  "doi": "10.1093/gigascience/giaf022",
+  "openalex_id": "https://openalex.org/W4408956580",
+  "pmcid": "PMC11945317",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf022",
+  "authors": [
+    "Lewis A G Stuart",
+    "Darren M. Wells",
+    "Jonathan A. Atkinson",
+    "Simon Castle-Green",
+    "Jack Walker",
+    "Michael P. Pound"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: The reconstruction of 3-dimensional (3D) plant models can offer advantages over traditional 2-dimensional approaches by more accurately capturing the complex structure and characteristics of different crops. Conventional 3D reconstruction techniques often produce sparse or noisy representations of plants using software or are expensive to capture in hardware. Recently, view synthesis models have been developed that can generate detailed 3D scenes, and even 3D models, from only RGB images and camera poses. These models offer unparalleled accuracy but are currently data hungry, requiring large numbers of views with very accurate camera calibration. RESULTS: In this study, we present a view synthesis dataset comprising 20 individual wheat plants captured across 6 different time frames over a 15-week growth period. We develop a camera capture system using 2 robotic arms combined with a turntable, controlled by a re-deployable and flexible image capture framework. We trained each plant instance using two recent view synthesis models: 3D Gaussian splatting (3DGS) and neural radiance fields (NeRF). Our results show that both 3DGS and NeRF produce high-fidelity reconstructed images of a plant subject from views not captured in the initial training sets. We also show that these approaches can be used to generate accurate 3D representations of these plants as point clouds, with 0.74-mm and 1.43-mm average accuracy compared with a handheld scanner for 3DGS and NeRF, respectively. CONCLUSION: We believe that these new methods will be transformative in the field of 3D plant phenotyping, plant reconstruction, and active vision. To further this cause, we release all robot configuration and control software, alongside our extensive multiview dataset. We also release all scripts necessary to train both 3DGS and NeRF, all trained models data, and final 3D point cloud representations. Our dataset can be accessed via https://plantimages.nottingham.ac.uk/ or https://https://doi.org/10.5524/102661. Our software can be accessed via https://github.com/Lewis-Stuart-11/3D-Plant-View-Synthesis.",
+  "data_availability": "Data AvailabilityOur main dataset and data further supporting this work are openly available at https://plantimages.nottingham.ac.uk [11] and in the GigaScience repository, GigaDB [12].Our dataset annotation is available at the DOME Registry [67].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC11945317?pdf=render"
+}

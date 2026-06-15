@@ -1,0 +1,29 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Histone acetylation-dependent clustering of BRD2 instructs transcription dynamics",
+  "doi": "10.1038/s41588-026-02533-x",
+  "openalex_id": "https://openalex.org/W7152434143",
+  "pmcid": "PMC13083254",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02533-x",
+  "authors": [
+    "Niyazi Umut Erdogdu",
+    "Sukanya Guhathakurta",
+    "Ronald Oellers",
+    "Maria Shvedunova",
+    "José A. Morín",
+    "Eric M. Patrick",
+    "Janine Seyfferth",
+    "Ward Deboutte",
+    "Alejandro Gómez-Aulí",
+    "Gerhard Mittler",
+    "Ibrahim I. Cissé",
+    "Asifa Akhtar"
+  ],
+  "published": "2026-04-01",
+  "abstract": "Bromodomain (BD) and extra-terminal domain (BET) proteins are key regulators of RNA polymerase II (Pol II)-mediated transcription and their BDs represent promising drug targets. Yet, the interplay between histone acetylation and the chromatin dynamics of individual BET proteins with respect to transcriptional regulation is not fully understood. Here in mouse embryonic stem cells, we uncover an essential role of BRD2 in maintaining Pol II recruitment at promoters through its interaction with TFIID, which becomes particularly critical under the conditions of impaired pause release. Combining rapid protein degradation, chemogenomics and super-resolution microscopy, we show that MOF-mediated histone H4 acetylation promotes BRD2 chromatin association, which in turn enables BRD2 clustering. Accordingly, MOF depletion or deletion of the BRD2's intrinsically disordered region largely recapitulates defects in promoter enrichment and clustering of the transcription machinery observed upon BRD2 loss. Thus, these findings support a model in which histone acetylation-dependent spatiotemporal dynamics of BRD2 coordinate the transcription machinery to regulate transcription initiation.",
+  "data_availability": "Supplementary information Supplementary InformationSupplementary Methods and Notes 1–5. Reporting Summary Supplementary Table 1BRD2 interactome dataset. Supplementary Table 2Oligonucleotide sequences usedin this study. Supplementary Table 3List of ERCC spike-ins for TT-seq. Supplementary Video 1Live cell imaging of BRD2-mEGFP in mESCs upon flavopiridol treatment.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13083254?pdf=render"
+}

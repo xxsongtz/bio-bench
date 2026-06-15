@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "SpaNiche: spatial niche analysis to explore colocalization patterns and cellular interactions in spatial transcriptomics data",
+  "doi": "10.1186/s13059-026-04069-z",
+  "openalex_id": "https://openalex.org/W7155045354",
+  "pmcid": "PMC13231777",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04069-z",
+  "authors": [
+    "Siyuan Huang",
+    "Qinghua Ran",
+    "Jie Tang",
+    "Xiaochen Wang",
+    "Junqing Xi",
+    "S X",
+    "Ruibin Xi"
+  ],
+  "published": "2026-04-21",
+  "abstract": "We propose a computational framework for spatial niche analysis (SpaNiche) in spatial transcriptomics data to uncover colocalization patterns and infer potential ligand-receptor interactions. SpaNiche leverages graph-regularized joint non-negative matrix factorization to integrate information from cell abundance and ligand-receptor expression, identifying spatial colocalization patterns among cell types while providing insights into associated ligand-receptor interactions. Besides, SpaNiche employs consensus clustering to define \"ecotypes\", enhancing its utility in multi-sample spatial transcriptomics datasets. We investigate microenvironmental ecotypes in colorectal cancer, prostate cancer and cerebral cortex in early Alzheimer's disease, highlighting the broad applicability in dissecting complex colocalization patterns within spatial tissue microenvironments.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231777?pdf=render"
+}

@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "A positive feedback loop between sensory and octopaminergic neurons underlies nociceptive plasticity in Drosophila larvae",
+  "doi": "10.1371/journal.pgen.1012122",
+  "openalex_id": "https://openalex.org/W7157860542",
+  "pmcid": "PMC13152156",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012122",
+  "authors": [
+    "Jean-Christophe Boivin",
+    "Yi Q Zhao",
+    "Jiayi Zhu",
+    "Jared T. Dakin",
+    "Jing Ning",
+    "Tomoko Ohyama"
+  ],
+  "published": "2026-04-28",
+  "abstract": "Adaptive modulation of nociceptive behaviour based on prior experience is essential for responding effectively to environmental threats. In Drosophila larvae, nociceptive escape behaviours are robust and stereotyped, yet emerging evidence suggests this can be modulated by experience and internal state. Here, we demonstrate that repeated activation of nociceptive sensory neurons enhances both the likelihood and intensity of nocifensive rolling, reflecting a form of behavioural sensitization. This heightened responsiveness is accompanied by a sustained increase in activity within nociceptive sensory neurons, suggesting that plasticity arises, at least in part, within the sensory compartment. We identified the neuromodulator octopamine as a critical regulator of the sensitization: signalling through the octopamine receptor OAMB is required to sustain elevated nociceptive gain, and feedback from one of octopaminergic neurons class, the ventral unpaired median (VUM) neurons, amplifies sensory neuron output. Together, these findings reveal an experience-dependent positive feedback loop in the nociceptive system, where neuromodulatory circuits tune behavioural output.",
+  "data_availability": "Data Availability StatementAll relevant data are within the paper and its Supporting information files. Original behavior data and imaging data in this manuscript are deposited in https://doi.org/10.5683/SP3/GNIVCE.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13152156?pdf=render"
+}

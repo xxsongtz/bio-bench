@@ -1,0 +1,21 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: The foraging gene coordinates brain and heart networks to modulate socially cued interval timing in Drosophila",
+  "doi": "10.1371/journal.pgen.1012140",
+  "openalex_id": "https://openalex.org/W7160301487",
+  "pmcid": "PMC13143117",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012140",
+  "authors": [
+    "Hongyu Miao",
+    "wenjing Li",
+    "Yongwen Huang",
+    "Woo Jae Kim"
+  ],
+  "published": "2026-05-05",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1011752.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13143117?pdf=render"
+}

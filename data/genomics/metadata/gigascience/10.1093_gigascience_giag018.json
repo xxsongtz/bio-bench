@@ -1,0 +1,43 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "ChronoRoot 2.0: an open AI-powered platform for 2D temporal plant phenotyping",
+  "doi": "10.1093/gigascience/giag018",
+  "openalex_id": "https://openalex.org/W7132819643",
+  "pmcid": "PMC13042295",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag018",
+  "authors": [
+    "Nicolás Gaggion",
+    "Noelia A Boccardo",
+    "Rodrigo Bonazzola",
+    "María Florencia Legascue",
+    "María Florencia Mammarella",
+    "Florencia Sol Rodriguez",
+    "Federico Emanuel Aballay",
+    "Florencia Belén Catulo",
+    "Andana Barrios",
+    "Luciano J Santoro",
+    "Franco Accavallo",
+    "Santiago Nahuel Villarreal",
+    "Leonardo I Pereyra-Bistrain",
+    "Moussa Benhamed",
+    "Martin Crespi",
+    "Martiniano María Ricardi",
+    "Ezequiel Petrillo",
+    "Thomas Blein",
+    "Federico Ariel",
+    "Enzo Ferrante"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Plant developmental plasticity, particularly in root system architecture, is fundamental to understanding adaptability and agricultural sustainability. Existing automated phenotyping solutions face limitations, including binary segmentation approaches, restricted structural analysis capabilities, and text-based interfaces that limit accessibility, with most focusing solely on root structures while overlooking valuable information from simultaneous analysis of multiple plant organs. FINDINGS: ChronoRoot 2.0 builds upon established low-cost hardware while significantly enhancing software capabilities and usability. The system employs nnUNet architecture for multi-class segmentation, demonstrating significant accuracy improvements while simultaneously tracking 6 distinct plant structures encompassing root, shoot, and seed components: main root, lateral roots, seed, hypocotyl, leaves, and petiole. This architecture enables easy retraining and incorporation of additional training data without requiring machine learning expertise. The platform introduces dual specialized graphical interfaces: a Standard Interface for detailed architectural analysis with novel gravitropic response parameters and a Screening Interface enabling high-throughput analysis of multiple plants through automated tracking. Functional principal component analysis integration enables discovery of novel phenotypic parameters through temporal pattern comparison. We demonstrate multi-species analysis, with Arabidopsis thaliana and Solanum lycopersicum, both morphologically distinct plant species. Three use cases in Arabidopsis thaliana and validation with tomato seedlings demonstrate enhanced capabilities: circadian growth pattern characterization, gravitropic response analysis in transgenic plants, and high-throughput etiolation screening across multiple genotypes. CONCLUSIONS: ChronoRoot 2.0 maintains the low-cost, modular hardware advantages of its predecessor while dramatically improving accessibility through intuitive graphical interfaces and expanded analytical capabilities. The open-source platform makes sophisticated temporal plant phenotyping more accessible to researchers without computational expertise. SOFTWARE AVAILABILITY: https://chronoroot.github.io.",
+  "data_availability": "Data availabilityThe data supporting the findings of this study consists of multiple components.The complete source code of ChronoRoot 2.0, including the implementation of all analysis methods described in this paper, is freely available under the GNU General Public License v3.0 [19]. This repository contains the full software implementation and comprehensive documentation to set up the system and utilize the software.The annotated image dataset used for training and validation contains 911 infrared images of Arabidopsis thaliana seedlings and 480 images of tomato with expert annotations for multiclass segmentation. This dataset is publicly available without restrictions [20]. The dataset includes both raw images and their corresponding multi-class segmentation masks in.nii.gz format, as directly generated in the manual annotations made by our biologists. Scripts to convert to nnUNet’s standardized structure for 2D images are also provided within the GitHub repo, generating the correct splits to avoid mixing videos in training, validation, and test partitions.To facilitate reproducibility and allow users to familiarize themselves with the different analysis modules, we provide 4 complete demo datasets covering the scenarios presented in this paper. These datasets are available within the Apptainer and Docker images [21], via the ChronoRoot website [22], and as Supplementary Material to this manuscript: Detailed root analysis: a video for RSA characterization of individual Arabidopsis plants. Germination screening: a video containing hundreds of seeds to test the germination analysis module. Etiolation screening: a video of seedlings grown in darkness for testing hypocotyl growth rates. Tomato comparison: a pair of videos of tomatos illustrating cross-species capability.To facilitate deployment and ensure reproducibility across different computing environments, we provide a pre-configured Docker image [21]. This image includes all necessary dependencies and can be used without any installation requirements beyond Docker itself.All additional supporting data are available in the GigaScience repository, GigaDB [23].",
+  "datasets": [
+    {
+      "url": "https://github.com/ChronoRoot/ChronoRoot2",
+      "platform": "GitHub",
+      "context": "19. Gaggion N, Boccardo N A, Bonazzola R, et al. ChronoRoot 2.0 Main Source Code Repository. 2026. https://github.com/ChronoRoot/ChronoRoot2. Accessed 25 February 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13042295?pdf=render"
+}

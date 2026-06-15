@@ -1,0 +1,21 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Incentivizing Kidney Transplants While Safeguarding Equity",
+  "doi": "10.1001/jama.2026.8838",
+  "openalex_id": "https://openalex.org/W7163364981",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.8838",
+  "authors": [
+    "Courtney M. Rentas",
+    "Lisa M. McElroy",
+    "Silas P. Norman",
+    "Kyle H. Sheetz"
+  ],
+  "published": "2026-06-03",
+  "abstract": "This Viewpoint discusses the US Centers for Medicare &amp;amp;amp; Medicaid Services’ Increasing Organ Transplant Access Model and outlines pathways to monitor the implementation of the model to ensure equitable access for all patients.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

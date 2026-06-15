@@ -1,0 +1,22 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Epidemiology of cardiometabolic multiple long-term conditions",
+  "doi": "10.1016/s0140-6736(26)00606-9",
+  "openalex_id": "https://openalex.org/W7163873007",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00606-9/fulltext",
+  "authors": [
+    "Kamlesh Khunti",
+    "Francesco Zaccardi",
+    "R Mehta",
+    "Edward W Gregg",
+    "Shivani Misra"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,33 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "SMIntegration: A web tool for comprehensive spatial metabolomics and transcriptomics integrated analysis and visualization",
+  "doi": "10.1093/gigascience/giag033",
+  "openalex_id": "https://openalex.org/W7140167884",
+  "pmcid": "PMC13159472",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag033",
+  "authors": [
+    "Haoke Deng",
+    "Xiaolian Ning",
+    "Xun Lin",
+    "Liang Zong",
+    "Shanqiao Zheng",
+    "Yun Zhao",
+    "Jing Wang",
+    "Lingyun Chen",
+    "Jin Zi",
+    "Zhanlong Mei"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Current tools for spatial omics analysis often face challenges in performing integrated transcriptomics and metabolomics analysis, in-depth biological interpretation, and user-friendly operation. To address this, we developed SMIntegration, the first web-based graphical platform designed specifically for integrated spatial metabolomics and transcriptomics analysis. Built with R/Shiny and deployed using Docker containerization, the platform provides a complete integration workflow, starting from pre-processed spatial features through to functional annotation. Its core functions include (1) automated and interactive spatial registration; (2) cross-modal spatial pattern recognition; (3) flexible differential analysis of genes and mass features based on clustering results, user-defined regions, or cell type annotations; and (4) group-specific gene-metabolite network construction and interactive visualization. Using adjacent mouse brain coronal sections (Stereo-seq transcriptomics and AFADESI-MS metabolomics) as an example, SMIntegration successfully identified both the periaqueductal gray and subcommissural organ, which were missed by single-modality clustering. Cell type analysis revealed an association between astrocyte-enriched GABA metabolism and Slc6a11, while a comparison between the cornu ammonis region and the midbrain periaqueductal gray dissected glutamatergic and endogenous cannabinoid signaling pathway modules. With a zero-code interface, SMIntegration enables a wide range of researchers to deeply explore gene-metabolite interaction mechanisms within microenvironments during development, homeostasis, and disease.",
+  "data_availability": "Data availabilityAll resources described in this study are publicly available. The raw spatial metabolomics and spatial transcriptomics data from mouse brain tissue, as well as the derived processed peak intensity tables, have been deposited in the China National Center for Bioinformation (CNCB) OMIX database. The spatial metabolomics and transcriptomics data are accessible under accession number OMIX011674 [43]. The processed data is available in GitHub repository [44].",
+  "datasets": [
+    {
+      "url": "https://github.com/mzlab-research/SMIntegration/tree/main/spatialdata",
+      "platform": "GitHub",
+      "context": "44. SMIntegration . GitHub Repository. https://github.com/mzlab-research/SMIntegration/tree/main/spatialdata. Accessed 1 September 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13159472?pdf=render"
+}

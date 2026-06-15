@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Recurrent sex chromosome turnover mediated by distinct ARR17 and PISTILLATA duplications in willows",
+  "doi": "10.1186/s13059-026-04026-w",
+  "openalex_id": "https://openalex.org/W7135018955",
+  "pmcid": "PMC13097978",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04026-w",
+  "authors": [
+    "Yuan Wang",
+    "Zhi‐Qing Xue",
+    "Rengang Zhang",
+    "Zhi-Ying Zhu",
+    "Elvira Hörandl",
+    "Xiaoru Wang",
+    "Yanfei Mao",
+    "Deborah Charlesworth",
+    "Li He"
+  ],
+  "published": "2026-03-12",
+  "abstract": "BACKGROUND: Sex chromosome turnovers evolve via translocation or duplication of established sex-determining genes, or their replacement by newly evolved ones. Few cases of replacements by new factors have been documented in dioecious plants, but are suspected in Salix, in which both XY and ZW systems occur, with sex-linked regions (SLRs) of different species on various chromosomes. The male-determining genes in XY species' SLRs are partial duplicates of autosomal ARR17-like genes and regulate the expression of downstream genes involved in stamen development by producing small RNAs that suppress the expression of intact copies. RESULTS: Here we describe phased chromosomal assemblies of three Salix species with a ZW system derived from an XY system, including four lineages of the Salix polyclona complex (six assemblies in total). Their SLRs are within the same repeat-rich pericentromeric region of chromosome 15 as in the willows with XY system. Although these Z- and W- SLRs carry intact and/or partial ARR17 duplicates, few RNA products are detectable in our sampled tissues. However, the W-SLRs include partial duplicates of PISTILLATA (PI), a stamen development gene. These are arranged in inverted repeats and express small interfering RNAs targeting the autosomal intact Salix PI gene, suggesting that they reduce its expression, and therefore act as maleness-suppressing factors. CONCLUSIONS: The turnover events involving intact ARR17 and partial PI duplications in the 15ZW clade I species involve pericentromeric regions that recombine rarely, making changes possible in these Salix species that would be unlikely in other genome regions.",
+  "data_availability": "Supplementary Information Additional file 1: Supplementary Figs. S1-S49. A single file containing all supplementary figures referenced in the manuscript. Captions and legends for each supplementary figure are included within the file.Additional file 2: Supplementary Tables. Tables S1–S23. A compiled multi-tab Excel file containing all supplementary tables referenced in the manuscript.Additional file 3: Supplementary text. Detailed methods for identifying sex-linked regions.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13097978?pdf=render"
+}

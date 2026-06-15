@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "A Rare Ebola Virus Is Spreading in the DRC—Here’s What to Know",
+  "doi": "10.1001/jama.2026.10042",
+  "openalex_id": "https://openalex.org/W7162778937",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.10042",
+  "authors": [
+    "Kate Schweitzer"
+  ],
+  "published": "2026-05-29",
+  "abstract": "This Medical News article discusses ongoing developments in the Ebola outbreak primarily in the Democratic Republic of the Congo and the challenges in containing the rare Bundibugyo virus, which has no vaccine or specific treatment.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

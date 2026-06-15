@@ -1,0 +1,19 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "The cellular landscape of i-motifs: genomic insights, methodological challenges, and the road ahead",
+  "doi": "10.1186/s13059-026-04044-8",
+  "openalex_id": "https://openalex.org/W7140080576",
+  "pmcid": "PMC13063574",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04044-8",
+  "authors": [
+    "Pallabi Sengupta",
+    "Nasim Sabouri"
+  ],
+  "published": "2026-03-23",
+  "abstract": "Non-canonical DNA structures add a dynamic layer of genome regulation beyond the classical double helix. I-motifs, cytosine-rich four-stranded DNA structures, are increasingly recognized as context-dependent regulators of genome function. Recent methodological advances, including i-motif-specific antibodies, in-cell NMR, and genome-wide profiling, have enabled their detection and functional interrogation. Here, we review progress in understanding i-motif formation, stability, and protein interactions, highlighting parallels and contrasts with G-quadruplex structures. We also discuss technical limitations, strategies for improving structure-specific resolution, and future opportunities to integrate biochemical, genomic, and imaging approaches to clarify the biological relevance and therapeutic potential of i-motifs.",
+  "data_availability": "Data availabilityThe proteomics dataset of putative i-motif binding proteins is re-analysed in this review and is available in jPOSTrepo under accession JPST003020 (https://repository.jpostdb.org/entry/JPST003020) and via the ProteomeXchange Consortium under accession PXD051188 (https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD051188).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13063574?pdf=render"
+}

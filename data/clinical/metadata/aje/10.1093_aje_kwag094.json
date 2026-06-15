@@ -1,0 +1,33 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Validity of influenza vaccine effectiveness calculations using a test-negative design in Thailand",
+  "doi": "10.1093/aje/kwag094",
+  "openalex_id": "https://openalex.org/W7158174911",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag094",
+  "authors": [
+    "Erica E. Zeno",
+    "Prabda Praphasiri",
+    "Wichan Bhunyakitikorn",
+    "Sutthichai Nakphook",
+    "Darunee Ditsungnoen",
+    "Wuttiphong Phakdeekul",
+    "Passakorn Ongarj",
+    "Ratchadaporn Ungchcharoen",
+    "Warinmad Kedthongma",
+    "Seesai Yeesoonsang",
+    "Kanlaya Sornwong",
+    "Chaninan Sonthichai",
+    "Anna N. Chard",
+    "William W. Davis",
+    "Martha P. Montgomery",
+    "Kriengkrai Prasert"
+  ],
+  "published": "2026-04-28",
+  "abstract": "Thailand uses a test-negative design to calculate influenza vaccine effectiveness (VE) annually for the Southern Hemisphere formulation and shares estimates with the World Health Organization to inform global vaccine strain selection. This study analyzed potential misclassification and confounding factors to evaluate validity of the test-negative design in Thailand. We retrospectively reviewed influenza sentinel surveillance data from June 2023-May 2024 and gathered information on vaccination history and health-seeking behavior. Cases were medically attended illnesses with positive influenza test results; non-cases had negative results for influenza and SARS-CoV-2. We compared VE using the routine approach with six scenarios, representing four potential threats to the validity of test-negative design studies. We assessed exposure (vaccination) misclassification, outcome (influenza) misclassification, and confounding by health-seeking behavior. Unmeasured confounding was evaluated by calculating VE against rhinovirus, an outcome unrelated to influenza vaccination. A total of 4709 patients were included, of which 328 (7.0%) were vaccinated against influenza. Under the routine approach, VE against medically attended influenza was 36.9% (95% confidence interval: 13.5%, 53.9%). In alternative scenarios, VE ranged from 32.4% to 42.8%, with overlapping 95% confidence intervals. These findings support the validity of Thailand's VE estimates and can inform improvements in surveillance procedures.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

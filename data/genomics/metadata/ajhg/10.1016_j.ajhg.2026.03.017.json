@@ -1,0 +1,28 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "A flexible and unified framework for single- and multi-outcome Mendelian randomization using summary statistics",
+  "doi": "10.1016/j.ajhg.2026.03.017",
+  "openalex_id": "https://openalex.org/W7154566241",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.03.017",
+  "authors": [
+    "Bowei Kang",
+    "David Li",
+    "Ke Xu",
+    "Jianhai Chen",
+    "Sihao Feng",
+    "J H. -C. Wang",
+    "Guimin Gao",
+    "Shinya Tasaki",
+    "Brandon L. Pierce",
+    "David A. Bennett",
+    "Lin Chen"
+  ],
+  "published": "2026-04-16",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

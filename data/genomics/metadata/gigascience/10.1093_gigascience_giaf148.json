@@ -1,0 +1,33 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "An integrative multiomics random forest framework for robust biomarker discovery",
+  "doi": "10.1093/gigascience/giaf148",
+  "openalex_id": "https://openalex.org/W4417156315",
+  "pmcid": "PMC12821379",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf148",
+  "authors": [
+    "Wei Zhang",
+    "Hanchen Huang",
+    "Lily Wang",
+    "Brian D. Lehmann",
+    "Xi Chen"
+  ],
+  "published": "2025-12-08",
+  "abstract": "BACKGROUND: High-throughput technologies now produce a wide array of omics data, from genomic and transcriptomic profiles to epigenomic and proteomic measurements. Integrating multiple omics layers measured on the same samples can reveal cross-layer molecular hubs that single-layer analyses miss. However, many existing integrative methods rely on linear assumptions or univariate feature importance, limiting their ability to capture nonlinear and interaction-driven dependencies across data modalities. RESULTS: We present an unsupervised, multivariate random forest (MRF) framework with an inverse minimal depth (IMD) importance to prioritize shared biomarkers across omics. In each forest, one layer serves as a multivariate response and the other as predictors; IMD summarizes how early a predictor (or response maximal splitting response variable) appears across trees, yielding interpretable, cross-layer feature rankings. We provide two IMD-based selection strategies and introduce an optional IMD power transform to enhance sensitivity to interaction signals. In extensive simulations spanning linear, nonlinear, and interaction regimes, our method matches sparse partial least squares/canonical correlation analysis under linear settings and outperforms them as nonlinearity increases, while adapted univariate ensemble learners (random forest, gradient boosting machine, XGBoost) underperform in the multivariate, unsupervised context. Applied to breast invasive carcinoma and colon adenocarcinoma in The Cancer Genome Atlas (TCGA), MRF-IMD identifies genes, CpGs, and microRNAs enriched for cancer-relevant pathways and yields more robust survival stratification than linear integrators with matched model sizes. In a TCGA pan-cancer analysis, MRF-IMD features achieve a higher Adjusted Rand Index than alternatives and recover coherent tumor-type clusters; in the Alzheimer's Disease Neuroimaging Initiative (ADNI), the integrative signature improves dementia progression stratification over a published methylation risk score. CONCLUSIONS: MRF-IMD provides a scalable and interpretable framework for multiomics integration that reliably identifies cross-layer biomarkers when nonlinear and interaction-driven dependencies are present. This approach advances robust biomarker discovery beyond the limits of linear integrative methods.",
+  "data_availability": "Data AvailabilityAll TCGA datasets (mRNA, miRNA, DNA methylation, and ATAC-seq) used in this study were obtained from UCSC Xena [23–26]. TCGA RNA-seq datasets were accessed using the TCGAbiolinks R package [59]. ADNI datasets were downloaded from the ADNI database under standard data-use agreements [27]. Scripts for data preprocessing are available in the manuscript’s GitHub repository [60].",
+  "datasets": [
+    {
+      "url": "https://github.com/BioinformaticsFMRP/TCGAbiolinks",
+      "platform": "GitHub",
+      "context": "59. TCGAbiolinks - An R/Bioconductor package for integrative analysis with TCGA data. Github Repository https://github.com/BioinformaticsFMRP/TCGAbiolinks"
+    },
+    {
+      "url": "https://github.com/TransBioInfoLab/multiRF-vs",
+      "platform": "GitHub",
+      "context": "60. Multi-omics random forest variable selection. Github Repository. 2025.; https://github.com/TransBioInfoLab/multiRF-vs."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12821379?pdf=render"
+}

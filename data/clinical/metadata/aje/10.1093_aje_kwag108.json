@@ -1,0 +1,18 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Taking heterogeneity seriously: black immigrant life expectancy in the United States",
+  "doi": "10.1093/aje/kwag108",
+  "openalex_id": "https://openalex.org/W7161715121",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag108",
+  "authors": [
+    "Elizabeth Wrigley‐Field"
+  ],
+  "published": "2026-05-14",
+  "abstract": "The article by Hendi and Clevenstine (Am J Epidemiol. 2026;XXX(XX):XXXX-XXXX) documents notably high life expectancy among US Black immigrants, accounting for almost 15% of the increased Black life expectancy between 1994 and 2019, as well as an extreme rise in mortality among Black immigrants during the Covid-19 pandemic. These results are credible in spite of significant data and analytic challenges intrinsic to the research question. They suggest the need for new avenues of research, including research that is attentive to substantial changes in Black immigrants' origins and situations; research that reinterprets Black/White trends in light of changing population composition; and research into the drivers of pandemic-era mortality. Much research in Black/White trends has homogenized the Black population, and these results dramatize the analytical weaknesses of failing to take heterogeneity seriously.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

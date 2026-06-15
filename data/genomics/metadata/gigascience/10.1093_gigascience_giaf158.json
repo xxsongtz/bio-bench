@@ -1,0 +1,26 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "The genomes of 5 mantises provide insights into sex chromosome evolution and Mantodea phylogeny clarification",
+  "doi": "10.1093/gigascience/giaf158",
+  "openalex_id": "https://openalex.org/W4417463750",
+  "pmcid": "PMC12908712",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf158",
+  "authors": [
+    "Hangwei Liu",
+    "Lihong Lei",
+    "Fan Jiang",
+    "Bo Zhang",
+    "Hengchao Wang",
+    "Yutong Zhang",
+    "Hanbo Zhao",
+    "Guirong Wang",
+    "Wei Fan"
+  ],
+  "published": "2025-12-18",
+  "abstract": "BACKGROUND: Praying mantises, members of the order Mantodea, play important roles in agriculture, medicine, bionics, and entertainment. However, the scarcity of genomic resources has hindered extensive studies on mantis evolution and behavior. RESULTS: Here, we present the chromosome-scale reference genomes of 5 mantis species: the European mantis (Mantis religiosa), Chinese mantis (Tenodera sinensis), triangle dead leaf mantis (Deroplatys truncata), orchid mantis (Hymenopus coronatus), and metallic mantis (Metallyticus violacea). The assembled genome sizes range from ∼2.3 to 4.2 Gb, with contig N50 size 1-109 Mb and 85%-99% of sequence anchored to chromosomes. The annotated protein-coding gene number ranges from 17,804 to 19,017, with a BUSCO complete rate of 96.7%-98.4%. We found that transposable element expansion is the major force governing genome size in Mantodea and suggest that translocations between the X chromosome and an autosome have occurred in the lineage of the family Mantidae. In addition, we found that the lineage of M. violacea has accumulated fewer substitutions than the lineages of other mantises. Furthermore, our genome-wide analyses showed that D. truncata is sister to H. coronatus compared with M. religiosa and T. sinensis, which helps resolve the phylogenic controversies of the Deroplatys genus. CONCLUSIONS: The high-quality genome assemblies of the 5 mantises provide a valuable resource for evolution studies of Mantodea and genetic improvement and breeding of beneficial biological control agents.",
+  "data_availability": "Data Availability StatementThe genomic and transcriptomic sequencing reads have been deposited in NCBI-SRA under accession PRJNA987019, PRJNA989593, PRJNA989036, PRJNA988270, and PRJNA989282 for M. religiosa, T. sinensis, D. truncata, H. coronatus, and M. violacea, respectively. The corresponding genome assemblies and annotations have been deposited at NCBI-Genome under the accessions JAUKNK000000000, JAUKNM000000000, JAUKNL000000000, JAUKNX000000000, and JAUJEO000000000 and are also available at Figshare [51–55]. Other data supporting this work are available in the GigaScience database, GigaDB [56].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12908712?pdf=render"
+}

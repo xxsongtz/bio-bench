@@ -1,0 +1,27 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "The transcription factor TaWRKY58 coordinates growth and drought sensitivity in wheat by repressing TaLRR and TaBCS1",
+  "doi": "10.1371/journal.pgen.1012124",
+  "openalex_id": "https://openalex.org/W7155509915",
+  "pmcid": "PMC13132433",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012124",
+  "authors": [
+    "Yazhou Zhang",
+    "Xinyao Cheng",
+    "Xinyu Yu",
+    "Gu AnYu",
+    "Xufei Zhao",
+    "Mei Deng",
+    "Guoyue Cheng",
+    "Qiang Xu",
+    "Qiantao Jiang",
+    "Yuming Wei"
+  ],
+  "published": "2026-04-24",
+  "abstract": "Balancing growth and stress adaptation is essential for optimizing crop productivity, yet the transcriptional mechanisms underlying this trade-off in wheat remain poorly understood. Here, we identify the WRKY transcription factor TaWRKY58 as a key repressor coordinating plant architecture and drought response. Loss-of-function mutants of TaWRKY58 exhibit increased plant height and early flowering, accompanied by elevated gibberellin levels, while overexpression restores wild-type phenotypes. Under drought stress, TaWRKY58 represses soluble sugar accumulation, and its mutants show enhanced drought tolerance. Using DAP-seq, we identified genome-wide binding sites of TaWRKY58 and uncovered a W-box-like motif enriched in its target promoters. Electrophoretic mobility shift and dual-luciferase assays confirmed that TaWRKY58 directly binds to and represses two key targets: TaLRR, encoding a leucine-rich repeat protein, and TaBCS1, encoding a mitochondrial AAA⁺ ATPase. Mutants of TaLRR and TaBCS1 display dwarfism and drought hypersensitivity, respectively, mirroring aspects of the TaWRKY58 overexpression phenotype. Our data support a model in which TaWRKY58 functions as a transcriptional repressor in a coherent regulatory module that fine-tunes growth and stress adaptation by modulating signaling and energy metabolism. This mechanism offers a potential strategy for breeding wheat with optimized yield stability under fluctuating environments.",
+  "data_availability": "Supporting informationS1 DataUnderlying numerical data.(XLSX)S1 FigPhylogenetic analysis of TaWRKY58 protein sequences in wheat by Neighbor-joining tree.The reported protein sequences and classification basis are as described previously [3]. The unreported protein sequences were obtained through Blast search of the reported protein sequences in EnsemblPlants (http://plants.ensembl.org/index.html), and all were confirmed through domain prediction. Bootstrap test of phylogeny was conducted with 10,000 replicates, and branch length values were displayed at the nodes of each proposed class.(TIF)S2 FigTranscriptional expression patterns of TaWRKY58 gene during wheat development or upon treatments with various treatment.A. The transcription levels (log2FC) of TaWRKY58 during wheat development based on public database (The Bio-Analytic Resource for Plant Biology: https://bar.utoronto.ca/). B. The transcription levels (log2FC) of TaWRKY58 under Fusarium pseudograminearum (Fp) and Fusarium graminearum (Fg) infection, NaCl, PEG6000, Phosphate (Pi), jasmonic acid (JA), abscisic acid (ABA) and salicylic acid (SA) stress based on WheatOmics 1.0 database [36].(TIF)S3 FigRestriction analysis identified PCR products amplified by dCAPS markers in two homozygous genotypes (WT and Δtawrky58 mutant).The red arrow represents Δtawrky58 mutant. The primers sequence listed in S1 Table.(TIF)S4 FigAuto-activation assay of TaWRKY58.A. Prediction of the self-activation region of TaWRKY58 and schematic diagram of the positions of different fragments. B. Auto-activation assay of TaWRKY58 in yeast.(TIF)S5 FigThe cross-section view of the tender part of the spike axis in Fig 4H.Scale bar = 100 μm.(TIF)S6 FigqPCR analysis of the expression levels of flowering- and GA biosynthesis-related genes in WT and Δtawrky58 mutants.Asterisks (*) above bars indicate significant differences (P ≤ 0.05) relative to controls (Student’s t-test). Three biological replicates were performed for each plant.(TIF)S7 FigqPCR analysis of the expression levels of drought stress-related genes in WT and Δtawrky58 plants.Asterisks (*) above bars indicate significant differences (P ≤ 0.05) relative to controls (Student’s t-test). Three biological replicates were performed for each plant.(TIF)S8 FigEffect of mutations in TaWRKY58, TaLRR, and TaBCS1 on wheat yield-related traits.Thousand kernel weight (A), grain length (B), and grain width (C) were measured for the indicated genotypes. No significant differences were observed between any of the mutants and their respective wild-type controls (Student’s t-test, P > 0.05). Data are presented as mean ± SD (n ≥ 10).(TIF)S9 FigSchematic of TaWRKY58 (A), TaLRR (B), and TaBCS1 (C) variations in wheat union database (http://wheat.cau.edu.cn/WheatUnion/).(TIF)S1 TableList of all primers used in the experimental procedures.(XLSX)S2 TableGenome-wide list of DNA sequences bound by TaWRKY58 as determined by DAP-seq analysis.(XLSB)S3 TableCandidate target genes identified by the presence of motif1 binding sites in their promoter regions.(XLSX)S4 TableGO terms significantly enriched among genes harboring motif1 in their promoters.(XLSX)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13132433?pdf=render"
+}

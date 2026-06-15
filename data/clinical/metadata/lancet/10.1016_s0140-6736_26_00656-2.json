@@ -1,0 +1,30 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Tirzepatide for maintenance of bodyweight reduction in people with obesity in the USA (SURMOUNT-MAINTAIN): a multicentre, double-blind, randomised, placebo-controlled trial",
+  "doi": "10.1016/s0140-6736(26)00656-2",
+  "openalex_id": "https://openalex.org/W7160952297",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00656-2/fulltext",
+  "authors": [
+    "Deborah B. Horn",
+    "Louis J. Aronne",
+    "Sean Wharton",
+    "Harold Bays",
+    "Carel W. le Roux",
+    "Reshmi Srinath",
+    "Elisa Gomez-Valderas",
+    "Avigdor D. Arad",
+    "Sagar Das",
+    "Julia P Dunn",
+    "Anderson Ribeiro",
+    "Leonard C. Glass",
+    "Clare J. Lee"
+  ],
+  "published": "2026-05-12",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

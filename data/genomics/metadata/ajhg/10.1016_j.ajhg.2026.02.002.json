@@ -1,0 +1,19 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Mind the gap: Characterizing bias due to population mismatch in two-sample Mendelian randomization",
+  "doi": "10.1016/j.ajhg.2026.02.002",
+  "openalex_id": "https://openalex.org/W7133993849",
+  "pmcid": "PMC13087398",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.002",
+  "authors": [
+    "Jack Li",
+    "Jean Morrison"
+  ],
+  "published": "2026-03-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13087398?pdf=render"
+}

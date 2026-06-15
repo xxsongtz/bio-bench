@@ -1,0 +1,25 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Cardiovascular Risk Factors — Lifestyle Modifications",
+  "doi": "10.1056/nejmp2605247",
+  "openalex_id": "https://openalex.org/W7162528986",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmp2605247",
+  "authors": [
+    "Holly Biola",
+    "James Davis",
+    "S Khan",
+    "Donald Lloyd-Jones",
+    "Neha J. Pagidipati",
+    "Willie McDonald",
+    "Merodean Moody",
+    "Patrick G. O’Malley"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

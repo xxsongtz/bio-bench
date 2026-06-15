@@ -1,0 +1,24 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "MIReVTD, a minimum information standard for reporting vector trait data",
+  "doi": "10.1093/gigascience/giag020",
+  "openalex_id": "https://openalex.org/W7132821935",
+  "pmcid": "PMC13122843",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag020",
+  "authors": [
+    "S. J. Ryan",
+    "Paul J Huxley",
+    "Catherine A. Lippi",
+    "Samraat Pawar",
+    "Lauren J. Cator",
+    "Samuel S C Rund",
+    "L. W. Johnson"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Vector-borne diseases pose a persistent and increasing challenge to human, animal, and agricultural systems globally. Mathematical modeling frameworks incorporating vector trait responses are powerful tools for assessing risk and predicting vector-borne disease impacts. Developing these frameworks and the reliability of their predictions hinge on the availability of experimentally derived vector trait data for model parameterization and inference of the biological mechanisms underpinning transmission. Trait experiments have generated data for many known and potential vector species, but the terminology used across studies is inconsistent, and accompanying publications may share data with insufficient detail for reuse or synthesis. The lack of data standardization can lead to information loss and prohibit analytical comprehensiveness. Here, we present MIReVTD, a Minimum Information standard for Reporting Vector Trait Data. Our reporting checklist balances completeness and labor intensity to make these important experimental data easier to find and reuse, without onerous effort for scientists generating the data. To illustrate the standard, we provide an example reproducing results from an Aedes aegypti mosquito study.",
+  "data_availability": "Data Availability StatementData described in this study are available in the VecTraits database [28]. The data used to demonstrate differences that can arise when TPCs (thermal performance curves) are fitted to single-point averages versus individual-level observations used VecTraits dataset 578 [28, 32]. The illustration of an example dataset showcases VecTraits dataset 572 [33].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13122843?pdf=render"
+}

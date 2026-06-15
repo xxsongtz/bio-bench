@@ -1,0 +1,28 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Incorporating valuable prior knowledge to improve deep learning prediction of genetic perturbation responses",
+  "doi": "10.1101/gr.281523.125",
+  "openalex_id": "https://openalex.org/W7140523730",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281523.125",
+  "authors": [
+    "Xiuhao Fu",
+    "Chao Yang",
+    "Chunyan Cui",
+    "Aoyun Geng",
+    "Yidi Sun",
+    "Chao Zha",
+    "Feifei Cui",
+    "Li Wei",
+    "Quan Zou",
+    "X.-J. Gao",
+    "Zilong Zhang"
+  ],
+  "published": "2026-03-26",
+  "abstract": "Genetic perturbation response prediction plays a critical role in virtual cell research, yet the performance of current deep learning models still leaves room for improvement. In this study, we present a prior-guided response inference model (PRIM) that leverages a valuable priori knowledge of gene expression in control cells to model the effects of perturbations at the cellular level. This allows PRIM to predict the amount of change in gene expression after perturbation to better approximate the real situation. Compared with existing deep learning approaches, PRIM achieves superior performance across multiple data sets and notable advantages in predicting combinatorial perturbation responses. Moreover, it is more lightweight than current deep learning models and enables faster forward inference. Importantly, PRIM effectively captures nonadditive genetic interactions and shows the potential to uncover associations between combinatorial perturbations and new biologically meaningful phenotypes. These findings provide new insights into the application of deep learning for predicting cellular responses to genetic perturbations.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

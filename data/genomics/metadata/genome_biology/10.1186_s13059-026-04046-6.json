@@ -1,0 +1,47 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Functional characterization of transporter genes in rice node at single-cell resolution through multi-omics technologies",
+  "doi": "10.1186/s13059-026-04046-6",
+  "openalex_id": "https://openalex.org/W7141706297",
+  "pmcid": "PMC13147753",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04046-6",
+  "authors": [
+    "Hu Li",
+    "Huiling Jin",
+    "Min Ning",
+    "Fenglin Deng",
+    "Wenxing Chen",
+    "Ou Yang",
+    "Jianhui Cheng",
+    "Xiaoping Lian",
+    "Lin Shao",
+    "Xicheng Zhang",
+    "Naoki Yamaji",
+    "Fengyi Hu",
+    "Jian Feng Ma",
+    "Gui Jie Lei"
+  ],
+  "published": "2026-03-27",
+  "abstract": "BACKGROUND: The rice node is a critical hub for the distribution of mineral nutrients, mediated by transporters. Manganese (Mn) is an essential micronutrient for plant growth. However, the precise cell types and the cell-type-enriched transporter genes in rice node, and the molecular mechanisms underlying the translocation and distribution of Mn in rice remain poorly understood. RESULTS: We characterize 11 distinct cell types using multiple cluster-enriched genes in rice node I through single-nucleus RNA sequencing (snRNA-seq), systematically profile the expression patterns of putative 1,144 transporter genes within 11 cell types, and identify six candidate transporter genes linked to the tissue-specific deposition of six elements through combining spatial ionomics in node, respectively. Furthermore, we functionally characterize OsMTP7 that is highly expressed in phloem cells in node, as well as in root stele cells and anther. OsMTP7 is localized to plasma membrane in rice and shows efflux activity for Mn. OsMTP7 knockout inhibites Mn uptake and xylem-mediated Mn translocation in root and Mn distribution in node, leading to decreased Mn concentration in various organs and root xylem sap, resulting in reduced biomass and yield. We reveal that OsMTP7 knockout alters expression of genes for multiple biological processes in spikelets using bulk RNA-seq, resulting in increased oxidative stress in anther and low fertility. CONCLUSIONS: Our study reveals the precise cell types and the cell-type-enriched transporter genes in node, identifies candidate transporters for elements deposition in node, and demonstrates a novel and critical Mn efflux transporter mediating Mn uptake, translocation and distribution for improving growth and yield in rice.",
+  "data_availability": "Data Availability StatementThe datasets generated and analyzed during the current study are available in the following repositories: The raw single-nucleus RNA-seq (snRNA-seq) data have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject PRJNA1331938 [100], and the processed gene expression matrix has been deposited in the NCBI Gene Expression Omnibus (GEO) under accession GSE308757 [101]. The analysis code used in this study is publicly available at GitHub: https://github.com/JHL0410/scRNA-seq-code [102]. The source code is released under the GNU General Public License v3.0 (GPL-3.0) and has been archived in Zenodo [103]. Our reference dataset for the correlation analysis is available at http://ibi.zju.edu.cn/plantscrnadb/#/ [49]. The version of the code used for this manuscript is available at: 10.5281/zenodo.18954644 [103]. All microscopy data used for quantification on Figshare [104]. The raw bulk RNA-seq data have been deposited in the Genome Sequence Archive (GSA) under accession number CRA030039 [105, 106].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308757",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe datasets generated and analyzed during the current study are available in the following repositories: The raw single-nucleus RNA-seq (snRNA-seq) data have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject PRJNA1331938 [100], and the processed gene"
+    },
+    {
+      "url": "https://github.com/JHL0410/scRNA-seq-code",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe datasets generated and analyzed during the current study are available in the following repositories: The raw single-nucleus RNA-seq (snRNA-seq) data have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject PRJNA1331938 [100], and the processed gene"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1331938",
+      "platform": "NCBI SRA",
+      "context": "100.Li H, Jin H, Ning M, Deng F, Cheng J, Chen W, et al. Rice High-throughput single-nucleus RNA sequencing. Datasets. Datasets sequence read archive. 2025. https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1331938."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13147753?pdf=render"
+}

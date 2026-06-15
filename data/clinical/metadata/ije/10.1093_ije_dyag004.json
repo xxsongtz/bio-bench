@@ -1,0 +1,26 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Software Application Profile: McBias: a user-friendly R package and RShiny application for modeling bias in observational studies",
+  "doi": "10.1093/ije/dyag004",
+  "openalex_id": "https://openalex.org/W7131654507",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag004",
+  "authors": [
+    "Ash Breidenbach",
+    "Freida Blostein",
+    "Alex Petty",
+    "Allison M. Lake",
+    "Melinda C. Aldrich",
+    "Eric R Gamazon",
+    "R. Tao",
+    "Jennifer Below",
+    "Nikhil K Khankari"
+  ],
+  "published": "2026-01-16",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

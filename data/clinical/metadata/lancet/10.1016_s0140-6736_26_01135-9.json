@@ -1,0 +1,18 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Treatment potential of oral small-molecule GLP-1 receptor agonists",
+  "doi": "10.1016/s0140-6736(26)01135-9",
+  "openalex_id": "https://openalex.org/W7163895331",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01135-9/fulltext",
+  "authors": [
+    "Matthias Blüher"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

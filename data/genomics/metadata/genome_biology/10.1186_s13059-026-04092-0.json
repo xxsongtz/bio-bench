@@ -1,0 +1,31 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "10 × Genomics Flex Gene Expression is a powerful tool for single-cell transcriptomics of xenografts models",
+  "doi": "10.1186/s13059-026-04092-0",
+  "openalex_id": "https://openalex.org/W7160505561",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04092-0",
+  "authors": [
+    "Oriol Llorà-Batlle",
+    "Anca Farcas",
+    "Doreth Fransen",
+    "Nicolas Floc’h",
+    "Sara Talbot",
+    "Alix Schwiening",
+    "Laura Bojko",
+    "John Calver",
+    "Nataša Josipović",
+    "Kanstantsin Lashuk",
+    "Julia Schueler",
+    "Andrei Prodan",
+    "Dylan Mooijman",
+    "Ultan McDermott"
+  ],
+  "published": "2026-05-08",
+  "abstract": "The 10 × Genomics Flex Gene Expression protocol is a probe-based method that profiles fixed or frozen material, simplifying sample handling before scRNA-seq. Although probes exist only for human and mouse, we show that xenograft samples containing mixed human-mouse cells can be profiled by combining both probe sets in a single reaction. Cellranger generates species-specific count tables in which specific probes strongly outperform cross-reactive ones. We implement an approach to remove cross-reactive signals, yielding clean species-specific matrices. This solution enables scRNA-seq of xenografts without flow sorting and supports analysis of both the graft and its microenvironment.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

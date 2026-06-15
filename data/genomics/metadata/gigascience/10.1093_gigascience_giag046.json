@@ -1,0 +1,27 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Within-host diversity and phased variant analysis reveal structures and recombination of <i>Helicobacter pylori</i> subpopulations in stomach",
+  "doi": "10.1093/gigascience/giag046",
+  "openalex_id": "https://openalex.org/W7154605420",
+  "pmcid": "PMC13188224",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag046",
+  "authors": [
+    "Xi Zhang",
+    "Hongjie Liu",
+    "Siyue Xu",
+    "Shuang Zhang",
+    "Tingting Yang",
+    "Zhongyi Lei",
+    "Weili Xu",
+    "Xiaochen Bo",
+    "Chenghai Yang",
+    "Ming Ni"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Helicobacter pylori (H. pylori) has a highly plastic genome and can generate substantial within-host diversity during chronic gastric colonization. However, the delineation of its within-host subpopulations, particularly regarding the emergence and spread of antibiotic resistance-conferring mutations, remains poorly understood. RESULTS: In this study, we enrolled 25 chronic gastritis patients from southern China, collecting multiple isolates from distinct gastric regions. Among them, 14 patients exhibited heterogeneity in antibiotic susceptibility across isolates (heteroresistant), while the remaining 11 showed consistent profiles (homoresistant). Using ultra-deep short- and long-read sequencing, we showed that co-existing H. pylori subpopulations were prevalent in these patients, particularly within the same anatomical niche. Two patients presented mixed infections involving different strains as subpopulations, while others exhibited microevolution from a common ancestor. We reconstructed the subpopulation structures and found that isolates from heteroresistant patients had greater within-host diversity compared to those from homoresistant patients. Notably, subpopulations in the antrum demonstrated higher diversity than those in the gastric corpus and incisura angularis. Through a custom-developed phasing bioinformatics workflow, we resolved subpopulation-level genomic regions and directly observed extensive homologous recombination among them. Importantly, we traced the distribution of levofloxacin- and clarithromycin-associated resistance mutations across subpopulations, which was mainly mediated by recombination. CONCLUSIONS: To our knowledge, this study provides the first detailed depiction of H. pylori subpopulation distribution within the human stomach, illustrating how recombination drives within-host diversification and contributes to the spread of antibiotic resistance mutations.",
+  "data_availability": "Data Availability StatementThe whole-genome sequencing data generated in this study have been deposited in the Genome Sequence Archive (GSA) of the China National Center for Bioinformation under BioProject accession PRJCA041148. Supplementary material are available in GigaDB [47].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13188224?pdf=render"
+}

@@ -1,0 +1,24 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Metabolic and behavioral effects of neurofibromin result from differential recruitment of MAPK and mTOR signaling",
+  "doi": "10.1371/journal.pgen.1012061",
+  "openalex_id": "https://openalex.org/W7133668822",
+  "pmcid": "PMC12974851",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012061",
+  "authors": [
+    "Valentina Botero",
+    "Jenifer Barrios",
+    "Anneke Knauss",
+    "Greta Dahlen",
+    "Ethan Rosendahl",
+    "Kenneth J. Colodner",
+    "Seth M. Tomchik"
+  ],
+  "published": "2026-03-05",
+  "abstract": "Neurofibromatosis type 1 results from mutations in the NF1 gene and its encoded neurofibromin protein. This condition produces multiple symptoms, including tumors, behavioral alterations, and metabolic changes. Molecularly, neurofibromin mutations affect Ras activity, influencing multiple downstream signaling pathways, including MAPK (Raf/MEK/ERK) and PI3K/Akt/mTOR signaling. This pleiotropy raises the question of which pathways could be targeted to treat the disease symptoms, and whether different phenotypes driven by neurofibromin mutations exhibit similar or diverging dependence on the signaling pathways downstream of Ras. To test this, we examined metabolic and behavioral alterations in the genetically tractable Drosophila neurofibromatosis type 1 model. In vivo genetic analysis revealed that behavioral effects of neurofibromin were mediated by MEK signaling, with no necessity for Akt. In contrast, metabolic effects of neurofibromin were mediated by coordinated actions MEK/ERK and Akt/mTOR/S6K/4E-BP signaling. At the systemic level, loss of neurofibromin dysregulated metabolism via molecular effects in interneurons and muscle. These changes were accompanied by altered muscle mitochondria morphology, with no concomitant changes in neuronal ultrastructure or neuronal mitochondria. Overall, this suggests that neurofibromin mutations affect multiple signaling cascades downstream of Ras, which differentially affect metabolic and behavioral neurofibromatosis type 1 phenotypes.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12974851?pdf=render"
+}

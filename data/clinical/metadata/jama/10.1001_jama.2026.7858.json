@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Spillover Effects in Clinical Trials",
+  "doi": "10.1001/jama.2026.7858",
+  "openalex_id": "https://openalex.org/W7162862977",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7858",
+  "authors": [
+    "Issa J Dahabreh",
+    "R Lewis"
+  ],
+  "published": "2026-05-30",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

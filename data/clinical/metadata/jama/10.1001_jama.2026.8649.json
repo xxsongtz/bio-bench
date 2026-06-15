@@ -1,0 +1,22 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Growing Trends in the Payvider Model and US Hospital Systems Owning Health Plans, 2018-2023",
+  "doi": "10.1001/jama.2026.8649",
+  "openalex_id": "https://openalex.org/W7162683597",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.8649",
+  "authors": [
+    "Yuan-Hsin Chen",
+    "Cassandra M. Kelleher",
+    "Walter J. O’Donnell",
+    "Natalia M. Barron-Cervantes",
+    "David C. Chang"
+  ],
+  "published": "2026-05-28",
+  "abstract": "This study uses American Hospital Association Annual Survey data to examine current trends in hospital-led payvider models.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

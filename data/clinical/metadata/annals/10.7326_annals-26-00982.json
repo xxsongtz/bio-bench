@@ -1,0 +1,21 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "Oncology: What You May Have Missed in 2025",
+  "doi": "10.7326/annals-26-00982",
+  "openalex_id": "https://openalex.org/W7154059479",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-00982",
+  "authors": [
+    "Mobolaji Adeolu",
+    "Jennifer Ehiwario",
+    "Melody Aida Emamian",
+    "Efrat Dotan"
+  ],
+  "published": "2026-04-13",
+  "abstract": "Oncology care increasingly necessitates collaboration with physicians in other specialties. This article highlights 10 studies published in 2025 that we believe are important for nononcologists who participate in the care of patients with cancer. The articles selected provide updates on advancements that influence the full spectrum of oncology care. Several studies present therapeutic developments for lung, colorectal, and breast cancer. A major theme of the 2025 literature is evidence-based de-escalation, including reducing mammographic surveillance in older breast cancer survivors and omitting autologous stem cell transplant in patients with multiple myeloma who achieve measurable residual disease negativity. Another study addresses reduced-dose apixaban for extended cancer-associated thrombosis management and the validation of elinzanetant for nonhormonal management of vasomotor symptoms. These studies collectively move the field toward highly personalized, biomarker-driven interventions that require integrated care models to optimize patient outcomes.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

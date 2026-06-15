@@ -1,0 +1,24 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Pre-cuticle DPY-6 acts as a blueprint for aECM periodic organization in C. elegans",
+  "doi": "10.1371/journal.pgen.1012168",
+  "openalex_id": "https://openalex.org/W7162438549",
+  "pmcid": "PMC13225626",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012168",
+  "authors": [
+    "Sophie Mazzoli",
+    "Thomas Sonntag",
+    "Emma Cadena",
+    "Claire Valotteau",
+    "Susanna Birnbaum",
+    "Meera V. Sundaram",
+    "Nathalie Pujol"
+  ],
+  "published": "2026-05-26",
+  "abstract": "Apical extracellular matrices (aECMs) are essential for tissue integrity and function in multicellular organisms, but there is limited understanding of how such matrices are assembled and organized in the extracellular environment. The Caenorhabditis elegans cuticle, a model aECM that undergoes morphogenesis during each of the worm's four larval molts, requires periodic circumferential furrows for structural integrity and immune regulation. Here, we show that furrow collagens must be cleaved from their N-terminal transmembrane domain for secretion and depend on the mucin-like pre-cuticle protein DPY-6 for their periodic assembly. While DPY-6 is dispensable for initial embryonic furrow formation, it acts as a mold during subsequent molts, ensuring pattern replication via its C-terminal cysteine cradle domain. These results reveal a central role for a transient matrix factor in organizing a complex periodically structured aECM.",
+  "data_availability": "Supporting informationS1 FigEmbryonic and larval expression of mNG tagged furrow collagens and DPY-6.(A) Representative confocal images of mNG-tagged furrow collagen and the DPY-6 proteins (green signal), merged with the transmission channel, during embryonic development and L1 larvae stage; n > 5 for each stage; scale bar, 5 µm. Note that for DPY-10::mNG in early L1 and DPY-6::mNG in late L1, the worm is not lying on its side, unlike the other L1 images where the demarcation of the seam cells is visible. (B) Representative confocal images of DPY-7::mNG (green) and FBN-1::mCherry (magenta) in L4.7 worm and the overlay of both signals; n > 10; scale bar, 5 µm.(EPS)S2 FigPhenotypes of different bli-4 inactivation.(A) Different time and duration of bli-4 RNAi result in diverse phenotypes, ranging from 100% larval lethality to viable Dpy phenotype. Yellow and orange box represent time on OP50 plate or on bli-4 RNAi plate, respectively. (B) Pie chart representing the observed phenotype of progeny from DPY-8::mNG L4 larvae subjected to a 3 hour pulse of bli-4 RNAi (as F1), and progeny of the severe dumpy F1 worms (as F2). (C) Dpy L4 larvae progeny from DPY-8::mNG L4 larvae subjected to a 3 hours pulse of bli-4 RNAi (same worm as Fig.3E); red drawings represent the bifurcated alae running above the seam cell along the worm; scale bar, 30 µm for the main image, 5 µm for the zoom images. (D) Representative confocal images of DPY-7::mNG in L3 larvae grown on RNAi plates. Inactivation of kpc-1 alone does not affect furrow collagen secretion or positioning. Combined kpc-1 and bli-4 RNAi also fails to exacerbate the bli-4 phenotype; n > 10; scale bar, 10 µm.(EPS)S1 TableThis table includes all the worm strains and RNAi clones used in this study.(XLSX)S2 TableThis table includes all the raw data for all the quantifications.(XLSX)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13225626?pdf=render"
+}

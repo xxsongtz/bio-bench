@@ -1,0 +1,24 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Interpretable, flexible and spatially aware integration of multiple spatial transcriptomics datasets from diverse sources",
+  "doi": "10.1038/s41588-026-02579-x",
+  "openalex_id": "https://openalex.org/W7155918274",
+  "pmcid": "PMC13175893",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02579-x",
+  "authors": [
+    "Jia Zhao",
+    "Xiangyu Zhang",
+    "Gefei Wang",
+    "Yingxin Lin",
+    "Tianyu Liu",
+    "Rui B. Chang",
+    "Hongyu Zhao"
+  ],
+  "published": "2026-04-27",
+  "abstract": "Recent advances in spatial transcriptomics (ST) have generated an expanding collection of heterogeneous datasets, offering unprecedented opportunities to investigate tissue organizations and functions. However, effective interpretation and integration of data originating from diverse sources and conditions remain a major challenge. We present INSPIRE, a deep-learning method for interpretable, integrative analysis of multiple ST datasets. INSPIRE adopts an adversarial learning strategy with graph neural networks to achieve spatially informed and adaptive data integration. By incorporating non-negative matrix factorization, INSPIRE identifies interpretable spatial factors and associated gene programs that characterize tissue architecture, cell-type organization and biological processes. Across a broad range of applications, INSPIRE demonstrates superior performance in resolving fine-grained biological signals, integrating complementary strengths across technologies, capturing condition-specific variation, uncovering tumor microenvironment heterogeneity, elucidating developmental dynamics and facilitating three-dimensional tissue reconstruction. INSPIRE also scales to extremely large datasets, as demonstrated by applications to Xenium-profiled human breast cancer and Stereo-seq mouse organogenesis datasets.",
+  "data_availability": "Supplementary information Supplementary InformationSupplementary Figs. 1–143, Supplementary Table 1 and Supplementary Notes 1–21. Reporting Summary Peer Review File",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13175893?pdf=render"
+}

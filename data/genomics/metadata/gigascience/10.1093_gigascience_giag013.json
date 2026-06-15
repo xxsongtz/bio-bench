@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Single-nucleus multiple-organ chromatin accessibility landscape in the adult rat",
+  "doi": "10.1093/gigascience/giag013",
+  "openalex_id": "https://openalex.org/W7127269735",
+  "pmcid": "PMC12954174",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag013",
+  "authors": [
+    "Ronghai Li",
+    "Shanshan Duan",
+    "Qiuting Deng",
+    "Wen Ma",
+    "Chang Liu",
+    "Peng Gao",
+    "Li Lü",
+    "Yue Yuan"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Chromatin accessibility landscape is the basis of cell-specific gene expression and reflects the regulatory logic underlying cellular identity and function. However, a systematic multi-organ chromatin accessibility atlas in the rat (Rattus norvegicus), an important biomedical model organism, has been lacking. RESULTS: We generated a multi-organ single-nucleus chromatin accessibility landscape of Rattus norvegicus using snATAC-seq. For this single-cell atlas, we constructed 25 libraries via snATAC-seq from 9 organs in the adult rat, with a total of over 110,000 cells. Cell classification integrating gene activity scores with known marker genes identified 77 cell types, which were strongly correlated with those in published mouse single-cell transcriptome atlases. We further investigated the enrichment of cell-type- and organ-specific transcription factors, shared and organ-specific features of endothelial and stromal cells, as well as cross-organ macrophage regulatory states, and the conservation and specificity of gene regulatory programs across species. CONCLUSION: This single-nucleus chromatin accessibility landscape provides a valuable foundation for dissecting tissue-specific regulatory mechanisms in the rat and facilitates cross-organ and cross-species cell type annotation and functional inference, supporting broader applications of rat model in systems biology and biomedical research.",
+  "data_availability": "Data Availability StatementThe data supporting the findings of this study have been deposited into CNGB Sequence Archive (CNSA) [61] of China National GeneBank DataBase (CNGBdb) [62] with accession number CNP0006032. All raw sequencing data have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject accession PRJNA1312332 (study: SRP620606). Other supporting data are available in GigaDB [63].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12954174?pdf=render"
+}

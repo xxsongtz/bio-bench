@@ -1,0 +1,27 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Expanding the fly eye gene regulatory network: From Drosophila to the hoverfly Episyrphus balteatus",
+  "doi": "10.1371/journal.pgen.1011864",
+  "openalex_id": "https://openalex.org/W7131631657",
+  "pmcid": "PMC12962518",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011864",
+  "authors": [
+    "Tomás Navarro",
+    "Jesús Torres",
+    "Reinaldo Sáez-Moreno",
+    "Genoveva Guerrero",
+    "Isabel Almudí",
+    "Antonella Iannini",
+    "Javier Figueras",
+    "Karl Wotton",
+    "Stein Aerts",
+    "Fernando Casares"
+  ],
+  "published": "2026-02-26",
+  "abstract": "Comparing organ-specific gene regulatory networks (GRNs) across large evolutionary distances remains a major challenge, particularly when the species under study differ in data resolution. This applies to the GRN controlling compound eye development in insects, which is well characterized in Drosophila melanogaster but less well understood in other lineages. Here, we introduce the marmalade fly Episyrphus balteatus (Syrphidae), which diverged from Drosophila approximately 90 million years ago, as a comparative model to study eye development in Diptera. Using RNA-seq and ATAC-seq datasets, we reconstruct the first eye GRN in Episyrphus. Many genes involved in early Drosophila eye specification and differentiation are also active in Episyrphus. Among these, both species share a set of 22 transcription factors (TFs). The GRN built from these TFs and their DNA-binding motifs displays a high degree of internal connectivity. Link conservation analysis, followed by experimental testing in Drosophila, further identifies the AML1/Runx transcription factor lozenge (lz) as a negative regulator of the retinal determination gene dachshund (dac). Within the eye GRN, the degree of regulatory link conservation varies among genes, and both the number and position of regulatory regions often differ across orthologous loci. These results expand the eye GRN of Diptera and suggest extensive network rewiring over the evolutionary span separating Episyrphus and Drosophila.",
+  "data_availability": "Data Availability StatementAll relevant data are within the manuscript and its Supplementary Material files, which can be accessed at https://doi.org/10.5281/zenodo.16389990.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12962518?pdf=render"
+}

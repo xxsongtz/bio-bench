@@ -1,0 +1,19 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In adults with predisposing conditions, diagnostic accuracy of RCE components for detecting volume overload varies",
+  "doi": "10.7326/annals-26-01706-jc",
+  "openalex_id": "https://openalex.org/W7163048927",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01706-jc",
+  "authors": [
+    "Jonathan Kirschner",
+    "Benton R. Hunter"
+  ],
+  "published": "2026-06-01",
+  "abstract": "CLINICAL IMPACT RATINGS: Emergency Med: [Formula: see text] GIM/FP/GP: [Formula: see text] Cardiology: [Formula: see text] Critical Care: [Formula: see text] Pulmonology: [Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

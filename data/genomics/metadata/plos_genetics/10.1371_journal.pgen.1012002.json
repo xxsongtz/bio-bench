@@ -1,0 +1,21 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Genetic underpinnings of chills from art and music",
+  "doi": "10.1371/journal.pgen.1012002",
+  "openalex_id": "https://openalex.org/W7130307623",
+  "pmcid": "PMC12915973",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012002",
+  "authors": [
+    "Giacomo Bignardi",
+    "Danielle Admiraal",
+    "Else Eising",
+    "Simon E. Fisher"
+  ],
+  "published": "2026-02-18",
+  "abstract": "Art can evoke strong emotional responses in humans. Here, we examine genetic contributions to chills, a marker of such responses. We gather self-reports from a genotyped sample of thousands of partly related individuals from the Netherlands (n = 15,606). Using genomic relationships based on common single-nucleotide polymorphism (SNP) data, we find that up to 29% of the variation in proneness to aesthetic (visual art and poetry) and music chills can be explained by familial relatedness effects, one-fourth of which is attributed to SNP variation. Furthermore, we reveal a moderate genetic correlation of .58 between aesthetic and music chills, pointing to shared genetic variation affecting susceptibility to strong emotional responses across different art forms. Finally, we find that a polygenic index (PGI) for openness to experience (n = 220,015) is associated with susceptibilities to both aesthetic and music chills. Our results show that additive genetic variation, but also familial relatedness beyond shared common SNPs, contributes to proneness to chills from artistic, poetic, and musical expressions. These results open up a promising path towards studying the human attitude towards art, via both state-of-the-art genomics and intergenerational models of transmission.",
+  "data_availability": "Supporting informationS1 TextSupporting information for Genetic underpinnings of chills from art and music.(PDF)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12915973?pdf=render"
+}

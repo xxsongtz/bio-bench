@@ -1,0 +1,30 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Genome evolution in parthenogenetic nematodes shaped by chromosome rearrangements and introgression",
+  "doi": "10.1101/gr.281318.125",
+  "openalex_id": "https://openalex.org/W7162751082",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281318.125",
+  "authors": [
+    "George Chung",
+    "Lewis Stevens",
+    "Xiaoguang Dai",
+    "Scott Hickey",
+    "Karin Kiontke",
+    "Priyesh Rughani",
+    "Manuela R. Kieninger",
+    "Joanna Collins",
+    "Sissel Juul",
+    "Fabio Piano",
+    "David Fitch",
+    "Mark Blaxter",
+    "Kristin C. Gunsalus"
+  ],
+  "published": "2026-05-29",
+  "abstract": "In contrast to their dioecious relatives, members of the parthenogenetic nematode genus Diploscapter harbor their entire genome within a single pair of highly heterozygous chromosomes. To examine how this unusual karyotype arose and how it may relate to the evolution of parthenogenesis, we generated chromosome-level assemblies for two species in this clade: Diploscapter pachys and Diploscapter coronatus . Sequence comparisons revealed that the two genomes are collinear across their entirety, and that multiple ancestral chromosome fusions and extensive genomic rearrangements preceded the divergence of these two species. The long sequencing reads captured the previously unidentified chromosome ends, capped by long subtelomeric repeat arrays and short telomere repeat arrays. Our analysis also identified an introgression event after the two species diverged, suggesting that their parthenogenetic lifestyle may have been punctuated by rare sexual reproduction. These findings shed new light on how chromosome fusions, chromatin architecture, and reproductive strategies intersect in shaping chromosome evolution.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

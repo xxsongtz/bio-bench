@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Graph-based deep reinforcement learning for haplotype assembly with Ralphi",
+  "doi": "10.1101/gr.280569.125",
+  "openalex_id": "https://openalex.org/W4416215612",
+  "pmcid": "PMC12667386",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280569.125",
+  "authors": [
+    "Enzo Battistella",
+    "Anant Maheshwari",
+    "Barış Ekim",
+    "Bonnie Berger",
+    "Victoria Popic"
+  ],
+  "published": "2025-11-14",
+  "abstract": "Haplotype assembly is the problem of reconstructing the combination of alleles on the maternally and paternally inherited chromosome copies. Individual haplotypes are essential to our understanding of how combinations of different variants impact phenotype. In this work, we focus on read-based haplotype assembly of individual diploid genomes, which reconstructs the two haplotypes directly from read alignments at variant loci. We introduce Ralphi, a novel deep reinforcement learning framework for haplotype assembly, which integrates the representational power of deep learning with reinforcement learning to accurately partition read fragments into their respective haplotype sets. To set the reward objective for reinforcement learning, our approach uses the classic reduction of the problem to the maximum fragment cut formulation on fragment graphs, in which nodes correspond to reads and edge weights capture the conflict or agreement of the reads at shared variant sites. We train Ralphi on a diverse data set of fragment graph topologies derived from genomes in the 1000 Genomes Project. We show that Ralphi achieves lower error rates at comparable or longer haplotype block lengths over the state of the art for short and long reads at varying coverage in standard human genome benchmarks.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12667386?pdf=render"
+}

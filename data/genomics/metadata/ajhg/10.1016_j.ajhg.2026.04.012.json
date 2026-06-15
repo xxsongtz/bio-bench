@@ -1,0 +1,23 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "MARRVEL-MCP: An agentic interface for Mendelian disease discovery via tool-augmented context engineering",
+  "doi": "10.1016/j.ajhg.2026.04.012",
+  "openalex_id": "https://openalex.org/W7161999000",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.04.012",
+  "authors": [
+    "Zachary Everton",
+    "Jorge Botas",
+    "S. Kim",
+    "Lin Yao",
+    "Zhandong Liu",
+    "Hyun-Hwan Jeong"
+  ],
+  "published": "2026-05-21",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

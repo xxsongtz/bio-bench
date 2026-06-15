@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Full-DIA enables complete single-cell proteomics from diaPASEF using deep learning",
+  "doi": "10.1186/s13059-026-04087-x",
+  "openalex_id": "https://openalex.org/W7155032761",
+  "pmcid": "PMC13231635",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04087-x",
+  "authors": [
+    "Jian Song",
+    "Amanda Momenzadeh",
+    "Hebin Liu",
+    "Chengpin Shen",
+    "Jesse G. Meyer",
+    "Xiaohui Wu"
+  ],
+  "published": "2026-04-21",
+  "abstract": "diaPASEF improves ion utilization and sensitivity by synchronizing quadrupole isolation with trapped ion mobility separation, making it suitable for single-cell proteomics. We present Full-DIA, a deep learning-driven software that enhances proteome coverage, quantitative accuracy, and analysis speed over DIA-NN for single-cell diaPASEF data. Notably, Full-DIA generates a missing-value-free protein matrix under stringent global FDR control, enabling downstream analyses without data gaps. Applied to LPS-treated and cell-cycle datasets, this matrix yields pathway enrichment results with fewer off-target and more biologically relevant pathways. Full-DIA highlights the potential of deep learning for four-dimensional diaPASEF analysis and offers a solution to missing values.",
+  "data_availability": "Supplementary Information Additional file 1: Table S1. Detailed descriptions of all scoring items. Table S2. Table of detailed descriptions of training datasets for DeepProfile.Additional file 2: Fig. S1. Performance comparison between DIA-NN and Full-DIA on the Plasma dataset. Fig. S2. Performance comparison between DIA-NN and Full-DIA on SC-293T dataset. Fig. S3. Venn diagrams showing the overlap of protein groups identified at 1% global FDR by DIA-NN, Full-DIA, and the bulk result from Mulvey et al. on the SC-LPS dataset. Fig. S4. Venn diagrams showing the overlap of protein groups identified at 1% global FDR by DIA-NN and Full-DIA on the SC-Cycle dataset. Fig. S5. Identification results for the HeLa dilution series dataset. Fig. S6. Biological interpretability assessment of protein matrices derived from DIA-NN with two imputation methods on the SC-LPS dataset. Fig. S7. Biological interpretability assessment of protein matrices derived from DIA-NN with two imputation methods on the SC-Cycle dataset. Fig. S8. Results of ablation experiments. Fig. S9. Pretraining results of the DeepProfile under different training data scales and epochs. Fig. S10. The impact of different training epochs for DeepProfile on identification results. Fig. S11. The impact of pretraining DeepProfile using heterogeneous (~2.5M 2D elution groups) or experiment-specific datasets (~3M 2D elution groups) on identification results. Fig. S12. Quantitative performance of Full-DIA’s two comparative quantification strategies on the two-species (Human + E. coli) mixed dataset.Additional file 3. The UniProt sequences used in this study.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231635?pdf=render"
+}

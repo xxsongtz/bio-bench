@@ -1,0 +1,42 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Dynamic and cell-type specific transcriptional reprogramming underlies the floral transition in the maize shoot apical meristem",
+  "doi": "10.1186/s13059-026-04033-x",
+  "openalex_id": "https://openalex.org/W7138865131",
+  "pmcid": "PMC13112620",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04033-x",
+  "authors": [
+    "Liang Dong",
+    "Yonghao Sun",
+    "Lu Kang",
+    "Zichao Li",
+    "Yameng Liang",
+    "Huangjun Sheng",
+    "Feng Tian",
+    "D. I. Jackson",
+    "Fan Yang"
+  ],
+  "published": "2026-03-18",
+  "abstract": "BACKGROUND: The floral transition in maize represents a pivotal developmental switch that determines flowering time, environmental adaptation, and yield-related traits. However, the molecular mechanisms governing shoot apical meristem reprogramming and cell identity changes during this process remain poorly understood. RESULTS: By integrating time-course bulk RNA-seq, single-cell transcriptomics, chromatin accessibility, and transcription factor binding profiles, we construct a spatiotemporal molecular framework of the maize shoot apical meristem floral transition. Our analyses reveal global transcriptional reprogramming accompanied by pronounced cell type-specific regulation dynamics. At a global level, our transcriptional-level inference suggests that pathways associated with chromatin remodeling, environmental response, and reproductive development are sequentially activated. We further identify a ZmMADS69-ZmRap2.7-ZMM4 regulatory module that fine-tunes the floral transition within the shoot apical meristem. At single-cell resolution, we find that the floral transition is not driven by a uniform transcriptional switch, but instead emerges from the coordinated action of spatially distinct shoot apical meristem domains. Through differential expression, trajectory, and co-expression module analyses, we further identify previously unrecognized roles for the inflorescence regulators UNBRANCHED2 and UNBRANCHED3 in promoting the floral transition, suggesting that they coordinate floral induction with subsequent inflorescence development. CONCLUSIONS: Our study establishes a comprehensive spatiotemporal regulatory framework for the maize floral transition, providing mechanistic insights into shoot apical meristem reprogramming and offering a foundation for identifying new regulators to improve maize adaptation and yield.",
+  "data_availability": "Data Availability StatementThe data generated in this study have been deposited in the NCBI with the accession number “GSE309101” and “PRJNA1398575” [105, 106]. The published SAM + P6 scRNA-seq data used in this study was downloaded from the NCBI SRA (PRJNA637882) [107].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309101",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data generated in this study have been deposited in the NCBI with the accession number “GSE309101” and “PRJNA1398575” [105, 106]. The published SAM + P6 scRNA-seq data used in this study was downloaded from the NCBI SRA (PRJNA637882) [107]."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1398575",
+      "platform": "NCBI SRA",
+      "context": "106.Dong L, Sun Y, Kang L, Li Z, Liang Y, Sheng H, Tian F, Jackson D, Yang F. Dynamic and cell-type specific transcriptional reprogramming underlies the floral transition in the maize shoot apical meristem. Bulk RNA-seq datasets. 2026. NCBI. https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1398575."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=637882",
+      "platform": "NCBI SRA",
+      "context": "107.Satterlee JW, Strable J, Scanlon MJ. Plant stem-cell organization and differentiation at single-cell resolution. scRNA-seq datasets. 2020. NCBI. https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=637882."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13112620?pdf=render"
+}

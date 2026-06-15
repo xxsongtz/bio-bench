@@ -1,0 +1,23 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Neighborhood impacts of overdose prevention centers on real estate prices in New York City",
+  "doi": "10.1093/aje/kwag061",
+  "openalex_id": "https://openalex.org/W7138865388",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag061",
+  "authors": [
+    "Bennett Allen",
+    "Cale Basaraba",
+    "Czarina N. Behrends",
+    "Laura C. Chambers",
+    "Brandon D L Marshall",
+    "Magdalena Cerdá"
+  ],
+  "published": "2026-03-18",
+  "abstract": "Overdose prevention centers (OPCs) are associated with improved community health and decreased crime, but opponents argue that OPCs depress nearby property values. We estimated the association of the opening of the first two public recognized OPC in the United States with neighborhood residential rents and real estate sales in the East Harlem and Washington Heights neighborhoods of New York City (NYC). Using augmented synthetic controls, we analyzed quarterly and semiannual rental listings and annual and semiannual sales within 300- and 500-meter buffers around the OPCs. Donor units were buffers around syringe service programs without OPCs and opioid treatment programs. Primary outcomes were median quarterly rental listing price and median annual sales price. Overall, we found no changes in neighborhood rental or sales prices. For quarterly rentals at 300 m, we estimated (ATT, 95% CI) $145 (-$780, $1070) in East Harlem and -$505 (-$1279, $269) in Washington Heights. For annual sales at 500 m, we estimated -$542 993 (-$1 228 024, $142038) in East Harlem and $1 121 706 (-$431 285, $2674697) in Washington Heights. Conformal inference identified no detectable time-point effects. Overall, OPC implementation in NYC was not associated with changes in rents or sales, suggesting these facilities may not generate appreciable effects on local housing values.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

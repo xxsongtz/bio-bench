@@ -1,0 +1,37 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Transcriptomic landscape of transposable elements reveals <i>LTR7</i> - <i>PLAAT4</i> as a potential oncogene and therapeutic target in pancreatic adenocarcinoma",
+  "doi": "10.1101/gr.280528.125",
+  "openalex_id": "https://openalex.org/W7119517512",
+  "pmcid": "PMC12863058",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280528.125",
+  "authors": [
+    "Meilong Shi",
+    "Chuanqi Teng",
+    "Shan Zhang",
+    "Xiaobo He",
+    "Lingyun Xu",
+    "Fengxian Han",
+    "Rongqi Wen",
+    "Ganjun Yu",
+    "Jingwen Liu",
+    "Yang Feng",
+    "Yanfeng Wu",
+    "Yan Ren",
+    "Gang Jin",
+    "Jie Li"
+  ],
+  "published": "2026-01-08",
+  "abstract": "Eukaryotic genomes contain numerous transposable elements (TEs), whose dysregulation threatens genome stability and may contribute to cancer. Pancreatic adenocarcinoma (PAAD) is among the deadliest cancers, marked by abundant stroma that obscures tumor-specific molecular signals, complicating bulk-tissue analyses. Here, using 71 patient-derived PAAD organoids, we show that TE activities may potentially promote tumorigenesis and provide a source of novel immunotherapeutic targets. We identify 16 new TE-derived transcripts fused with 15 known oncogenes, exhibiting potential oncogenic function and prognostic value. Notably, LTR7 - PLAAT4 , present in 29% of tumors, encodes a protein variant transcriptionally regulated by FOXM1 binding to the LTR7 promoter. LTR7 - PLAAT4 isoform 2 is associated with increased cholesterol ester accumulation and lipid droplet formation mediated through BSCL2 coexpression, potentially fostering tumor progression. On the immunogenic front, HLA-I immunopeptidomics of AsPC-1 cells and DAC13 organoids identify over 11,000 peptides respectively. Althought mutation-derived neoantigens are rare, several peptides are originated from TE-chimeric transcripts, including four predicted by TEprof2. The peptide FLIQHLPLV, detected in 27% of organoids, exhibits robust immunogenicity, validated by T2 binding, mass spectrometry and ELISPOT assays with HLA-genotyped PBMCs. Together, these findings suggest that TE activities may contribute to PAAD progression and diversify its immunopeptidome, providing new opportunities for molecular subtyping and potential immunotherapeutic intervention.",
+  "data_availability": "Code availabilityAll source code and custom scripts used in this study are available at GitHub (https://github.com/MaxlogiLee/PLAAT4) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/MaxlogiLee/PLAAT4",
+      "platform": "GitHub",
+      "context": "Code availabilityAll source code and custom scripts used in this study are available at GitHub (https://github.com/MaxlogiLee/PLAAT4) and as Supplemental Code."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12863058?pdf=render"
+}

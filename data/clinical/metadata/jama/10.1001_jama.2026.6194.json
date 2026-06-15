@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "GLP-1 Drugs May Help Treat Psoriasis",
+  "doi": "10.1001/jama.2026.6194",
+  "openalex_id": "https://openalex.org/W7162089024",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.6194",
+  "authors": [
+    "Samantha Anderer"
+  ],
+  "published": "2026-05-22",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

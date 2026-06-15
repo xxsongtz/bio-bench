@@ -1,0 +1,19 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In adults with acute VTE, apixaban vs. rivaroxaban reduced clinically relevant bleeding at 3 mo",
+  "doi": "10.7326/annals-26-01793-jc",
+  "openalex_id": "https://openalex.org/W7163027826",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01793-jc",
+  "authors": [
+    "Siraj Mithoowani",
+    "Wendy Lim"
+  ],
+  "published": "2026-06-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP: [Formula: see text] Hematology: [Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

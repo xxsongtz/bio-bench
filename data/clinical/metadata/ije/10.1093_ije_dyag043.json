@@ -1,0 +1,19 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "What makes a study design quasi-experimental? The case of difference-in-differences",
+  "doi": "10.1093/ije/dyag043",
+  "openalex_id": "https://openalex.org/W4414537970",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag043",
+  "authors": [
+    "Audrey Renson",
+    "Daniel Westreich"
+  ],
+  "published": "2026-02-18",
+  "abstract": "Study designs classified as quasi- or natural experiments are typically accorded more face validity than observational study designs more broadly. However, there is ambiguity in the literature about what qualifies as a quasi-experiment. Here, we attempt to resolve this ambiguity by distinguishing two different ways of defining this term. One definition is based on identifying assumptions being uncontroversial, and the other is based on the ability to account for unobserved sources of confounding (under assumptions). We argue that only the former deserves an additional measure of credibility for reasons of design. We use the difference-in-differences approach to illustrate our discussion.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

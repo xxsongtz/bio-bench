@@ -1,0 +1,29 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Cell type–specific gene regulatory atlas prioritizes drug targets and repurposable medicines in Alzheimer's disease",
+  "doi": "10.1101/gr.280436.125",
+  "openalex_id": "https://openalex.org/W7125430809",
+  "pmcid": "PMC12951949",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280436.125",
+  "authors": [
+    "Yunxiao Ren",
+    "Ming Hu",
+    "Yang E Li",
+    "Andrew A Pieper",
+    "Jeffrey Cummings",
+    "Feixiong Cheng"
+  ],
+  "published": "2026-01-21",
+  "abstract": "Alzheimer's disease (AD) is a complex and poorly understood neurodegenerative disorder that lacks sufficiently effective treatments. Computational and integrative analyses that leverage multiomic data provide a promising strategy to uncover disease mechanisms and identify therapeutic opportunities. Here, we develop a cell type–specific regulatory atlas of the human middle temporal gyrus via leveraging single-nucleus RNA-seq (1,197,032 nuclei) and ATAC-seq (740,875 nuclei) data sets from 84 donors across four stages of AD neuropathological change (ADNC). We observe differential gene expression for six major cell types intensified at severe ADNC. Integrating peak-to-gene linkages and motif enrichment analyses, we reconstruct transcription factor (TF)–target gene networks across six major brain cell types. By integrating genome-wide association study (GWAS) loci with cell type–specific cis -regulatory DNA elements (CREs), we pinpoint 141 ADNC-associated genes. Using gene set enrichment analysis (GSEA) and network proximity analysis, we further identify nine candidate repurposable drugs that were associated with these ADNC-related genes. In summary, this cell type–specific multiomic atlas provides a comprehensive resource for mechanistic understanding, target prioritization, and therapeutic hypothesis generation in AD and AD-related dementia if broadly applied.",
+  "data_availability": "Code availabilityAll source code and custom scripts used in this study are available at GitHub (https://github.com/ChengF-Lab/AD-digitaltwins) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/ChengF-Lab/AD-digitaltwins",
+      "platform": "GitHub",
+      "context": "Code availabilityAll source code and custom scripts used in this study are available at GitHub (https://github.com/ChengF-Lab/AD-digitaltwins) and as Supplemental Code."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951949?pdf=render"
+}

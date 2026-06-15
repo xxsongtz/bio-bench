@@ -1,0 +1,30 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "deMEM: a novel divide-and-conquer framework based on de Bruijn graph for scalable multiple sequence alignment",
+  "doi": "10.1093/gigascience/giaf163",
+  "openalex_id": "https://openalex.org/W7119089641",
+  "pmcid": "PMC12878729",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf163",
+  "authors": [
+    "Yanming Wei",
+    "Zhaoyang Huang",
+    "Pinglu Zhang",
+    "Yizheng Wang",
+    "Yan Li",
+    "Liang Yu",
+    "Quan Zou"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Multiple sequence alignment (MSA) continues to be a central challenge in comparative genomics, where the quality of alignment plays a crucial role in determining the accuracy of downstream analyses. However, the challenge of large-scale alignment remains significant. FINDINGS: This article introduces deMEM, a novel and effective framework for DNA multiple sequence alignment, which enables existing MSA methods such as MAFFT to handle extremely large sequences. deMEM is a 3-stage alignment process: (i) representing maximum exact matches using a de Bruijn graph and clustering them based on their area, (ii) employing a novel divide-and-conquer framework for alignment, and (iii) providing profile-profile alignment between different clusters. CONCLUSIONS: DeMEM enables existing methods like MAFFT to align an extremely large number of sequences, including long sequences that cannot be directly aligned, such as those in a dataset of a thousand monkeypox virus genomes. The deMEM package is free and available at https://github.com/malabz/deMEM.",
+  "data_availability": "Data Availability StatementThe source code is publicly available at GitHub [45], and the datasets are publicly available at Zenodo [46].",
+  "datasets": [
+    {
+      "url": "https://github.com/malabz/deMEM",
+      "platform": "GitHub",
+      "context": "45. Wei Y, Huang Z, Zhang P, et al. deMEM: a novel divide-and-conquer framework based on de Bruijn graph for scalable multiple sequence alignment. GitHub. 2025.; https://github.com/malabz/deMEM. Accessed 15 December 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12878729?pdf=render"
+}

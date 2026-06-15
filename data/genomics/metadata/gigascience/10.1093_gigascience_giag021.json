@@ -1,0 +1,19 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Interactive analysis of single-cell trajectories in 3D space with Cell Journey",
+  "doi": "10.1093/gigascience/giag021",
+  "openalex_id": "https://openalex.org/W7133356840",
+  "pmcid": "PMC13042281",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag021",
+  "authors": [
+    "Damian Panas",
+    "Marcin Tabaka"
+  ],
+  "published": "2026-01-01",
+  "abstract": "The integration of high-throughput single-cell profiling technologies with RNA velocity analysis has enabled the reconstruction of dynamic cellular differentiation trajectories at unprecedented resolution. Despite these advances, current visualization techniques for RNA velocity are predominantly confined to 2-dimensional representations, typically employing arrows or streamlines. While effective for depicting simple cellular trajectories, these approaches are insufficient for capturing the complex topologies of multipartite cellular transitions. This limitation highlights the need for advanced 3-dimensional visualization tools that can more accurately convey the structure and dynamics of velocity-inferred transitions in single-cell data. Here, we present Cell Journey, an interactive visualization platform specifically developed for 3-dimensional analysis and representation of RNA velocity trajectories derived from single-cell datasets. The platform features an intuitive graphical interface supporting both unimodal and multimodal data, accommodates multiple input formats, and provides extensive customization capabilities for trajectory visualization. Cell Journey computes RNA velocity vector fields on a user-defined 3-dimensional grid and constructs velocity trajectories using either Euler integration or the fourth-order Runge-Kutta method. The platform enables dynamic exploration of cellular dynamics through interactive visual elements, including streamlines, streamlets, cones, and volumetric plots. Furthermore, it allows users to investigate changes in feature activity along selected paths, facilitating deeper insights into cellular state transitions within complex multimodal single-cell datasets.",
+  "data_availability": "Data availabilityCell Journey is under the MIT License. The software, documentation, tutorials, example datasets, and animated demos can be found at GitHub [79]. All additional supporting data are available in the GigaScience repository, GigaDB [80].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13042281?pdf=render"
+}

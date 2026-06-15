@@ -1,0 +1,20 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Emerging AI approaches for cancer spatial omics",
+  "doi": "10.1093/gigascience/giaf128",
+  "openalex_id": "https://openalex.org/W4414625644",
+  "pmcid": "PMC12612624",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf128",
+  "authors": [
+    "Javad Noorbakhsh",
+    "Ali Foroughi pour",
+    "Jeffrey H. Chuang"
+  ],
+  "published": "2025-01-01",
+  "abstract": "Technological breakthroughs in spatial omics and artificial intelligence (AI) have the potential to transform the understanding of cancer cells and the tumor microenvironment. Here we review the role of AI in spatial omics, discussing the current state-of-the-art and further needs to decipher cancer biology from large-scale spatial tissue data. An overarching challenge is the development of interpretable spatial AI models, an activity which demands not only improved data integration, but also new conceptual frameworks. We discuss emerging paradigms, in particular data-driven spatial AI, constraint-based spatial AI, and mechanistic spatial modeling, as well as the importance of integrating AI with hypothesis-driven strategies and model systems to realize the value of cancer spatial information.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12612624?pdf=render"
+}

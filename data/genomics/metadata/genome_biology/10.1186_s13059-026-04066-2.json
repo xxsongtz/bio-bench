@@ -1,0 +1,22 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Geometry-aware graph attention networks to explain single-cell chromatin states and gene expression with SEAGALL",
+  "doi": "10.1186/s13059-026-04066-2",
+  "openalex_id": "https://openalex.org/W7155357959",
+  "pmcid": "PMC13238118",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04066-2",
+  "authors": [
+    "Gabriele Malagoli",
+    "Patrick Hanel",
+    "Anna Danese",
+    "Guy Wolf",
+    "Maria Colomé-Tatché"
+  ],
+  "published": "2026-04-23",
+  "abstract": "High-throughput single-cell sequencing is widely used to study cell identity. We present SEAGALL (Single-cell Explainable Geometry-Aware Graph Attention Learning pipeLine), a deep learning method to quantify the impact of molecular features on cellular phenotype, based on geometry-regularised autoencoders (GRAE) and explainable graph attention networks (X-GAT). The GRAE embeds the data into a latent space to build a reliable cell-cell graph. The GAT is trained to learn the annotations and XAI is used to explain the predictions, unravelling the features driving cell identity. SEAGALL extracts specific and stable signatures from multiple omics experiments, going beyond differential marker genes.",
+  "data_availability": "Supplementary Information Additional file 1. Supplementary tables.Additional file 2. Supplementary figures.Additional file 3. Complete list of motifs identified with HOMER.Additional file 4. Issues encountered during the attempted usage of competitor computational methods, particularly concerning their installation and operation.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13238118?pdf=render"
+}

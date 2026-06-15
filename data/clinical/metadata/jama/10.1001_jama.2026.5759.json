@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Exocrine Pancreatic Insufficiency",
+  "doi": "10.1001/jama.2026.5759",
+  "openalex_id": "https://openalex.org/W7164169331",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.5759",
+  "authors": [
+    "Mitchell L. Ramsey",
+    "Christopher E. Forsmark"
+  ],
+  "published": "2026-06-10",
+  "abstract": "This JAMA Insights discusses the clinical presentation, diagnosis, and treatment of exocrine pancreatic insufficiency.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

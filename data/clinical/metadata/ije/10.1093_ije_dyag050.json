@@ -1,0 +1,28 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Cohort profile: Zhejiang Healthy Aging Cohort Study (ZHACS)",
+  "doi": "10.1093/ije/dyag050",
+  "openalex_id": "https://openalex.org/W7153282762",
+  "pmcid": "PMC13069897",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag050",
+  "authors": [
+    "Xiaolan Gu",
+    "Chen Wu",
+    "T Zhang",
+    "Le Xu",
+    "F Li",
+    "Yujia Zhai",
+    "Xinyi Wang",
+    "Mengna Wu",
+    "Yuanyuan Xiao",
+    "Fan He",
+    "Junfen Lin"
+  ],
+  "published": "2026-02-18",
+  "abstract": "",
+  "data_availability": "Data Availability StatementData access can be described in the section titled “Can I get hold of the data? Where can I find out more?”.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13069897?pdf=render"
+}

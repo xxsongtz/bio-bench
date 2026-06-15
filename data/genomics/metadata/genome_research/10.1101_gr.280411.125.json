@@ -1,0 +1,21 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Quantifying pathological progression from single-cell transcriptomic data with scPSS",
+  "doi": "10.1101/gr.280411.125",
+  "openalex_id": "https://openalex.org/W7124171618",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280411.125",
+  "authors": [
+    "Samin Rahman Khan",
+    "Mohammad Saifur Rahman",
+    "M. Sohel Rahman",
+    "Md. Abul Hassan Samee"
+  ],
+  "published": "2026-01-14",
+  "abstract": "The surge in single-cell data sets and reference atlases has enabled the comparison of cell states across conditions, yet a gap persists in quantifying pathological shifts from healthy cell states. To address this gap, we introduce s ingle- c ell P athological S hift S coring (scPSS), which provides a statistical measure for how much a “query” cell from a diseased sample has shifted away from a reference group of healthy cells. In scPSS, the distance of a cell to its k -th nearest reference cell is considered as its pathological shift score. Euclidean distances in the top n principal component space of the gene expressions are used to measure distances between cells. The distribution of shift scores of the reference cells forms a null model. This allows a P -value to be assigned to each query cell's shift score, quantifying its statistical significance of being in the reference cell group. This makes our method both simple and statistically rigorous. The key strength of scPSS is its applicability in a “semisupervised” setting, where only healthy reference cells are known and diseased-labeled data are not provided for model training. As existing methods do not support cell-level pathological progression measurement in this setting, we adapt state-of-the-art supervised pathological prediction and contrastive models for benchmarking. Comparative evaluations against these adapted models demonstrate our method's superiority in accuracy and efficiency. Additionally, we show that the aggregation of cell-level pathological scores from scPSS can be used to predict health conditions at the individual level.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,25 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "The RPA-binding domain and the KKRK motif in Rad26ATRIP cooperate at the perturbed DNA replication fork for initiating checkpoint signalling",
+  "doi": "10.1371/journal.pgen.1012052",
+  "openalex_id": "https://openalex.org/W7131101539",
+  "pmcid": "PMC12945312",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012052",
+  "authors": [
+    "Yong-jie Xu",
+    "Anmin Gao",
+    "Kamal Dev",
+    "Yuyuan Zheng",
+    "Mashael Y Alyahya",
+    "Sairam Pasam",
+    "Guramrit Kaur",
+    "Chun Zhou"
+  ],
+  "published": "2026-02-23",
+  "abstract": "Rad26 is the homolog of human ATRIP and budding yeast Ddc2 in Schizosaccharomyces pombe. Like ATRIP and Ddc2, Rad26 works with Rad3ATR/Mec1 to initiate checkpoint signalling in response to perturbed DNA replication and various types of DNA damage. To better understand the checkpoint initiation mechanism in fission yeast, we carried out genetic and biochemical analyses on the N-terminus of Rad26. Although Rad26 homologs do not share much sequence similarity, we demonstrate that, like ATRIP and Ddc2, Rad26 possesses a replication protein A (RPA) binding domain (RBD) in its N-terminus, suggesting a highly conserved mechanism. Elimination of the RBD in Rad26, however, only moderately affects the checkpoint signalling and cellular resistance to genotoxins. Rad26 has a short KKRK sequence in the N-terminal region, a motif conserved in Ddc2 that binds DNA and is crucial for the checkpoint function in budding yeast. Mutations of this motif in Rad26 cause only a minor defect in the checkpoint. However, simultaneous mutations of the RBD and the KKRK motif nearly eliminate the Rad3ATR kinase signalling at the perturbed replication fork. This suggests that the two functional units of Rad26 cooperate to initiate the DNA replication checkpoint. On the contrary, the simultaneous mutations of Rad26 only moderately or minimally sensitize the cell to different types of DNA damage. We hypothesize that the checkpoint initiation at the DNA damage site in fission yeast may follow a different mechanism that depends less on the two functional units of Rad26.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12945312?pdf=render"
+}

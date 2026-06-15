@@ -1,0 +1,28 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Simplifying causal gene identification in GWAS loci",
+  "doi": "10.1371/journal.pgen.1012079",
+  "openalex_id": "https://openalex.org/W7137999179",
+  "pmcid": "PMC13012518",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012079",
+  "authors": [
+    "Marijn Schipper",
+    "Jacob Ulirsch",
+    "Danielle Posthuma",
+    "Stephan Ripke",
+    "Karl Heilbron"
+  ],
+  "published": "2026-03-17",
+  "abstract": "Genome-wide association studies (GWAS) help to identify disease-linked genetic variants, but pinpointing the most likely causal genes in GWAS loci remains challenging. Existing GWAS gene prioritization tools are powerful but often use complex black box models trained on datasets containing biases. Here, we used a data-driven approach to construct a truth set of causal genes in 200 GWAS loci. We found that a simple logistic regression model performed as well as a more complex XGBoost model, and that many commonly-used gene prioritization features could be removed without meaningfully affecting performance (e.g., expression quantitative trait locus colocalization and Mendelian randomization). We present CALDERA, a gene prioritization tool that uses a logistic regression model and uses just four input features. In independent benchmarking datasets of resolved GWAS loci, CALDERA achieved state-of-the-art performance in comparison with other methods (FLAMES, L2G, and cS2G). CALDERA outputs causal gene probabilities for all genes in a given GWAS locus and we show that these probabilities are well-calibrated. Applying CALDERA to 93 UK Biobank traits, we predicted 11,956 putative causal genes, potentially resolving up to 52% of loci. Overall, CALDERA provides a powerful solution for prioritizing potentially causal genes in GWAS loci that minimizes the data processing required to construct input features and generates an easily-interpretable output score.",
+  "data_availability": "Data Availability StatementCALDERA is available as a set of open-source R scripts at https://github.com/kheilbron/caldera. All the credible set and variant-to-gene mapping data for the UK Biobank traits are available at https://www.finucanelab.org/data.",
+  "datasets": [
+    {
+      "url": "https://github.com/kheilbron/caldera",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCALDERA is available as a set of open-source R scripts at https://github.com/kheilbron/caldera. All the credible set and variant-to-gene mapping data for the UK Biobank traits are available at https://www.finucanelab.org/data."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13012518?pdf=render"
+}

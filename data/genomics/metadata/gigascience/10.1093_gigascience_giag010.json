@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "ViralBindPredict: empowering viral protein–ligand binding sites through deep learning and protein sequence-derived insights",
+  "doi": "10.1093/gigascience/giag010",
+  "openalex_id": "https://openalex.org/W7125526604",
+  "pmcid": "PMC13014472",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag010",
+  "authors": [
+    "A M B Amorim",
+    "Catarina Marques-Pereira",
+    "Tiago Almeida",
+    "N Rosário-Ferreira",
+    "H S Pinto",
+    "Cátia Vaz",
+    "Alexandre P. Francisco",
+    "I S Moreira"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: The development of a single therapeutic compound can exceed 1.8 billion USD and take more than a decade, underscoring the urgent need to accelerate drug discovery. Computational methods have become indispensable; however, traditional approaches, such as docking simulations, face limitations because they depend on protein and ligand structures that may be unavailable, incomplete, or of low accuracy. Even recent breakthroughs, such as AlphaFold, do not consistently provide models precise enough to identify ligand-binding sites or drug-target interactions. RESULTS: We present ViralBindPredict, a deep learning framework that predicts viral protein-ligand binding sites directly from sequence. We also introduce the first curated large-scale benchmark of viral protein-ligand interactions, comprising >10,000 viral chains and ≈13,000 interactions processed using a 4.5 Å heavy-atom contact threshold. ViralBindPredict combines Mordred ligand descriptors with contextual protein embeddings from ESM2 or ProtTrans, enabling structure-free learning of binding preferences. Leakage-controlled data splits were applied to prevent overlap across protein sequence clusters and ligand scaffolds (Cluster90%, NoRed90%→Cluster90%, Cluster40%, NoRed90%→Cluster40%). Across most regimes, multilayer perceptrons, especially with ESM-2 embeddings, outperformed LightGBM baselines, maintaining strong precision-recall for unseen ligands but showing larger drops for unseen proteins, indicating that the protein context dominates generalization. CONCLUSIONS: ViralBindPredict introduces the first leakage-controlled benchmark for viral protein-ligand interactions and demonstrates accurate ligand-binding residue prediction directly from protein sequence. Together, these advances establish ViralBindPredict as a robust and extensible workflow for sequence-based antiviral discovery, supporting rapid target prioritization, compound repurposing, and de novo drug design, even in the absence of structural data.",
+  "data_availability": "Data Availability StatementAll additional supporting data are available in the GigaScience repository, GigaDB [85].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13014472?pdf=render"
+}

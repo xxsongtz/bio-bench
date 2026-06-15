@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Antidotes for Anticoagulation Reversal",
+  "doi": "10.1056/nejmra2506021",
+  "openalex_id": "https://openalex.org/W7164131491",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmra2506021",
+  "authors": [
+    "Bianca Rocca",
+    "Hugo Ten Cate"
+  ],
+  "published": "2026-06-10",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

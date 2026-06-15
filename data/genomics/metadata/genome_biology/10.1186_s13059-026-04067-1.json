@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Jointly-hic: joint decomposition of contact frequency maps captures salient features of genome architecture across tissues and development",
+  "doi": "10.1186/s13059-026-04067-1",
+  "openalex_id": "https://openalex.org/W7159959687",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04067-1",
+  "authors": [
+    "Thomas Reimonn",
+    "Vedat O. Yilmaz",
+    "Hoang Tran",
+    "Garrett Ng",
+    "D. L. Liu",
+    "Nezar Abdennur"
+  ],
+  "published": "2026-05-02",
+  "abstract": "Chromosome conformation capture methods, such as Hi-C, have been used to profile chromosome organization from a wide variety of biosamples and conditions; however, existing methods for analyzing such datasets have disadvantages for large-scale integrative studies of long-range interactions. To address this shortcoming, we introduce an analytical framework, jointly-hic, that computes harmonized projections across arbitrarily many contact frequency matrices, suitable for integrative studies of compartmentalization and long-range interactions. Our approach produces robust and directly comparable first and higher-order principal component scores that collectively capture biologically meaningful information beyond traditional A/B compartment scores.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

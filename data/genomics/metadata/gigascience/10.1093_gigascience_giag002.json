@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Cord blood DNA methylation and cell-type composition are not significantly associated with severe preeclampsia after cell-type and clinical covariate adjustment",
+  "doi": "10.1093/gigascience/giag002",
+  "openalex_id": "https://openalex.org/W7124302630",
+  "pmcid": "PMC13014471",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag002",
+  "authors": [
+    "Xiaotong Yang",
+    "Wenting Liu",
+    "Zhixin Mao",
+    "Yuheng Du",
+    "Cameron Lassiter",
+    "FADHL ALAKWAA",
+    "Paula A Benny",
+    "Lana X Garmire"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Preeclampsia is a severe pregnancy complication that threatens maternal and neonatal health and well-being. Previous studies on epigenome-wide association studies (EWAS) of preeclampsia produced inconsistent results in cord blood tissues, and one possible explanation is their failure to rigorously adjust for cell proportions, gestational age, or other necessary variables. METHODS: Here, we calculated the DNA methylation changes in cord blood from newborns affected by preeclampsia, using a multi-ethnic cohort from the Hawaii population (24 cases, 38 controls). We comprehensively adjusted for variables, such as maternal age, body mass index, and parity, and estimated the cell proportions. We also re-analyzed 2 previous datasets with adjustments to estimated cell proportions and conducted a pooled analysis by merging all 3 datasets together to increase the statistical power (58 cases, 71 controls). Lastly, we included idiopathic preterm (preterm delivery with no known reasons) cord blood samples (n = 11) to disentangle the effect of severe preeclampsia and small gestational age. RESULTS: We showed that after adjusting cell-type proportions and patient clinical characteristics, most of the so-called statistically significant CpG methylation changes associated with severe preeclampsia disappeared in our own data, 2 public datasets, and the pooled analysis combining all 3 datasets. This result still holds after including idiopathic preterm samples in the control group. Rather, we found that gestation progression is accompanied by statistically significant proportion changes in several cell types, such as granulocytes, nucleated red blood cells (nRBCs), CD8T cells, and B cells, which contribute to most DNA methylation differences between case and control groups. Preeclampsia has interactions on cell proportion changes in granulocytes, monocytes, and nRBCs. CONCLUSIONS: In summary, our study shows that the previously reported differentially methylated patterns in cord blood are actually artifacts due to not properly adjusting for cell-type heterogeneity, gestational age, and clinical covariates. Severe preeclampsia is not associated with statistically significant DNA methylation changes but changes in cell proportion. This finding alerts to the scientific rigor needed in EWAS.",
+  "data_availability": "Data availabilityIn-house DNA methylation data have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE299721. Reused public datasets are also available from GEO, including those from Herzog et al. [16] (GSE103253), Kashima et al. [23] (GSE110828), and Fernando et al. [24] (GSE66459), as well as from Ching et al. [15].All additional supporting data are available in the GigaScience repository, GigaDB [58].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13014471?pdf=render"
+}

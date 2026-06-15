@@ -1,0 +1,21 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Comparative analysis of eccDNA and circRNA tools shows increased accuracy of tool combination",
+  "doi": "10.1093/gigascience/giag017",
+  "openalex_id": "https://openalex.org/W7131357064",
+  "pmcid": "PMC13154841",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag017",
+  "authors": [
+    "Aitor Zabala",
+    "Alex M. Ascensión",
+    "Iñigo Prada-Luengo",
+    "David Otaegui"
+  ],
+  "published": "2026-01-01",
+  "abstract": "INTRODUCTION: Circular nucleic acids such as extrachromosomal circular DNA (eccDNA) and circular RNA (circRNA) are increasingly recognized for their biological relevance and potential as biomarkers in disease contexts. Despite their growing importance, their detection remains challenging due to tool-specific biases, limited validation frameworks, and high variability in performance across datasets. METHODS: We benchmarked 10 circle detection tools across diverse conditions using both simulated and biological datasets. Our evaluation included classical performance metrics and a novel internal measure of read distribution symmetry ($\\Delta$CJ) to assess circle prediction confidence. We explored the impact of sequencing protocols, filtering strategies, and combined tool consensus. RESULTS: We found that detection accuracy was highly influenced by sequencing depth, alignment algorithm, and experimental enrichment protocols. $\\Delta$CJ proved effective in flagging potential false positive circles, showing improved accuracy of Intersect (circles detected by all tools) and Rosette (circles detected by $\\ge$2 tools) combinations. DISCUSSION: This study offers a broad evaluation of circular detection tools, suggesting that the combination of $\\ge$3 tools is necessary for a correct prediction. These insights will inform future experimental design and data analysis pipelines in both experimental and clinical settings.",
+  "data_availability": "Data availabilityThe data sets supporting the results of this article are available in Zenodo [56] for processed data, and in the ENA repository, accession number PRJEB95764, for raw in silico generated data.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13154841?pdf=render"
+}

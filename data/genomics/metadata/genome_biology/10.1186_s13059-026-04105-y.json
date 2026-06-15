@@ -1,0 +1,31 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Evidence for G6PD variant classification from multiplexed functional assays",
+  "doi": "10.1186/s13059-026-04105-y",
+  "openalex_id": "https://openalex.org/W7163407333",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04105-y",
+  "authors": [
+    "Renee C. Geck",
+    "Melinda Wheelock",
+    "Rachel L. Powell",
+    "Ziyu R. Wang",
+    "Daniel L. Holmes",
+    "Shawn Fayer",
+    "Gabriel Boyle",
+    "Allyssa Vandi",
+    "Abby V. McGee",
+    "Clara J. Amorosi",
+    "Nick Moore",
+    "Alan F. Rubin",
+    "Douglas M. Fowler",
+    "Maitreya J. Dunham"
+  ],
+  "published": "2026-06-04",
+  "abstract": "Abstract Background G6PD deficiency is one of the most common enzyme deficiencies worldwide, and increases the likelihood of adverse reactions to certain drugs and foods. As availability of routine sequencing and biobanking increases, more variants in G6PD have been identified but not connected to phenotypes, since most G6PD-deficient individuals are asymptomatic until they encounter a trigger. This is further complicated since over 60% of 1,559 known genetic variants in G6PD are variants of uncertain significance and thus cannot guide drug prescribing and dosing. Results To resolve which variants are clinically meaningful and avoid harm from adverse drug reactions, we conducted two high-throughput functional assays: one for G6PD activity, and one for abundance. We measured the function of 9,504 missense, nonsense, and synonymous G6PD variants. The patterns of variant effect on activity and abundance confirmed the importance of structural NADP + for G6PD activity and abundance, and G6PD dimerization for G6PD activity. Based on the ability of our functional assay scores to accurately classify G6PD variants of known clinical effect, we generated evidence that 4,773 missense variants contribute to G6PD deficiency and 2,295 are unlikely to contribute to G6PD deficiency. Conclusions Our data can be used to deepen our understanding of G6PD as a protein, and to close the gap in classification for variants of uncertain significance to improve implementation of genetic medicine for G6PD deficiency.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

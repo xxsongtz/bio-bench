@@ -1,0 +1,25 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Evaluating multi-ancestry genome-wide association methods: Statistical power, population structure, and practical implications",
+  "doi": "10.1016/j.ajhg.2026.01.005",
+  "openalex_id": "https://openalex.org/W7124153688",
+  "pmcid": "PMC13087393",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.005",
+  "authors": [
+    "Julie-Alexia Dias",
+    "Tony Chen",
+    "Hua Xing",
+    "Xiaoyu Wang",
+    "Alex A Rodriguez",
+    "Ravi K. Madduri",
+    "Peter Kraft",
+    "Haoyu Zhang"
+  ],
+  "published": "2026-01-14",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13087393?pdf=render"
+}

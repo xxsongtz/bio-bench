@@ -1,0 +1,41 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Extraction of biological terms using large language models enhances the usability of metadata in the BioSample database",
+  "doi": "10.1093/gigascience/giaf070",
+  "openalex_id": "https://openalex.org/W4411622822",
+  "pmcid": "PMC12205978",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf070",
+  "authors": [
+    "Shuya Ikeda",
+    "Zhaonan Zou",
+    "Hidemasa Bono",
+    "Yuki Moriya",
+    "Shuichi Kawashima",
+    "Toshiaki Katayama",
+    "Shinya Oki",
+    "Tazro Ohta"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BioSample is a repository of experimental sample metadata. It is a comprehensive archive that enables searches of experiments, regardless of type. However, there is substantial variability in the submitted metadata due to the difficulty in defining comprehensive rules for describing them and the limited user awareness of best practices in creating them. This inconsistency poses considerable challenges to the findability and reusability of archived data. Given the scale of BioSample, which hosts over 40 million records, manual curation is impractical. Automatic rule-based ontology mapping methods have been proposed to address this issue, but their effectiveness is limited by the heterogeneity of the metadata. Recently, large language models (LLMs) have gained attention in natural language processing and are promising tools for automating metadata curation. In this study, we evaluated the performance of LLMs in extracting cell line names from BioSample descriptions using a gold-standard dataset derived from ChIP-Atlas, a secondary database of epigenomics experiment data in which samples were manually curated. The LLM-assisted methods outperformed traditional approaches, achieving higher accuracy and coverage. We further extended them to extract information about experimentally manipulated genes from metadata when manual curation had not yet been applied in ChIP-Atlas. This also yielded successful results, including the facilitation of more precise filtering of the data and the prevention of possible misinterpretations caused by the inclusion of unintended data. These findings underscore the potential of LLMs in improving the findability and reusability of experimental data in general, which would considerably reduce the user workload and enable more effective scientific data management.",
+  "data_availability": "Data AvailabilityThe datasets used for the evaluation tasks are available at Zenodo [28]. This repository includes:- A gold-standard dataset for the cell line ontology mapping task- The BioSample dataset used for the cell line ontology mapping task- The results of the cell line ontology mapping of the test dataset using the LLM-assisted pipeline- The results of the cell line ontology mapping of the test dataset by directly using the MetaSRA pipeline- The BioSample dataset used for the gene name extraction task- The results of the gene name extraction from the test dataset using the LLM-assisted pipelineA Snapshot of the “Named Entity Recognition (NER) of biological terms in BioSample records using LLMs” GitHub project can be found in Software Heritage [33]. A snapshot of the “sh-ikeda/MetaSRA-pipeline” GitHub project also can be found in Software Heritage [34].",
+  "datasets": [
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:399cb613f96a8db30e3eb6b4d765cf4d82ef6e0d;origin=https://github.com/sh-ikeda/bsllmner",
+      "platform": "GitHub",
+      "context": "33. Ikeda S, Zou Z, Bono H, et al. Named Entity Recognition (NER) of Biological Terms in BioSample Records Using LLMs (Version 1) [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:399cb613f96a8db30e3eb6b4d765cf4d82ef6e0d;origin=https://github.com/sh-ikeda/b"
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://github.com/sh-ikeda/MetaSRA-pipeline",
+      "platform": "GitHub",
+      "context": "34. Ikeda S, Zou Z, Bono H, et al. MetaSRA: Normalized Sample-specific Metadata for the Sequence Read Archive (forked from deweylab/MetaSRA-pipeline) [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://g"
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://github.com/sh-ikeda/MetaSRA-pipeline.Accessed",
+      "platform": "GitHub",
+      "context": "34. Ikeda S, Zou Z, Bono H, et al. MetaSRA: Normalized Sample-specific Metadata for the Sequence Read Archive (forked from deweylab/MetaSRA-pipeline) [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://g"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12205978?pdf=render"
+}

@@ -1,0 +1,20 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "ML-MAGES enables multivariate genetic association analyses with genes and effect size shrinkage",
+  "doi": "10.1101/gr.280440.125",
+  "openalex_id": "https://openalex.org/W4416439325",
+  "pmcid": "PMC12667714",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280440.125",
+  "authors": [
+    "Xiran Liu",
+    "Lorin Crawford",
+    "Sohini Ramachandran"
+  ],
+  "published": "2025-11-19",
+  "abstract": "A fundamental goal of genetics is to identify which and how genetic variants are associated with a trait, often using the regression results from genome-wide association (GWA) studies. Important methodological challenges account for inflation in GWA effect estimates as well as in investigating more than one trait simultaneously. We leverage machine learning approaches for these two challenges, developing a computationally efficient method called ML-MAGES. First, we shrink the inflation in GWA effect sizes caused by nonindependence among variants using neural networks. We then cluster variant associations among multiple traits via variational inference. We compare the performance of shrinkage via neural networks to regularized regression and fine-mapping, two approaches used for addressing inflated effects but dealing with variants in focal regions of different sizes. Our neural network shrinkage outperforms both methods in approximating the true effect sizes in simulated data. Our infinite mixture clustering approach offers a flexible, data-driven way to distinguish different types of associations-trait-specific, shared across traits, or nonprioritized-among multiple traits based on their regularized effects. Clustering applied to our neural network shrinkage results also produces consistently higher precision and recall for distinguishing gene-level associations in simulations. We demonstrate the application of ML-MAGES on association analyses of two quantitative traits and two binary traits in the UK Biobank. Our identified associated genes from single-trait enrichment tests overlap with those having known relevant biological processes to the traits. Besides trait-specific associations, ML-MAGES identifies several variants with shared multitrait associations, suggesting putative shared genetic architecture.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12667714?pdf=render"
+}

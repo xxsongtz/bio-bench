@@ -1,0 +1,25 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Validation and context-dependent effects of a prostate cancer polygenic risk score in the All of Us Research Program",
+  "doi": "10.1016/j.ajhg.2026.01.002",
+  "openalex_id": "https://openalex.org/W7127960611",
+  "pmcid": "PMC12993797",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.002",
+  "authors": [
+    "Shuyan Cheng",
+    "Austin Hammermeister Suger",
+    "Louisa Bibber Goss",
+    "Jiachen Zhang",
+    "Harriett Fuller",
+    "Boya Guo",
+    "Sara Lindström",
+    "Burcu F. Darst"
+  ],
+  "published": "2026-02-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12993797?pdf=render"
+}

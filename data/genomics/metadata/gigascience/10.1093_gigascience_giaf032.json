@@ -1,0 +1,49 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "VCF2Dis: an ultra-fast and efficient tool to calculate pairwise genetic distance and construct population phylogeny from VCF files",
+  "doi": "10.1093/gigascience/giaf032",
+  "openalex_id": "https://openalex.org/W4409154847",
+  "pmcid": "PMC11970368",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf032",
+  "authors": [
+    "Lian Xu",
+    "Weiming He",
+    "Shuaishuai Tai",
+    "Xiaoli Huang",
+    "Mumu Qin",
+    "Xun Liao",
+    "Yi Jing",
+    "Jian Yang",
+    "Xiaodong Fang",
+    "Jianhua Shi",
+    "Nana Jin"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Genetic distance metrics are crucial for understanding the evolutionary relationships and population structure of organisms. Progress in next-generation sequencing technology has given rise of genotyping data of thousands of individuals. The standard Variant Call Format (VCF) is widely used to store genomic variation information, but calculating genetic distance and constructing population phylogeny directly from large VCF files can be challenging. Moreover, the existing tools that implement such functions remain limited and have low performance in processing large-scale genotype data, especially in the area of memory efficiency. FINDINGS: To address these challenges, we introduce VCF2Dis, an ultra-fast and efficient tool that calculates pairwise genetic distance directly from large VCF files and then constructs distance-based population phylogeny using the ape package. Benchmarking results demonstrate the tool's efficiency, with rapid processing times, minimal memory usage (e.g., 0.37 GB for the complete analysis of 2,504 samples with 81.2 million variants), and high accuracy, even when handling datasets with millions of variants from thousands of individuals. Its straightforward command-line interface, compatibility with downstream phylogenetic analysis tools (e.g., MEGA, Phylip, and FastTree), and support for multithreading make it a valuable tool for researchers studying population relationships. These advantages meaning VCF2Dis has already been widely utilized in many published genomic studies. CONCLUSION: We present VCF2Dis, a straightforward and efficient tool for calculating genetic distance and constructing population phylogeny directly from large-scale genotype data. VCF2Dis has been widely applied, facilitating the exploration of population relationship in extensive genome sequencing studies.",
+  "data_availability": "Data AvailabilityThe datasets used in this study are freely available from the 1000 Genome Project—Phase 3 dataset [3, 38]. All scripts for the tests, including downloading, generating small datasets, and running, are available in the GitHub repository [39]. An archival copy of the code is available via Software Heritage [40].",
+  "datasets": [
+    {
+      "url": "https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/",
+      "platform": "GitHub",
+      "context": "39. VCF2Dis: Run tests [github repository] https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/.Accessed 3 February 2025."
+    },
+    {
+      "url": "https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/.Accessed",
+      "platform": "GitHub",
+      "context": "39. VCF2Dis: Run tests [github repository] https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/.Accessed 3 February 2025."
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31ffbb28d1;origin=https://github.com/hewm2008/VCF2Dis.git",
+      "platform": "GitHub",
+      "context": "40. Xu L, He W, Tai S, et al. VCF2Dis: an ultra-fast and efficient tool to calculate pairwise genetic distance and construct population phylogeny from VCF files (Version 1). [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31f"
+    },
+    {
+      "url": "https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31ffbb28d1;origin=https://github.com/hewm2008/VCF2Dis.git.Accessed",
+      "platform": "GitHub",
+      "context": "40. Xu L, He W, Tai S, et al. VCF2Dis: an ultra-fast and efficient tool to calculate pairwise genetic distance and construct population phylogeny from VCF files (Version 1). [Computer software]. Software Heritage. 2025. https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31f"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC11970368?pdf=render"
+}

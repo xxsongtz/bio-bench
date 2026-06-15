@@ -1,0 +1,25 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "LCPan: efficient variation graph construction using locally consistent parsing",
+  "doi": "10.1186/s13059-026-04088-w",
+  "openalex_id": "https://openalex.org/W4416354359",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04088-w",
+  "authors": [
+    "Akmuhammet Ashyralyyev",
+    "Zülal Bingöl",
+    "Begüm Filiz Öz",
+    "Kaiyuan Zhu",
+    "Salem Malikić",
+    "Uzi Vishkin",
+    "S. Cenk Şahinalp",
+    "Can Alkan"
+  ],
+  "published": "2026-04-24",
+  "abstract": "Abstract Efficient and consistent string processing is critical in the exponentially growing genomic data era. Locally Consistent Parsing (LCP) addresses this need by partitioning an input genome string into short, exactly matching substrings (“cores”), ensuring consistency across partitions. Compared to the popular sketching techniques, LCP produces fewer cores, enabling a more compact representation and faster analyses. Here, we present the first iterative implementation of LCP with Lcptools and introduce LCPan , an efficient variation graph constructor, which we show generates variation graphs &gt;12 $$\\times$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mo>×</mml:mo> </mml:math> faster than , while using &gt;13 $$\\times$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mo>×</mml:mo> </mml:math> less memory.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

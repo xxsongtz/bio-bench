@@ -1,0 +1,20 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "The superpowers of imprinting control regions",
+  "doi": "10.1101/gr.281215.125",
+  "openalex_id": "https://openalex.org/W4417274492",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281215.125",
+  "authors": [
+    "Bertille Montibus",
+    "Franck Court",
+    "Philippe Arnaúd"
+  ],
+  "published": "2025-12-10",
+  "abstract": "Genomic imprinting is a specialized mechanism of transcriptional regulation whereby approximately 200 mammalian genes are expressed monoallelically according to their parental origin. This crucial developmental process is primarily controlled by discrete cis -regulatory elements known as imprinting control regions (ICRs), which play essential roles in directing allele-specific gene expression across large imprinted domains. In this review, we highlight the features that define ICRs as a distinct class of cis -regulatory regions, from their ability to maintain germline-inherited DNA methylation to their multifunctional roles in transcriptional control. For each imprinted domain, we examine the diverse mechanisms by which individual ICRs integrate multiple regulatory functions to coordinate both proximal and distal imprinted gene expression. By uncovering the multifaceted roles of ICRs, this review provides a compelling framework for understanding, more broadly, the molecular basis of finely controlled gene expression.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

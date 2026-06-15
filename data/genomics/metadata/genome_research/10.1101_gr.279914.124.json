@@ -1,0 +1,32 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Landscape of microRNA and target expression variation and covariation in single mouse embryonic stem cells",
+  "doi": "10.1101/gr.279914.124",
+  "openalex_id": "https://openalex.org/W7123348590",
+  "pmcid": "PMC12863184",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.279914.124",
+  "authors": [
+    "Marcel Tarbier",
+    "Sebastian D. Mackowiak",
+    "Vaishnovi Sekar",
+    "Franziska Bonath",
+    "Etka Yapar",
+    "Bastian Fromm",
+    "Omid R. Faridani",
+    "Inna Biryukova",
+    "Marc R. Friedländer"
+  ],
+  "published": "2026-01-12",
+  "abstract": "microRNAs are small RNA molecules that can repress the expression of protein-coding genes post-transcriptionally. Previous studies have shown that microRNAs can also have alternative functions, including influencing target expression variation and covariation, but these observations have been limited to a few microRNAs. Here we systematically study microRNA alternative functions in mouse embryonic stem cells (mESCs) by genetically deleting Drosha , leading to global loss of microRNAs. We apply complementary single-cell RNA-seq methods to study the variation of the targets and the microRNAs themselves, and transcriptional inhibition to measure target half-lives. We find that microRNAs form four distinct coexpression groups across single cells. In particular, the mir-290 and the mir-182 genome clusters are abundantly, variably, and inversely expressed. Some cells have global biases toward specific miRNAs originating from either end of the hairpin precursor, suggesting the presence of unknown regulatory cofactors. We find that microRNAs generally increase variation and covariation of their targets at the RNA level, but we also find microRNAs such as miR-182 that appear to have opposite functions. In particular, microRNAs that are themselves variable in expression, such as miR-291a, are more likely to induce covariations. In summary, we apply genetic perturbation and multiomics to give the first global picture of microRNA dynamics at the single-cell level.",
+  "data_availability": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1273632. Source code is available at GitHub (https://github.com/MarcelTarbier/single-cell_miRNA_variation_and_function) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/MarcelTarbier/single-cell_miRNA_variation_and_function",
+      "platform": "GitHub",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1273632. Source code is available at GitHub (https://github.com/MarcelTarbier/single-cell_miRNA_variatio"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12863184?pdf=render"
+}

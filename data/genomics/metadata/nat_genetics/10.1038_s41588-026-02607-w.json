@@ -1,0 +1,27 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Pleiotropic shared heritability quantifies the shared genetic variance of common diseases",
+  "doi": "10.1038/s41588-026-02607-w",
+  "openalex_id": "https://openalex.org/W7164002373",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02607-w",
+  "authors": [
+    "Yujie Zhao",
+    "Benjamin J. Strober",
+    "Kangcheng Hou",
+    "Gaspard Kerner",
+    "John Danesh",
+    "Steven Gazal",
+    "Wei Cheng",
+    "Michael Inouye",
+    "Alkes L. Price",
+    "Xilin Jiang"
+  ],
+  "published": "2026-06-09",
+  "abstract": "Abstract The overall contribution of pleiotropy to disease architectures is unknown, as most studies estimate genetic correlations with each auxiliary disease in turn. Here we propose a method—pleiotropic shared heritability with bias correction (PHBC)—to estimate the liability-scale genetic variance of a target disease that is shared with a specific set of auxiliary diseases ( $${{h}^{2}}_{\\mathrm{pleio}}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> </mml:math> ). PHBC estimates $${{h}^{2}}_{\\mathrm{pleio}}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> </mml:math> from a genetic correlation matrix using a Monte Carlo bias correction procedure to account for sampling noise. The average ratio of $${{h}^{2}}_{\\mathrm{pleio}}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> </mml:math> to total single-nucleotide polymorphism heritability ( $${{h}^{2}}_{\\mathrm{pleio}}/{h}^{2}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mrow> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> <mml:mo>/</mml:mo> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> </mml:math> ) across 15 UK Biobank diseases (spanning seven disease categories) was 27 ± 3%, increasing to 48 ± 5% when expanding to 62 auxiliary diseases/traits. $${{h}^{2}}_{\\mathrm{pleio}}/{h}^{2}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mrow> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> <mml:mo>/</mml:mo> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> </mml:math> was broadly distributed across disease categories, decreasing only modestly when removing the most informative auxiliary disease categories. The average $${{h}^{2}}_{\\mathrm{pleio}}/{h}^{2}$$ <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"> <mml:mrow> <mml:msub> <mml:mrow> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> <mml:mrow> <mml:mi>pleio</mml:mi> </mml:mrow> </mml:msub> <mml:mo>/</mml:mo> <mml:msup> <mml:mrow> <mml:mi>h</mml:mi> </mml:mrow> <mml:mn>2</mml:mn> </mml:msup> </mml:mrow> </mml:math> was 1.51 ± 0.16-times larger than the proportion of total phenotypic variance explained by auxiliary diseases, implying higher pleiotropy for genetic effects. In summary, roughly half of common disease heritability is pleiotropic with a broad range of diseases.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

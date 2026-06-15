@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Osteosarcoma",
+  "doi": "10.1056/nejmicm2600191",
+  "openalex_id": "https://openalex.org/W7164123331",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmicm2600191",
+  "authors": [
+    "Hsueh-Min Kuo",
+    "Wei-Ming Chen"
+  ],
+  "published": "2026-06-10",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

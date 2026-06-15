@@ -1,0 +1,35 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Community-Curated Galaxy Interfaces with the Galaxy Labs Engine",
+  "doi": "10.1093/gigascience/giag041",
+  "openalex_id": "https://openalex.org/W4413032020",
+  "pmcid": "PMC13148399",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag041",
+  "authors": [
+    "Cameron Hyde",
+    "Anna Syme",
+    "Bérénice Batut",
+    "Paul Zierep",
+    "Winnie Mok",
+    "Wendi Bacon",
+    "Gareth Price"
+  ],
+  "published": "2025-08-05",
+  "abstract": "The Galaxy platform is a globally distributed environment for data-intensive research, providing thousands of analysis tools across major public servers. However, this decentralized ecosystem presents usability challenges for both users and administrators, particularly in surfacing relevant tools and workflows for specific communities. To improve discoverability and support global collaboration, the Galaxy project has employed community-driven \"Galaxy Flavours\"-subdomains with curated content for defined research domains. While conceptually valuable, Flavours suffer from critical limitations: They are statically deployed, difficult to replicate across servers, and often provide inconsistent and unintuitive user interfaces. To address these challenges, we developed the Galaxy Labs Engine (GLE), a service that enables the creation of Galaxy Labs. This new paradigm enables globally synchronized, domain-specific entry points built from structured, reusable web content. GLE separates content from deployment, allowing communities to define a shared canonical representation of their domain, while enabling individual Galaxy servers to locally customize presentation. Labs are designed to guide users through curated tools, workflows, and training resources, and are aimed at researchers who are new to the analytical methods or technologies specific to the domain. The GLE provides a consistent, customizable, and community-driven interface layer for the Galaxy ecosystem. By fostering FAIR principles, labs offer a scalable improvement to Flavours and enhance Galaxy's ability to support diverse research communities. GLE is open-source and currently deployed at https://labs.usegalaxy.org.au, with multiple Labs already supporting active user groups. This work strengthens Galaxy's role as a collaborative platform for reproducible, user-centred science.",
+  "data_availability": "Data availabilityAn Ansible playbook for deploying a Labs Engine server can be found at GitHub repository [33]. Content repositories for Labs deployed by the Galaxy Project are open-source and can be found at GitHub repository [27]. Galaxy Labs Engine runs on a Docker stack which includes Nginx (latest version) and Gunicorn (version 22). It has been deployed on Linux Ubuntu 24.04 LTS, but is likely compatible with other Linux distributions.",
+  "datasets": [
+    {
+      "url": "https://github.com/galaxyproject/galaxy_codex",
+      "platform": "GitHub",
+      "context": "27. Galaxy CoDex GitHub repository. https://github.com/galaxyproject/galaxy_codex. Accessed June 2025."
+    },
+    {
+      "url": "https://github.com/usegalaxy-au/infrastructure/blob/master/galaxy-labs_engine_playbook.yml",
+      "platform": "GitHub",
+      "context": "33. Galaxy-labs_engine_playbook.yml. https://github.com/usegalaxy-au/infrastructure/blob/master/galaxy-labs_engine_playbook.yml. Accessed June 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13148399?pdf=render"
+}

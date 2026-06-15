@@ -1,0 +1,34 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Learning inherent genetic patterns and trait associations with deep generative models for discrete genotype simulation",
+  "doi": "10.1093/gigascience/giag044",
+  "openalex_id": "https://openalex.org/W7154296058",
+  "pmcid": "PMC13163187",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag044",
+  "authors": [
+    "Sihan Xie",
+    "Thierry Tribout",
+    "Didier Boichard",
+    "Blaise Hanczar",
+    "Julien Chiquet",
+    "Éric Barrey"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Deep generative models open new avenues for simulating realistic genomic data while preserving privacy and addressing data accessibility constraints. While previous studies have primarily focused on generating gene expression or haplotype data, this study explores generating genotype data in both unconditioned and phenotype-conditioned settings, which is inherently more challenging due to the discrete nature of genotype data. RESULTS: We developed and evaluated commonly used generative models, including Variational Autoencoders, Diffusion Models, and Generative Adversarial Networks, and proposed adaptation tailored to discrete genotype data. We conducted extensive experiments on large-scale datasets, including all chromosomes from cow and multiple chromosomes from human. Model performance was assessed using a well-established set of metrics drawn from both deep learning and quantitative genetics literature. Our results show that these models can effectively capture genetic patterns and preserve genotype-phenotype association. CONCLUSIONS: As deep generative models are able to reproduce key characteristics of genotype data, they can serve as direct tools for genotype-phenotype simulation, while also enabling privacy-preserving data sharing. Our findings provide a comprehensive evaluation of these models and offer practical guidance for future research in genotype-phenotype simulation.",
+  "data_availability": "Data availabilityThe Holstein cow dataset used in this study is from the French national GenEval program [68]. The raw genotypes and phenotypes belong to French farmers and form part of the reference population used for genomic selection. Trained generative models for cows are available in our GitHub repository [69]. These models can be directly used to simulate realistic genotype data and to reproduce our experiments. This supports the main practical motivation of our work: enabling genotype data sharing in a compact and privacy-preserving manner. A demonstration Jupyter Notebook for simulation is also provided in the same repository [69]. Access to the UK Biobank dataset requires a separate application, which can be submitted through the official UK Biobank access portal [70].",
+  "datasets": [
+    {
+      "url": "https://github.com/SihanXXX/DiscreteGenoGen",
+      "platform": "GitHub",
+      "context": "69. DiscreteGenoGen . https://github.com/SihanXXX/DiscreteGenoGen, Accessed 3 April 2026."
+    },
+    {
+      "url": "https://www.ukbiobank.ac.uk/enable-your-research/apply-for-access",
+      "platform": "UK Biobank",
+      "context": "70. UK Biobank: Access to Data. https://www.ukbiobank.ac.uk/enable-your-research/apply-for-access, Accessed 3 April 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13163187?pdf=render"
+}

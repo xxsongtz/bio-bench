@@ -1,0 +1,29 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "pyRootHair: Machine learning accelerated software for high-throughput phenotyping of plant root hair traits",
+  "doi": "10.1093/gigascience/giaf141",
+  "openalex_id": "https://openalex.org/W4416186429",
+  "pmcid": "PMC12824728",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf141",
+  "authors": [
+    "Ian Tsang",
+    "Lawrence Percival‐Alwyn",
+    "Stephen Rawsthorne",
+    "James Cockram",
+    "Fiona Leigh",
+    "Jonathan A. Atkinson"
+  ],
+  "published": "2025-11-12",
+  "abstract": "BACKGROUND: Root hairs play a key role in plant nutrient and water uptake. Historically, root hair traits have largely been quantified manually. As such, this process has been laborious and low-throughput. However, given their importance for plant health and development, high-throughput quantification of root hair morphology could help underpin rapid advances in the genetic understanding of these traits. With recent increases in the accessibility and availability of artificial intelligence (AI) and machine learning techniques, the development of tools to automate plant phenotyping processes has been greatly accelerated. RESULTS: We present pyRootHair, a high-throughput, AI-powered software application to automate root hair trait extraction from microscope images of plant roots grown on agar plates. pyRootHair is capable of batch processing over 600 images per hour without manual input from the end user. In this study, we deploy pyRootHair on a panel of 24 diverse wheat (Triticum aestivum and Triticum turgidum ssp. durum) cultivars and uncover a large, previously unresolved amount of variation in many root hair traits. We show that the overall root hair profile falls under 2 distinct shape categories and that different root hair traits often correlate with each other. We also demonstrate that pyRootHair can be deployed on a range of plant species, including oat (Avena sativa), rice (Oryza sativa), teff (Eragrostis tef), and tomato (Solanum lycopersicum). CONCLUSIONS: The application of pyRootHair enables users to rapidly screen a large number of plant germplasm resources for variation in root hair morphology, supporting high-resolution measurements and high-throughput data analysis. This facilitates downstream investigation of the impacts of root hair genetic control and morphological variation on plant performance. pyRootHair is installable via PyPI (https://pypi.org/project/pyRootHair/) and can be accessed on GitHub at https://github.com/iantsang779/pyRootHair.",
+  "data_availability": "Data Availability StatementAll additional supporting data are available in the GigaScience repository, GigaDB [38]. The source jupyter notebook and data used to generate all figures in the manuscript have been deposited on GitHub [39].Dome-ML annotations can be found in the DOME Registry [40].",
+  "datasets": [
+    {
+      "url": "https://github.com/iantsang779/pyRootHair/tree/main/paper_data",
+      "platform": "GitHub",
+      "context": "39. Tsang I. pyRootHair paper data. 2025. https://github.com/iantsang779/pyRootHair/tree/main/paper_data. Accessed 11 July 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12824728?pdf=render"
+}

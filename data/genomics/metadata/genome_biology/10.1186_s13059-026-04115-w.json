@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "FIRST-seq: a nanopore-based cDNA sequencing platform for RNA modification and structure profiling",
+  "doi": "10.1186/s13059-026-04115-w",
+  "openalex_id": "https://openalex.org/W7162862552",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04115-w",
+  "authors": [
+    "Oguzhan Begik",
+    "Gregor Diensthuber",
+    "Ivana Borovská",
+    "John S. Mattick",
+    "Danny Incarnato",
+    "Eva Maria Novoa"
+  ],
+  "published": "2026-05-30",
+  "abstract": "RNA modifications induce reverse transcription (RT) errors in an enzyme- and context-dependent manner, enabling transcriptome-wide mapping and RNA structure probing. We present FIRST-seq, a flexible, cost-effective nanopore cDNA method that avoids second-strand synthesis and PCR, making it compatible with any RT enzyme and enabling single-nucleotide resolution RT signature analysis. Benchmarking multiple RT enzymes and buffers identified conditions that reduce premature termination and enhance error detection. Coupled with DMS probing, FIRST-seq accurately detects m1A and m3C at unpaired sites, recapitulating known RNA structures in vitro and in vivo. FIRST-seq offers a versatile platform for profiling chemical-induced and natural RNA modifications using long-read sequencing.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

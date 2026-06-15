@@ -1,0 +1,19 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "What Are We Estimating? Revisiting Standard Nutritional Models Through the Target Trial Framework",
+  "doi": "10.1093/aje/kwag053",
+  "openalex_id": "https://openalex.org/W7134841380",
+  "pmcid": "PMC13180495",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag053",
+  "authors": [
+    "Yu-Han Chiu",
+    "Lan Wen"
+  ],
+  "published": "2026-03-06",
+  "abstract": "Nutritional epidemiology has long relied on standard nutritional models to examine associations between dietary exposures and health outcomes, often interpreting model coefficients with causal intent. In this paper, we use the target trial framework to clarify common causal questions in nutritional research and connect them to established tools from causal inference. Using chicken and fish as motivating examples, we define two key causal estimands relevant to dietary strategies: the total effect of chicken consumption and the comparative effect of fish versus chicken. We then use the g-formula to estimate average causal effects of the target trials and examine how common nutritional models relate to the conditional outcome model used in the g-formula estimation. We show that several standard models are re-parameterizations of the same conditional outcome model used in g-formula estimation. We also caution that standard multivariate and residual models should not be used directly within g-formula implementations without updating total energy intake under each intervention, as doing so leads to inaccurate conditional mean counterfactual outcome predictions. By providing a unified framework that links traditional models to a causal framework, our findings offer guidance on models that yield valid estimates and align with actionable dietary interventions.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13180495?pdf=render"
+}

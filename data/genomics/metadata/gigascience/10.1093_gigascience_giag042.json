@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "NEXT-scASV: a Nextflow pipeline for allele-specific variant calling from single-cell RNA-seq data",
+  "doi": "10.1093/gigascience/giag042",
+  "openalex_id": "https://openalex.org/W7151778211",
+  "pmcid": "PMC13148397",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag042",
+  "authors": [
+    "Andrey Shevtsov",
+    "Andrey Buyan",
+    "Vladimir Nozdrin",
+    "Pavel Akhtyamov",
+    "Alexei Stupnikov",
+    "G. A. Meshcheryakov",
+    "Ivan V. Kulakovskiy",
+    "Yulia A. Medvedeva"
+  ],
+  "published": "2026-01-01",
+  "abstract": "The rapid accumulation of single-cell sequencing data presents major computational challenges in reproducibility, scaling, and handling data characteristics such as sparsity and technical variations, which complicate even basic analyses. The next level of complexity is the allele-specific analysis, focused on identifying differential gene expression or regulation between homologous chromosomes by estimating the allelic imbalance of read counts at individual single-nucleotide variants. Here, we present NEXT-scASV, a scalable Nextflow pipeline for calling allele-specific variants (ASVs) from 5' single-cell RNA sequencing data. NEXT-scASV automates the entire process-from read alignment and quality control to variant calling and statistical evaluation of the allelic imbalance-within a containerized environment, ensuring reproducibility and ease of deployment across platforms. NEXT-scASV is able to perform de novo ASV detection from single-cell sequencing data without prior genotyping. Its modular design allows for massive parallelization, efficiently handling the scale of modern atlas-level studies. We validate NEXT-scASV on a dataset of 135,000 peripheral blood mononuclear cells from 57 donors, demonstrating that it processes large-scale data efficiently, completing analysis in a week on a cluster with one node and 100 threads. Crucially, the pipeline reliably identifies ASVs even in rare cell populations (e.g., gdT GZMBhi and memory B IGHMhi cells), which remains elusive for bulk analyses. We also successfully detect allele-specific regulation of long non-coding RNAs and other lowly expressed, cell type-specific genes. Genes linked to detected ASVs show a high concordance (80%) with previously reported eQTLs. This strong validation confirms that NEXT-scASV produces biologically relevant results, making it a powerful tool for uncovering allele-specific regulation in large-scale, complex single-cell studies.",
+  "data_availability": "Data availabilityWe used the data from the AIDA datasets and it is available via the HCA Data Portal [35]. The Supplementary material is deposited in GigaDB [36].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13148397?pdf=render"
+}

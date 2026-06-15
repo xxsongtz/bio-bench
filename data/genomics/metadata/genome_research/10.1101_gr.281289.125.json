@@ -1,0 +1,25 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "<i>k</i> -mer cross-species profiling reveals taxon-specific TE expansions accompanied by KZFP co-option and functional impacts in ruminants",
+  "doi": "10.1101/gr.281289.125",
+  "openalex_id": "https://openalex.org/W7140083113",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281289.125",
+  "authors": [
+    "Pengju Zhao",
+    "Jiayi He",
+    "Chen Peng",
+    "Yuelang Zhang",
+    "Chong Wang",
+    "Dongyou Yu",
+    "Lingzhao Fang",
+    "Zhengguang Wang"
+  ],
+  "published": "2026-03-23",
+  "abstract": "Transposable elements (TEs), which constitute approximately one-third of ruminant genomes, significantly influence genome evolution. However, the substantial sequence diversity across ruminant species complicates cross-species TE comparison and analysis of their interactions with Krüppel-associated box zinc finger proteins (KZFPs). Through a comprehensive analysis of 32 ruminant genomes, we identify taxon-specific expansions of KZFPs (approximately 271 per genome), which reflect established phylogenies. Among TEs, LINE/RTE-BovB dominates genomic content (55.7%), whereas LTR/ERVK subfamilies show significant taxon-specific variation. Our k -mer-based clustering approach effectively reconstructs ruminant phylogeny and reveals temporal patterns of TE expansion. Importantly, we uncover robust coevolutionary signatures between 90 KZFPs and specific TE k -mer clusters, notably involving 32 KZFPs that target Bovidae-specific LTR/ERVK clusters. Furthermore, Bovinae-specific TEs impact gene structure by exonizing 14 genes and generating tissue-enriched cis -regulatory elements (CREs), including 1645 promoter- and enhancer-associated elements. This study establishes a robust computational framework for cross-species TE analysis and provides key insights into the coevolution of KZFPs and TEs, advancing our understanding of TE genomics and function in ruminants.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

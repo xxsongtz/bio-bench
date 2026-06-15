@@ -1,0 +1,21 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Possible selection bias in Mendelian randomization studies: effect of body mass index on breast cancer as an example",
+  "doi": "10.1093/aje/kwag125",
+  "openalex_id": "https://openalex.org/W7163540863",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag125",
+  "authors": [
+    "Kezhen Fei",
+    "Chloe A. Teasdale",
+    "Mary Beth Terry",
+    "C Mary Schooling"
+  ],
+  "published": "2026-06-02",
+  "abstract": "The inverse association of body mass index (BMI) with postmenopausal breast cancer (BC) risk observed in Mendelian Randomization (MR) studies contradicts the International Agency for Research on Cancer (IARC) classification of high BMI as a risk factor for postmenopausal BC. We investigated whether this discrepancy stems from survival-driven selection bias in the underlying GWAS. Using summary statistics from three different GWAS, higher genetically predicted BMI was inversely associated with BC risk in the BCAC consortium (odds ratio (OR): 0.74, 95% CI: 0.64, 0.84) and the UK Biobank (OR: 0.70, 95% CI: 0.56, 0.87), but showed no relationship with sibling BC (BCs) risk (OR: 1.00, 95% CI: 0.99, 1.01). These findings demonstrate that previous MR studies may suffer from selection bias driven by survivorship bias. This highlights a critical methodological vulnerability in MR studies when both exposure and outcome cause premature mortality, and the underlying population is not fully captured by current GWAS.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

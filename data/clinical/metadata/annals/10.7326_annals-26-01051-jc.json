@@ -1,0 +1,19 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In inpatients with acute-on-chronic liver failure, suspicion- vs. investigation-based antifungal therapy increased survival at 28 d",
+  "doi": "10.7326/annals-26-01051-jc",
+  "openalex_id": "https://openalex.org/W7160259942",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01051-jc",
+  "authors": [
+    "Marwan Ghabril",
+    "Nicolas Barros"
+  ],
+  "published": "2026-05-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP:[Formula: see text] Gastroenterology:[Formula: see text] Critical Care:[Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

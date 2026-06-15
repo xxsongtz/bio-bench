@@ -1,0 +1,25 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "An approach to estimating how effective and well targeted Extreme Risk Protection Orders have been with respect to suicide prevention",
+  "doi": "10.1093/aje/kwag038",
+  "openalex_id": "https://openalex.org/W7133185899",
+  "pmcid": "PMC13231853",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag038",
+  "authors": [
+    "Sonja A. Swanson",
+    "Jessica Handy",
+    "Veronica A. Pear",
+    "Yifan Zhang",
+    "David M. Studdert",
+    "Hyunseung Kang",
+    "Elizabeth W. Diemer",
+    "Matthew Miller"
+  ],
+  "published": "2026-02-28",
+  "abstract": "Extreme Risk Protection Orders (ERPOs) are state laws intended to prevent gun violence by preemptively and temporarily removing firearms from individuals determined to be at risk of self-harm or violence against others. Here, we propose a framework for tackling questions about how well ERPOs have been targeted to those at the highest risk of suicide and how effective ERPOs are at preventing suicide among those who were targeted. This framework makes use of novel causal inference approaches using data on ERPOs issued and suicide deaths that could be reasonably obtained in many states with ERPO policies. More specifically, we formalize estimands related to effectiveness and risk-targeting and describe the conditions under which these estimands can be identified or bounded with available data. We provide adaptable R code for implementing these approaches and highlight key considerations for using these methods in practice.",
+  "data_availability": "Data availabilityAll results reported within the manuscript can be reproduced with the aggregate data presented within the manuscript and its supplement.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231853?pdf=render"
+}

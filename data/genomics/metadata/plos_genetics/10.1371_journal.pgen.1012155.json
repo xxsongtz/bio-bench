@@ -1,0 +1,18 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Eliciting priors and relaxing the single causal variant assumption in colocalisation analyses",
+  "doi": "10.1371/journal.pgen.1012155",
+  "openalex_id": "https://openalex.org/W7161684039",
+  "pmcid": "PMC13186361",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012155",
+  "authors": [
+    "Chris Wallace"
+  ],
+  "published": "2026-05-19",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1008720.].",
+  "data_availability": "Supporting informationS1 FigExample of sensitivity analysis on a dataset which shows evidence for colocalisation at a predefined rule of posterior P(H4) > 0.5 across a wide range of p12.(PDF)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13186361?pdf=render"
+}

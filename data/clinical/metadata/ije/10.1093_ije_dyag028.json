@@ -1,0 +1,33 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Cohort Profile: Generation Victoria (GenV)",
+  "doi": "10.1093/ije/dyag028",
+  "openalex_id": "https://openalex.org/W7138088589",
+  "pmcid": "PMC13016905",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag028",
+  "authors": [
+    "Elizabeth K. Hughes",
+    "William Siero",
+    "Alisha Gülenç",
+    "Anna Fedyukova",
+    "Susan A Clifford",
+    "Tony Frugier",
+    "Jatender Mohal",
+    "Naomi Schwarz",
+    "Daisy A. Shepherd",
+    "Melinda Barker",
+    "Zeffie Poulakis",
+    "Joanne Said",
+    "Natasha Zaritski",
+    "Sharon Goldfeld",
+    "Richard Saffery",
+    "Melissa Wake"
+  ],
+  "published": "2026-02-18",
+  "abstract": "",
+  "data_availability": "Data Availability StatementSee ‘Can I get hold of the data?’ above.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13016905?pdf=render"
+}

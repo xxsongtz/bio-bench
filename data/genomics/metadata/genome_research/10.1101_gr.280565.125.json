@@ -1,0 +1,25 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Transposable element small RNAs and large RNAs in aging brains and implications in Huntington's and Parkinson's disease",
+  "doi": "10.1101/gr.280565.125",
+  "openalex_id": "https://openalex.org/W7162684986",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280565.125",
+  "authors": [
+    "Gargi Dayama",
+    "J. Lee",
+    "Shruti Gupta",
+    "Christian Brion",
+    "Brianne K. Connizzo",
+    "Adam T. Labadorf",
+    "Richard H. Myers",
+    "Nelson C. Lau"
+  ],
+  "published": "2026-05-28",
+  "abstract": "Transposable elements (TEs) are implicated in aging and neurodegenerative disorders, but the impact on brain TE RNA dynamics in these phenomena is not fully understood. Therefore, we quantify TE RNA changes in aging postmortem human and mouse brains and in the neurodegenerative disorders Huntington's disease (HD) and Parkinson's disease (PD). We track TE small RNAs (smRNAs) to assess the relationship to TE large RNA (laRNA) expression patterns. Human brain transcriptomes from the BrainSpan Atlas display significant shifts of TE smRNA patterns, whereas aging mouse brains lack any TE RNA changes despite a clear shift in aging-associated gene messenger RNA (mRNA) levels. The human frontal cortex displays the most pronounced sense TE smRNAs with a negative relationship between the TE smRNAs and laRNAs indicative of age-associated regulatory effects. Our analysis reveals TE smRNA dysregulation in HD, whereas PD shows a stronger impact on TE laRNAs, potentially correlating with the early average age of death for HD relative to PD. Furthermore, the TE-silencing factor TRIM28 is downregulated in adult human brains, possibly explaining some of these observed TE RNA changes. Our study suggests that the expression of particular TE RNAs may serve as biomarkers of human brain aging and neurodegenerative disorders.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

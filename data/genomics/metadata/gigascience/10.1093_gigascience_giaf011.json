@@ -1,0 +1,24 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "A novel dataset for nuclei and tissue segmentation in melanoma with baseline nuclei segmentation and tissue segmentation benchmarks",
+  "doi": "10.1093/gigascience/giaf011",
+  "openalex_id": "https://openalex.org/W4407800699",
+  "pmcid": "PMC11837757",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf011",
+  "authors": [
+    "Mark Schuiveling",
+    "Hong Liu",
+    "Daniel Eek",
+    "Gerben E. Breimer",
+    "Karijn P.M. Suijkerbuijk",
+    "Willeke A.M. Blokx",
+    "Mitko Veta"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Melanoma is an aggressive form of skin cancer in which tumor-infiltrating lymphocytes (TILs) are a biomarker for recurrence and treatment response. Manual TIL assessment is prone to interobserver variability, and current deep learning models are not publicly accessible or have low performance. Deep learning models, however, have the potential of consistent spatial evaluation of TILs and other immune cell subsets with the potential of improved prognostic and predictive value. To make the development of these models possible, we created the Panoptic Segmentation of nUclei and tissue in advanced MelanomA (PUMA) dataset and assessed the performance of several state-of-the-art deep learning models. In addition, we show how to improve model performance further by using heuristic postprocessing in which nuclei classes are updated based on their tissue localization. RESULTS: The PUMA dataset includes 155 primary and 155 metastatic melanoma hematoxylin and eosin-stained regions of interest with nuclei and tissue annotations from a single melanoma referral institution. The Hover-NeXt model, trained on the PUMA dataset, demonstrated the best performance for lymphocyte detection, approaching human interobserver agreement. In addition, heuristic postprocessing of deep learning models improved the detection of noncommon classes, such as epithelial nuclei. CONCLUSION: The PUMA dataset is the first melanoma-specific dataset that can be used to develop melanoma-specific nuclei and tissue segmentation models. These models can, in turn, be used for prognostic and predictive biomarker development. Incorporating tissue and nuclei segmentation is a step toward improved deep learning nuclei segmentation performance. To support the development of these models, this dataset is used in the PUMA challenge.",
+  "data_availability": "Data Availability StatementThe PUMA training dataset is available on Zenodo [31]. Joining the PUMA challenge is possible through the grand challenge platform [28]. The preliminary and final test set will stay hidden until 10 October 2029 due to the PUMA challenge still being open for submissions until then. Readers can request earlier access to the hidden dataset for educational or collaborative purposes by contacting the corresponding author via email. DOME-ML (Data, Optimisation, Model, and Evaluation in Machine Learning) annotation supporting the current study is available through DOME Registry [59].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC11837757?pdf=render"
+}

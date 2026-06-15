@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Childhood Vaccine Hesitancy",
+  "doi": "10.1056/nejmcp2516616",
+  "openalex_id": "https://openalex.org/W7161774427",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmcp2516616",
+  "authors": [
+    "Sean T. O’Leary",
+    "Margie Danchin"
+  ],
+  "published": "2026-05-20",
+  "abstract": "Vaccine hesitancy exists along a spectrum; most parents with hesitancy are motivated to protect their children but are often concerned about safety. Routine childhood vaccines recommended by the American Academy of Pediatrics have substantially reduced the incidence of disease and maintain a strong safety record. Clinicians are the most trusted source of vaccine information, and clear, confident recommendations are closely linked to higher uptake. Presumptive communication approaches are more effective than open-ended approaches, especially when paired with respectful dialogue. Empathy-driven, patient-centered strategies, including motivational interviewing, help address concerns, counter misinformation, and build trust while preserving relationships that may encourage future vaccination decisions.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

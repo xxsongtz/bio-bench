@@ -1,0 +1,30 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Benchmarking short-read metagenomics tools for removing host contamination",
+  "doi": "10.1093/gigascience/giaf004",
+  "openalex_id": "https://openalex.org/W4408141939",
+  "pmcid": "PMC11878760",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf004",
+  "authors": [
+    "Yunyun Gao",
+    "Hao Luo",
+    "Hujie Lyu",
+    "Haifei Yang",
+    "Salsabeel Yousuf",
+    "Shi Huang",
+    "Yongxin Liu"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: The rapid evolution of metagenomic sequencing technology offers remarkable opportunities to explore the intricate roles of microbiome in host health and disease, as well as to uncover the unknown structure and functions of microbial communities. However, the swift accumulation of metagenomic data poses substantial challenges for data analysis. Contamination from host DNA can substantially compromise result accuracy and increase additional computational resources by including nontarget sequences. RESULTS: In this study, we assessed the impact of computational host DNA decontamination on downstream analyses, highlighting its importance in producing accurate results efficiently. We also evaluated the performance of conventional tools like KneadData, Bowtie2, BWA, KMCP, Kraken2, and KrakenUniq, each offering unique advantages for different applications. Furthermore, we highlighted the importance of an accurate host reference genome, noting that its absence negatively affected the decontamination performance across all tools. CONCLUSIONS: Our findings underscore the need for careful selection of decontamination tools and reference genomes to enhance the accuracy of metagenomic analyses. These insights provide valuable guidance for improving the reliability and reproducibility of microbiome research.",
+  "data_availability": "Data Availability StatementThe raw data of simulated metagenomic sequencing reads have been deposited at the Genome Warehouse (GWH) under accession PRJCA028271 and also uploaded to the National Center for Biotechnology Information (NCBI) under accession PRJNA1148749. All pipelines, data analyses, and plotting code are available via the GitHub repository [52]. An archival copy of the code and supporting data are available via the GigaScience database, GigaDB [53].",
+  "datasets": [
+    {
+      "url": "https://github.com/YunyunGao374/HostPurge",
+      "platform": "GitHub",
+      "context": "52. Gao Y. HostPurge paper figures. 2024. https://github.com/YunyunGao374/HostPurge. Accessed 30 November 2024."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC11878760?pdf=render"
+}

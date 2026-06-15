@@ -1,0 +1,46 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Genetic correlation-guided mega-analysis of DO mice provides mechanistic insight and candidate genes for age-related pathologies",
+  "doi": "10.1371/journal.pgen.1012037",
+  "openalex_id": "https://openalex.org/W7131905674",
+  "pmcid": "PMC12948109",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012037",
+  "authors": [
+    "Martin N. Mullis",
+    "A. Lefebvre",
+    "K. Sivasubramanian",
+    "Angela Luo",
+    "Florian Schmid",
+    "Matt Sooknah",
+    "Kevin M. Wright",
+    "Anil Raj",
+    "Jose Zavala‐Solorio",
+    "Chunlian Zhang",
+    "Johannes Riegler",
+    "Astrid Gillich",
+    "J. Graham Ruby"
+  ],
+  "published": "2026-02-27",
+  "abstract": "Diversity Outbred (DO) mice are a powerful model system for mapping complex traits due to their high genetic diversity and mapping resolution. However, while there are extensive tools available for standard genetic analysis in DO mice, fewer techniques have been implemented to facilitate integrated, cross-study analysis. Here, we implement Haseman-Elston regression to estimate genetic correlations among 7,233 phenotypes measured across eleven independent DO mouse studies. We used this network of genetic correlations to cluster phenotypes according to shared genetics, which enhanced the power to detect quantitative trait loci (QTL). This approach empowered the detection of 884 QTL for 383 meta-phenotypes, explaining an average of 40.36% of the total genetic variance per mega-analysis. We leveraged this network for insights into specific areas of biology, including lifespan, frailty, immune composition, histological and functional lung phenotypes, and histological phenotypes of the aorta. We found the genetics of lifespan to share limited correlation with the genetics of frailty but stronger correlation with the genetics of immune cell composition. Additionally, mega-analyses driven by genetic correlations identified candidate genes (e.g., Cdkn2b) associated with degraded extracellular matrix in the aorta. Finally, an ensemble of genetic analyses implicated pulmonary neuroendocrine cell signaling and/or differentiation as a key driver of multiple lung pathophenotypes.",
+  "data_availability": "Data Availability StatementCode for performing HE genetic regression is available at GitHub: https://github.com/calico/HE-regression Hardware designs, code, and ML models for open field analysis are available at Github: https://github.com/graham-calico/OpenFieldAssay All supplemental tables and data files are available at Dryad. DOI: https://doi.org/10.5061/dryad.sj3tx96gd.",
+  "datasets": [
+    {
+      "url": "https://github.com/calico/HE-regression",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode for performing HE genetic regression is available at GitHub: https://github.com/calico/HE-regression Hardware designs, code, and ML models for open field analysis are available at Github: https://github.com/graham-calico/OpenFieldAssay All supplemental tables and data"
+    },
+    {
+      "url": "https://github.com/graham-calico/OpenFieldAssay",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode for performing HE genetic regression is available at GitHub: https://github.com/calico/HE-regression Hardware designs, code, and ML models for open field analysis are available at Github: https://github.com/graham-calico/OpenFieldAssay All supplemental tables and data"
+    },
+    {
+      "url": "https://doi.org/10.5061/dryad.sj3tx96gd",
+      "platform": "Dryad",
+      "context": "Data Availability StatementCode for performing HE genetic regression is available at GitHub: https://github.com/calico/HE-regression Hardware designs, code, and ML models for open field analysis are available at Github: https://github.com/graham-calico/OpenFieldAssay All supplemental tables and data"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12948109?pdf=render"
+}

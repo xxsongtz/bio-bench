@@ -1,0 +1,33 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Prediction of plant phase-separating proteins using positive-unlabeled learning",
+  "doi": "10.1186/s13059-026-04075-1",
+  "openalex_id": "https://openalex.org/W7154491493",
+  "pmcid": "PMC13192194",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04075-1",
+  "authors": [
+    "Ran Fu",
+    "Yisu Tian",
+    "Hui Ren",
+    "Anwen Zhao",
+    "Yuxuan Lou",
+    "Shiya Mao",
+    "Jing Yang",
+    "Shan Jiang",
+    "Xi Huang",
+    "X Wang"
+  ],
+  "published": "2026-04-15",
+  "abstract": "Liquid-liquid phase separation regulates biological processes through dynamic condensates. Despite its significance, experimentally validated phase-separating proteins in plants remain limited, complicating predictions. We overcome this gap by applying positive-unlabeled learning, a semi-supervised approach optimized for imbalanced datasets. Leveraging 6,559 reported plant phase-separating proteins from eight species, we train a model integrating sequence-structural features, enabling prediction of 174,656 high-confidence candidates across 14 species. Experimental validation confirms liquid-liquid phase separation in 67.9% of the candidate proteins from Arabidopsis, rice, and maize. This positive-unlabeled framework demonstrates robust predictive power while providing open resources to advance plant phase separation research.",
+  "data_availability": "Data Availability StatementDetails, repository information, accession numbers/dataset DOIs, and source references for the published datasets used in this study are provided in Additional file 1: Table S2. The external validation set comprised 92 phase-separating proteins curated from published studies from 2020 onward (Additional file 1: Table S2; refs. [4, 5, 7–9, 46, 47, 64, 74–131]). Protein features of the 14 species can be downloaded from https://www.ppsproteins.com/. The full code and training data used for the analyses are available in the GitHub (https://github.com/furan2019/PSProteinPredict) [132] and have been released to Zenodo (https://doi.org/10.5281/zenodo.17617778) [133], both under the MIT license.",
+  "datasets": [
+    {
+      "url": "https://github.com/furan2019/PSProteinPredict",
+      "platform": "GitHub",
+      "context": "Data Availability StatementDetails, repository information, accession numbers/dataset DOIs, and source references for the published datasets used in this study are provided in Additional file 1: Table S2. The external validation set comprised 92 phase-separating proteins curated from published studi"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13192194?pdf=render"
+}

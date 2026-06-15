@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "scComm: a contrastive learning framework for deciphering cell–cell communications at single-cell resolution",
+  "doi": "10.1186/s13059-026-04043-9",
+  "openalex_id": "https://openalex.org/W7140203367",
+  "pmcid": "PMC13134144",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04043-9",
+  "authors": [
+    "Zijie Jin",
+    "Zongli Tang",
+    "Xinyi Li",
+    "Kuangen Zhang",
+    "Zhengwei Xie",
+    "Ning Zhang"
+  ],
+  "published": "2026-03-24",
+  "abstract": "Cell-cell communication regulates complex biological processes in multicellular systems. Existing scRNA-seq-based methods typically aggregate gene expression by clusters, overlooking within-cluster heterogeneity. We present scComm, a computational framework that infers cell-cell communications between individual cells using supervised contrastive learning. In simulations, scComm outperforms other methods and achieves up to 95% accuracy. Applied to colorectal cancer, it reveals cell-cell communications linked to PD-1 blockade response and tertiary lymphoid structures. In liver cancer, it identifies three novel tumor subtypes and angiogenesis-promoting neutrophil subtypes that have unique tumor microenvironments. scComm enables high-resolution cell-cell communication analysis, uncovering biological insights missed by existing approaches.",
+  "data_availability": "Supplementary Information Additional file 1. Supplementary figures. Figure S1-22.Additional file 2. Supplementary tables. Table S1-10.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13134144?pdf=render"
+}

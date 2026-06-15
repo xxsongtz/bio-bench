@@ -1,0 +1,37 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Genetic association and machine learning improve the prediction of type 1 diabetes risk",
+  "doi": "10.1038/s41588-026-02578-y",
+  "openalex_id": "https://openalex.org/W7159573675",
+  "pmcid": "PMC13175890",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02578-y",
+  "authors": [
+    "CAROLYN MCGRAIL",
+    "Timothy J. Sears",
+    "Emily Griffin",
+    "Alexandra L. Ghaben",
+    "Patrick Smadbeck",
+    "Jason Flannick",
+    "Parul Kudtarkar",
+    "Hannah Carter",
+    "Kyle Gaulton"
+  ],
+  "published": "2026-04-30",
+  "abstract": "Type 1 diabetes (T1D) has a large genetic component, and expanded genetic studies of T1D can enhance biological and therapeutic discovery and improve risk prediction. Here we performed genome-wide genetic association and fine-mapping analyses in 20,355 T1D and 797,363 nondiabetic individuals of European ancestry and in 10,107 T1D and 19,639 nondiabetic individuals at the MHC locus, which identified 160 risk signals. We trained a machine learning model, T1GRS, to predict T1D using genetic risk, which improved classification in Europeans and performed similarly in African Americans, compared to previous scores. T1GRS particularly improved prediction in T1D, with fewer high-risk HLA haplotypes and more complex risk profiles, and revealed 154 nonlinear interactions between MHC and non-MHC loci. Finally, we identified four genetic subclusters based on T1GRS features with significant differences in age of onset and diabetic complications. Overall, improved genetic discovery and prediction will have wide clinical, therapeutic and research applications for T1D.",
+  "data_availability": "Data Availability StatementSummary statistics from the T1D GWAS are available in the GWAS catalog with accession GCST90824163 (https://www.ebi.ac.uk/gwas/studies/GCST90824163).Custom code used to build the T1GRS model, predict risk scores and generate relevant plots can be found at Zenodo (10.5281/zenodo.18842258)63 and on GitHub (https://github.com/Gaulton-Lab/t1d-grs-analysis-catboost).",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/gwas/studies/GCST90824163",
+      "platform": "GWAS Catalog",
+      "context": "Data Availability StatementSummary statistics from the T1D GWAS are available in the GWAS catalog with accession GCST90824163 (https://www.ebi.ac.uk/gwas/studies/GCST90824163).Custom code used to build the T1GRS model, predict risk scores and generate relevant plots can be found at Zenodo (10.5281/z"
+    },
+    {
+      "url": "https://github.com/Gaulton-Lab/t1d-grs-analysis-catboost",
+      "platform": "GitHub",
+      "context": "Data Availability StatementSummary statistics from the T1D GWAS are available in the GWAS catalog with accession GCST90824163 (https://www.ebi.ac.uk/gwas/studies/GCST90824163).Custom code used to build the T1GRS model, predict risk scores and generate relevant plots can be found at Zenodo (10.5281/z"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13175890?pdf=render"
+}

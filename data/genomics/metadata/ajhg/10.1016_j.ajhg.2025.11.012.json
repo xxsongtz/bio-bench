@@ -1,0 +1,29 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Genetic control of non-coding RNAs in the human brain and their implications for complex traits",
+  "doi": "10.1016/j.ajhg.2025.11.012",
+  "openalex_id": "https://openalex.org/W4417498137",
+  "pmcid": "PMC12824624",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.11.012",
+  "authors": [
+    "Li Chen",
+    "Yazhou Guo",
+    "Junren Hou",
+    "Wen Yang",
+    "Ting Qi",
+    "Jian Yang"
+  ],
+  "published": "2025-12-16",
+  "abstract": "",
+  "data_availability": "Data and code availability •Online tool for querying lncRNA- and circRNA-eQTLs is available at https://yanglab.westlake.edu.cn/data/brainmeta.•Full lncRNA- and circRNA-eQTL summary statistics, GTFs, and genomic sequences of lncRNAs are available at https://yanglab.westlake.edu.cn/ncrna_eqtl.html.•All custom code used in the data analysis for this study is publicly available at https://github.com/LiChen1990/lncRNA_circRNA_eQTL/tree/main.",
+  "datasets": [
+    {
+      "url": "https://github.com/LiChen1990/lncRNA_circRNA_eQTL/tree/main",
+      "platform": "GitHub",
+      "context": "Data and code availability •Online tool for querying lncRNA- and circRNA-eQTLs is available at https://yanglab.westlake.edu.cn/data/brainmeta.•Full lncRNA- and circRNA-eQTL summary statistics, GTFs, and genomic sequences of lncRNAs are available at https://yanglab.westlake.edu.cn/ncrna_eqtl.html.•Al"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12824624?pdf=render"
+}

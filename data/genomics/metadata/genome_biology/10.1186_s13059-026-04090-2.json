@@ -1,0 +1,32 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "MicNet: integrating spatially resolved transcriptomes and pathology images by contrastive deep neural network",
+  "doi": "10.1186/s13059-026-04090-2",
+  "openalex_id": "https://openalex.org/W7164160176",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04090-2",
+  "authors": [
+    "Shidan Wang",
+    "Qin ‘an Zhou",
+    "Yuansheng Zhou",
+    "Peiran Quan",
+    "Xue Xiao",
+    "Zifan Gu",
+    "Lei Guo",
+    "Yueshuang Xu",
+    "Danni Luo",
+    "Ruichen Rong",
+    "Xiaowei Zhan",
+    "Tao Wang",
+    "Xu Lin",
+    "Guanghua Xiao",
+    "Yang Xie"
+  ],
+  "published": "2026-06-11",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

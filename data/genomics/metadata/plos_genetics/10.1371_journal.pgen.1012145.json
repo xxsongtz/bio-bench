@@ -1,0 +1,51 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Tissue-specific transfer learning improves functional variant and therapeutic target discoveries in breast and prostate cancer",
+  "doi": "10.1371/journal.pgen.1012145",
+  "openalex_id": "https://openalex.org/W7160450467",
+  "pmcid": "PMC13175468",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012145",
+  "authors": [
+    "Qing Li",
+    "Dinghao Wang",
+    "Zilong Zhang",
+    "Deshan Perera",
+    "Zhishan Chen",
+    "Wanqing Wen",
+    "M. Ethan MacDonald",
+    "Weijia Cai",
+    "Jun Yan",
+    "Xiao-Ou Shu",
+    "Wei Zheng",
+    "Xingyi Guo",
+    "Quan Long"
+  ],
+  "published": "2026-05-06",
+  "abstract": "DNA foundation models trained on large-scale genomic and epigenetic datasets have shown promise for regulatory variant interpretation, yet their application to tissue-specific contexts remain limited. Here, we present a transfer learning (TL) framework to adapt Enformer, a deep neural network trained on 5,313 multi-omics tracks, to breast and prostate cancer using 275 and 357 tissue-specific transcription factor (TF) ChIP-seq tracks, respectively. We computed tissue-specific cis-regulatory activity (tCRA) scores for millions of single-nucleotide variants (SNVs) in genome-wide association study (GWAS) datasets and prioritized high-impact SNV subsets (1M, 1.5M, and 2M). These TL-prioritized variants demonstrated consistently greater enrichment in tissue-specific enhancers, cancer GWAS risk variants, and ClinVar pathogenic variants compared to the original Enformer model. Transcriptome-wide association studies (TWAS) using TL-based SNVs identified more cancer-relevant genes, many of which exhibited functional essentiality (DepMap), therapeutic tractability (drug databases), and disease relevance (DisGeNET). Notably, TL models outperformed the base model in identifying genes enriched for drug targets and clinically relevant disease associations. Our results show that TL-derived tCRA scores enhance regulatory variant prioritization and improve susceptibility gene discovery in a tissue-specific manner. Our study provides a generalizable framework for tailoring foundation models to disease-relevant contexts, with implications for variant interpretation, therapeutic target discovery, and precision medicine.",
+  "data_availability": "Data Availability StatementCode availability The transfer learning and calculation code for tCRAs are available from Github website: https://github.com/theLongLab/Transfer-Learning. Data availability GWAS summary statistic data for breast cancer were downloaded from the BCAC website (https://www.ccge.medschl.cam.ac.uk/breast-cancer-association-consortium-bcac/data-data-access/summary-results). GWAS summary statistic data for prostate cancer were downloaded from PRACTICAL(https://practical.icr.ac.uk/?page_id=8164). Variants scores from Enformer were downloaded from: https://github.com/deepmind/deepmind-research/tree/master/enformer Cistrome TF ChIP-seq bed peaks files were downloaded from: http://cistrome.org/. Roadmap project 15 chromatin states were downloaded from https://egg2.wustl.edu/roadmap/web_portal/chr_state_learning.html#core_15state. Bed files for nine cell lines with 15 chromatin states from Roadmap project were downloaded from: https://egg2.wustl.edu/roadmap/data/byFileType/chromhmmSegmentations/ChmmModels/coreMarks/jointModel/final/. Bed files for prostate cell lines with 15 chromatin states: https://ngdc.cncb.ac.cn/omix/release/OMIX237. ClinVar variants annotation summary are downloaded from: https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz. Five diseases genes were downloaded from DisGeNET: https://www.disgenet.org/search with the following concept Unique Identifier (CUI): C0678222 (Breast Carcinoma), C3539878 (Triple Negative Breast Neoplasms), C0006142 (Malignant neoplasm of breast), C4722518 (Triple-Negative Breast Carcinoma) are used for breast cancer and C0600139 (Prostate carcinoma) and C0376358 (Malignant neoplasm of prostate) for prostate cancer. Gene essentiality scores were downloaded from DepMap: https://depmap.org/portal/. Drugs and their targets are retrieved from DrugBank (https://go.drugbank.com/), ChEMBL (https://www.ebi.ac.uk/chembl/) and therapeutic target databases (https://idrblab.net/ttd/). Enformer model weights: https://www.kaggle.com/models/deepmind/enformer.",
+  "datasets": [
+    {
+      "url": "https://github.com/theLongLab/Transfer-Learning",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode availability The transfer learning and calculation code for tCRAs are available from Github website: https://github.com/theLongLab/Transfer-Learning. Data availability GWAS summary statistic data for breast cancer were downloaded from the BCAC website (https://www.ccg"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/enformer",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode availability The transfer learning and calculation code for tCRAs are available from Github website: https://github.com/theLongLab/Transfer-Learning. Data availability GWAS summary statistic data for breast cancer were downloaded from the BCAC website (https://www.ccg"
+    },
+    {
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "platform": "NCBI FTP",
+      "context": "Data Availability StatementCode availability The transfer learning and calculation code for tCRAs are available from Github website: https://github.com/theLongLab/Transfer-Learning. Data availability GWAS summary statistic data for breast cancer were downloaded from the BCAC website (https://www.ccg"
+    },
+    {
+      "url": "https://www.kaggle.com/models/deepmind/enformer",
+      "platform": "Kaggle",
+      "context": "Data Availability StatementCode availability The transfer learning and calculation code for tCRAs are available from Github website: https://github.com/theLongLab/Transfer-Learning. Data availability GWAS summary statistic data for breast cancer were downloaded from the BCAC website (https://www.ccg"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13175468?pdf=render"
+}

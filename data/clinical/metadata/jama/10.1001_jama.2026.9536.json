@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Fruity Flavors, Festivals, and F1—WHO Report Reveals How Nicotine Pouches Hook Consumers",
+  "doi": "10.1001/jama.2026.9536",
+  "openalex_id": "https://openalex.org/W7163659714",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.9536",
+  "authors": [
+    "Samantha Anderer"
+  ],
+  "published": "2026-06-05",
+  "abstract": "This Medical News article discusses a World Health Organization report on marketing tactics used to increase global nicotine pouch uptake.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

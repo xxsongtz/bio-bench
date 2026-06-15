@@ -1,0 +1,31 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "An intronic variant in Ferredoxin Reductase (FDXR) creates a cryptic exon in Quarter Horses with Equine Juvenile Spinocerebellar Ataxia",
+  "doi": "10.1371/journal.pgen.1012158",
+  "openalex_id": "https://openalex.org/W7161848759",
+  "pmcid": "PMC13215600",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012158",
+  "authors": [
+    "Briana N. Brown",
+    "Anna R. Dahlgren",
+    "Sharmila Ghosh",
+    "Blythe Durbin-Johnson",
+    "Andrew Willis",
+    "Cassandra Olivas",
+    "Daniel York",
+    "Robert Grahn",
+    "Rebecca R. Bellone",
+    "Gino A. Cortopassi",
+    "Andrew D. Miller",
+    "C. Titus Brown",
+    "Kevin Woolard",
+    "Carrie J. Finno"
+  ],
+  "published": "2026-05-20",
+  "abstract": "Equine Juvenile Spinocerebellar Ataxia (EJSCA) is a novel autosomal recessive neurologic disease in Quarter Horses. Affected foals display a progressive proprioceptive ataxia by 1-5 weeks of age, leading to recumbency and necessitating euthanasia. Whole genome sequencing was performed on 7 EJSCA cases and unaffected horses that included 4 obligate carriers, 4 unaffected half or full-siblings, and 28 unrelated, unaffected control Quarter Horses. An 82 kb region of association was identified (EquCab3.0, chr11: 6963986-7045999), containing 9 candidate SNPs across four genes (FADS6, FDXR, GRIN2C and TMEM104). Decreased FDXR mRNA expression and a cryptic exon was identified in spinal cord tissue from EJSCA cases via RNA-sequencing. One of the 9 associated SNPs (FDXR-203 c.177 + 1778G > C) was the eighth base pair of this cryptic exon. Affected foals were all homozygous for the variant. Protein concentrations of FDXR were lower in EJSCA cases in spinal cord and liver compared to unaffected controls. The FDXR-203 c.177 + 1778G > C mutation represents the first non-coding neurological genetic variant in horses. Additionally, this is the first genetic cause of a degenerative axonopathy in the horse and a spontaneous disease model to study FDXR pathology in humans.",
+  "data_availability": "Supporting informationS1 FigWestern blotting of FDXR in additional cases and controls.(DOCX)S1 TableOverall demographics of horses used for the whole-genome sequencing and subsequent functional validation.MC = male castrated, FS = female spayed, SC = spinal cord, GM = gluteal muscle, LIV = liver, HRT = myocardium.(XLSX)S2 TablePartial vcf file and public dataset searches of 77 variants associated with EJSCA at at p < 1x10-11.(XLSX)S3 TableSummary of breeds screened for the EJSCA mutation and corresponding genotype and estimated allele frequencies.(XLSX)S4 TableClusters identified by cDNA Nanopore long-read sequencing in control and EJSCA horses.(XLSX)S5 TableNumber of reads used for analysis after randomly subsampling 100,000 reads and filtering out inexact primer regions.(XLSX)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13215600?pdf=render"
+}

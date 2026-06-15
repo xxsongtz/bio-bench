@@ -1,0 +1,29 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Publisher Correction: Single-cell epigenetic and transcriptomic states across the continuum of monoclonal B cell lymphocytosis to chronic lymphocytic leukemia",
+  "doi": "10.1186/s13059-026-04135-6",
+  "openalex_id": "https://openalex.org/W7163224696",
+  "pmcid": "PMC13231564",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04135-6",
+  "authors": [
+    "Anja C. Rathgeber",
+    "Stacey M. Fernandes",
+    "Adi Nagler",
+    "S Li",
+    "David M. Dorfman",
+    "Lars Bullinger",
+    "Matthew S. Davids",
+    "Jennifer R. Brown",
+    "Kenneth J. Livak",
+    "Leif S. Ludwig",
+    "Catherine J. Wu",
+    "Livius Penter"
+  ],
+  "published": "2026-06-02",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231564?pdf=render"
+}

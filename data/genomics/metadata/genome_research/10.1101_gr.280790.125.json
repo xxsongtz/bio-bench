@@ -1,0 +1,62 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "The PanOryza pangene catalog of Asian cultivated rice",
+  "doi": "10.1101/gr.280790.125",
+  "openalex_id": "https://openalex.org/W4417305142",
+  "pmcid": "PMC12758395",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280790.125",
+  "authors": [
+    "Bruno Contreras‐Moreira",
+    "Eshan Sharma",
+    "Shradha Saraf",
+    "Guy Naamati",
+    "Parul Gupta",
+    "Justin Elser",
+    "Dmytro Chebotarov",
+    "Kapeel Chougule",
+    "Zhenyuan Lu",
+    "Xuehong Wei",
+    "Andrew Olson",
+    "Ian Tsang",
+    "Disha Lodha",
+    "Yong Zhou",
+    "Zhichao Yu",
+    "Wen Zhao",
+    "Jianwei Zhang",
+    "Sandeep Amberkar",
+    "Kawinnat Sue-Ob",
+    "Zhi Sun",
+    "María Martin",
+    "Millicent D. Alexandrov Sanciangco",
+    "Doreen Ware",
+    "Eric W. Deutsch",
+    "Dario Copetti",
+    "Rod A. Wing",
+    "Pankaj Jaiswal",
+    "Sarah Dyer",
+    "Andrew R. Jones"
+  ],
+  "published": "2025-12-12",
+  "abstract": "The rice genome underpins fundamental research and breeding, but the Nipponbare ( japonica ) reference does not fully encompass the genetic diversity of Asian rice. To address this gap, the Rice Population Reference Panel (RPRP) was developed, comprising high-quality assemblies of 16 rice cultivars to represent the japonica , indica , aus , and aromatic varietal groups. The RPRP has been consistently annotated and supported by extensive experimental data, and here, we report the computational assignment, characterization, and dissemination of stably identified pangenes, collectively called the PanOryza data set. We identify 25,178 core pangenes shared across all cultivars, alongside cultivar-specific and family-enriched genes. Core genes exhibit higher gene expression and proteomic evidence, higher confidence protein domains, and AlphaFold structures, whereas cultivar-specific genes are enriched for domains under selective breeding pressure, such as for disease resistance. We identify more than 5000 genes absent in the IRGSP rice reference genome and present in at least two other Oryza cultivars. We demonstrate the utility of this resource through various examples of pangenes and their protein domains. This resource, integrated into public databases, enables researchers to explore genetic and functional diversity via a population-aware “reference guide” across rice genomes, advancing both basic and applied research.",
+  "data_availability": "Code availabilityCode is available at GitHub (GET_PANGENES: https://github.com/Ensembl/plant-scripts/blob/master/pangenes/; Nipponbare merged genes: https://github.com/Ensembl/plant-scripts/tree/master/scripts). The code for recreating analyses in this paper is also available at GitHub (https://github.com/PGB-LIV/PanOryza-pan-genes-release-v1.0) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/Ensembl/plant-scripts/blob/master/pangenes/",
+      "platform": "GitHub",
+      "context": "Code availabilityCode is available at GitHub (GET_PANGENES: https://github.com/Ensembl/plant-scripts/blob/master/pangenes/; Nipponbare merged genes: https://github.com/Ensembl/plant-scripts/tree/master/scripts). The code for recreating analyses in this paper is also available at GitHub (https://gith"
+    },
+    {
+      "url": "https://github.com/Ensembl/plant-scripts/tree/master/scripts",
+      "platform": "GitHub",
+      "context": "Code availabilityCode is available at GitHub (GET_PANGENES: https://github.com/Ensembl/plant-scripts/blob/master/pangenes/; Nipponbare merged genes: https://github.com/Ensembl/plant-scripts/tree/master/scripts). The code for recreating analyses in this paper is also available at GitHub (https://gith"
+    },
+    {
+      "url": "https://github.com/PGB-LIV/PanOryza-pan-genes-release-v1.0",
+      "platform": "GitHub",
+      "context": "Code availabilityCode is available at GitHub (GET_PANGENES: https://github.com/Ensembl/plant-scripts/blob/master/pangenes/; Nipponbare merged genes: https://github.com/Ensembl/plant-scripts/tree/master/scripts). The code for recreating analyses in this paper is also available at GitHub (https://gith"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12758395?pdf=render"
+}

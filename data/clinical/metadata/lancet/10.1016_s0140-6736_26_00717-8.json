@@ -1,0 +1,31 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process",
+  "doi": "10.1016/s0140-6736(26)00717-8",
+  "openalex_id": "https://openalex.org/W7160886942",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00717-8/fulltext",
+  "authors": [
+    "Helena J Teede",
+    "Mahnaz Bahri Khomami",
+    "Rachel Morman",
+    "Joop S E Laven",
+    "Anju E. Joham",
+    "Michael Costello",
+    "Madhuri Patil",
+    "D Aled Rees",
+    "Lorna Berry",
+    "Melanie G Cree",
+    "Hongyun Zhao",
+    "Robert J Norman",
+    "Anuja Dokras",
+    "Terhi Piltonen"
+  ],
+  "published": "2026-05-12",
+  "abstract": "Polyendocrine metabolic ovarian syndrome (PMOS), previously named polycystic ovary syndrome (PCOS), affects one in eight women. However, the term PCOS is inaccurate, implying pathological ovarian cysts, obscuring diverse endocrine and metabolic features, and contributing to delayed diagnosis, fragmented care, and stigma, while curtailing research and policy framing. Building on an international mandate for change, we outline an unprecedented, rigorous, multistep global consensus process for the name change. Funding and governance were established with engagement of 56 leading academic, clinical, and patient organisations. Using iterative global surveys (with responses from 14 360 people with PCOS and multidisciplinary health professionals from all world regions), modified Delphi methods, nominal group technique workshops, and marketing and implementation analyses, we identified principles prioritising scientific accuracy, clarity, stigma avoidance, cultural appropriateness, and implementation feasibility. An accurate new name was prioritised over retaining the PCOS acronym or a generic name. Implementation approaches prioritised evolution rather than transformation. Preferred terms were polyendocrine, metabolic, and ovarian, reflecting the condition's multisystem pathophysiology, and polyendocrine metabolic ovarian syndrome was the consensus new name. Accuracy was improved by omitting cysts and by capturing endocrine, metabolic, and ovarian dysfunction. A co-designed global implementation strategy, including a transition period, education, and alignment with health systems and disease classification, is under way.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

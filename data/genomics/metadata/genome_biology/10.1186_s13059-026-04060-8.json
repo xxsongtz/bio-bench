@@ -1,0 +1,28 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Long-read sequencing identifies aberrant fragmentation patterns linked to elevated cell-free DNA levels in cancer",
+  "doi": "10.1186/s13059-026-04060-8",
+  "openalex_id": "https://openalex.org/W7152625251",
+  "pmcid": "PMC13173744",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04060-8",
+  "authors": [
+    "Benjamin P. Berman",
+    "Sarah A. Erdman",
+    "Christina Wheeler",
+    "Justin Cayford",
+    "Jean‐Valéry Turatsinze",
+    "Maria Ouzounova",
+    "Marie Piecyk",
+    "Mariëlle Herzog",
+    "Lea Payen-Gay",
+    "Thomas Walter",
+    "Theresa K. Kelly"
+  ],
+  "published": "2026-04-10",
+  "abstract": "BACKGROUND: Altered circulating cell-free DNA (cfDNA) fragmentation patterns serve as cancer biomarkers, yet standard short-read sequencing fails to capture the full fragment-length spectrum. Although cancer patients often exhibit elevated cfDNA, the relationship between high cfDNA concentration and altered fragmentation remains poorly defined. To address this question, we leverage Oxford Nanopore (ONT) sequencing, which captures the full fragment-length spectrum and enables cell type inference via DNA methylation markers. RESULTS: We perform ONT whole-genome sequencing on a pan-cancer cohort and a neuroendocrine cancer cohort, both with elevated cfDNA levels. In both cohorts, the highest cfDNA levels are characterized by either hypofragmentation or hyperfragmentation. Hypofragmented samples (characterized by 1-4 kb fragments) exhibit hallmarks of DNASE1L3-mediated fragmentation due to blood-derived DNA release during delayed blood processing, while samples with ultra-long fragments (> 7.5 kb) indicate release due to cell lysis during plasma processing. In contrast, the short (<145 bp) fragments of hyperfragmented cancer samples are not artifactual, and they are characterized by elevated levels of both cancer- and blood-derived DNA, suggesting an inflammatory or other systemic response as opposed to a cancer-specific fragmentation mechanism. CONCLUSIONS: These findings differentiate biological from artifactual fragmentation, broaden our understanding of high cfDNA levels and hyperfragmentation in cancer, and establish long-read sequencing as a robust tool for biomarker discovery.",
+  "data_availability": "Data Availability StatementAvailability of Data and Materials. New datasets. We have deposited three levels of data. “Level 1”: BAM files before filtering steps were modified by replacing all single-nucleotide variants with the base in the reference genome hg38, and all insertion variants with Ns (see Methods). These “anonymized” BAM files allow all fragmentomic and copy number analysis to be performed without exposing any personally identifying genetic variants. Level 1 data is deposited in Short Read Archive BioProject ID PRJNA1106648 for 61 samples from the pan-cancer and healthy cohort, and 89 samples from the neuroendocrine tumor cohort [59]. “Level 2”: In order to provide combined fragmentation and methylation information, Biscuit [58] was used to create “epiBED” files (see Methods). epiBED files contain each read on a separate line, with each DNA methylation call on the read. epiBED files can be used for combined methylation/fragmentomic analysis, and are compatible with the CelFiE-ISH software [32] that was used for cell of origin deconvolution. Level 3: DNA methylation BED files. BED files created by modkit (see Methods) provide one line for each CpG covered and can be used with bedtools and a number of other DNA methylation analysis tools. Level 2 and Level 3 data only include the 61 samples from the pan-cancer cohort, and are available at Zenodo with https://doi.org/10.5281/zenodo.11092490 [60]. Previously published datasets. Fragmentation data from a metastatic breast cancer whole-genome sequencing study [29] was downloaded from finaledb [61], which is a processed version of raw data from Short Read Archive accession PRJNA396639. Source code. Most analysis was performed using publicly available tools, with all software version numbers and command line settings listed in the Methods section. For several in-house scripts that were developed to analyze fragmentation patterns, source code is deposited at Zenodo with DOI 10.5281/zenodo.11092490.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13173744?pdf=render"
+}

@@ -1,0 +1,34 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Genetic regulation of fatty acid content in adipose tissue",
+  "doi": "10.1016/j.ajhg.2025.12.008",
+  "openalex_id": "https://openalex.org/W7123947948",
+  "pmcid": "PMC13087407",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.12.008",
+  "authors": [
+    "Xinyu Yan",
+    "Amy L. Roberts",
+    "Julia S. El-Sayed Moustafa",
+    "Sergio Villicaña",
+    "Maryam Al-Hilal",
+    "Max Tomlinson",
+    "Cristina Menni",
+    "T. A.B. Sanders",
+    "Maxim B. Freidin",
+    "J.N.B. Bell",
+    "Kerrin S. Small"
+  ],
+  "published": "2026-01-14",
+  "abstract": "Fatty acids are important as structural components, energy sources, and signaling mediators. While studies have extensively explored genetic regulation of fatty acids in serum and other bodily fluids, their regulation within adipose tissue, a crucial regulator of cardiovascular and metabolic health, remains unclear. Here, we investigated the genetic regulation of 18 fatty acids in subcutaneous adipose tissue from 569 female twins from TwinsUK. Using twin models, the heritability of fatty acids ranged from 5% to 59%, indicating a substantial genetic regulation of fatty acid levels within adipose tissue, which was also tissue specific in many cases. Genome-wide association studies identified 10 significant loci, in SCD, ADAMTSL1, ZBTB41, SNTB1, EXOC6B, ACSL3, LINC02055, MKRN2/TSEN2, FADS1, and HAPLN across 13 fatty acids or fatty acid product-to-precursor ratios. Using adipose gene expression and methylation, which were concurrently measured in these samples, we detected five fatty acid-associated signals that colocalized with expression quantitative trait locus (eQTL) and methylation quantitative trait locus (meQTL) signals, highlighting fatty acids that are regulated by molecular processes within adipose tissue. We explored links between polygenic scores of common metabolic traits and adipose fatty acid levels and identified associations between polygenic scores of BMI, body-fat distribution, and triglycerides and several fatty acids, indicating these risk scores impact local adipose tissue content. Overall, our results identified local genetic regulation of fatty acids within adipose tissue and highlighted their links with renal and cardio-metabolic health.",
+  "data_availability": "Data and code availabilityTwinsUK fatty acid GWAS datasets of 18 individual fatty acids (adjusted for age, BMI, and family relatedness) can be accessed in the Knowledge Portal of Accelerating Medicines Partnership Common Metabolic Diseases Consortium (AMP CMD Consortium) (https://hugeamp.org/dinspector.html?dataset=Small2023_FattyAcids_EU). Full GWAS summary statistics of all tested fatty acids are available within the CMD Knowledge Portal, allowing incorporation into phenome-wide association study (PheWAS) of other traits. TwinsUK fatty acid GWAS datasets for main analysis and sensitivity analysis are deposited in Zenodo (https://doi.org/10.5281/zenodo.15294670 and https://doi.org/10.5281/zenodo.15508762). TwinsUK RNA-seq data are deposited in the European Genome-phenome Archive (EGA) under accession EGAS00001000805. TwinsUK methylation data are deposited in https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-1866/. Access to TwinsUK individual-level data can be obtained by application to the TwinsUK data access committee. For access information and how to apply, please refer to the website (https://twinsuk.ac.uk/researchers/access-data-and-samples/request-access/).",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-1866/",
+      "platform": "ArrayExpress",
+      "context": "Data and code availabilityTwinsUK fatty acid GWAS datasets of 18 individual fatty acids (adjusted for age, BMI, and family relatedness) can be accessed in the Knowledge Portal of Accelerating Medicines Partnership Common Metabolic Diseases Consortium (AMP CMD Consortium) (https://hugeamp.org/dinspec"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13087407?pdf=render"
+}

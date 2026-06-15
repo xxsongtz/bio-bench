@@ -1,0 +1,22 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Minocycline for acute ischaemic stroke: limitations of the EMPHASIS trial",
+  "doi": "10.1016/s0140-6736(26)00849-4",
+  "openalex_id": "https://openalex.org/W7163592782",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00849-4/fulltext",
+  "authors": [
+    "Sherief Ghozy",
+    "Alzhraa Salah Abbas",
+    "Ramanathan Kadirvel",
+    "Alejandro A Rabinstein",
+    "David F Kallmes"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

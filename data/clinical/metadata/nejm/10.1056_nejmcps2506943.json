@@ -1,0 +1,22 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "The Unusual Suspects",
+  "doi": "10.1056/nejmcps2506943",
+  "openalex_id": "https://openalex.org/W7163335699",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmcps2506943",
+  "authors": [
+    "Brittany B. Bromfield",
+    "Nikroo Hashemi",
+    "Mark Redston",
+    "Katherine H. Walker",
+    "B D Levy"
+  ],
+  "published": "2026-06-03",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

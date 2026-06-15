@@ -1,0 +1,22 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Toxicology-informed sequencing to optimise cancer therapy",
+  "doi": "10.1016/s0140-6736(26)00081-4",
+  "openalex_id": "https://openalex.org/W7160528454",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00081-4/fulltext",
+  "authors": [
+    "Gang Lv",
+    "Jing Yuan",
+    "Xiangxiang Jiang",
+    "Jun Wu",
+    "Z Kevin Lu"
+  ],
+  "published": "2026-05-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

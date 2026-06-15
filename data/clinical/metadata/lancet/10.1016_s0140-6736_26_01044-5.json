@@ -1,0 +1,22 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Rapid tests for Bundibugyo virus in DR Congo",
+  "doi": "10.1016/s0140-6736(26)01044-5",
+  "openalex_id": "https://openalex.org/W7163571709",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01044-5/fulltext",
+  "authors": [
+    "Ranu S Dhillon",
+    "Abraar Karan",
+    "Devabhaktuni Srikrishna",
+    "Jean-Vivien Mombouli",
+    "Robert F Garry"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

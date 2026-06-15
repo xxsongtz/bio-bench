@@ -1,0 +1,26 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Bundibugyo virus disease outbreak in Ituri, Democratic Republic of the Congo",
+  "doi": "10.1016/s0140-6736(26)01072-x",
+  "openalex_id": "https://openalex.org/W7162809550",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01072-x/fulltext",
+  "authors": [
+    "Dieudonné Mwamba",
+    "Pierre Akilimali",
+    "Franck Mboussou",
+    "Francis Kabasubabo",
+    "Karl Angendu",
+    "Christian Ngandu",
+    "Richard Fotsing",
+    "Anne Ancia",
+    "Roger Samuel Kamba"
+  ],
+  "published": "2026-05-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

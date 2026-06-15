@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "A scaffold attachment factor PHM-2 regulates synaptic transmission through SLO-2 potassium channel in C. elegans",
+  "doi": "10.1371/journal.pgen.1011962",
+  "openalex_id": "https://openalex.org/W7138907312",
+  "pmcid": "PMC13016476",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1011962",
+  "authors": [
+    "Longgang Niu",
+    "Karthika Murugasen",
+    "Shannon Hanggodo",
+    "Sakia Ferdousy",
+    "Lishuang Zhu",
+    "B. L. CHEN"
+  ],
+  "published": "2026-03-19",
+  "abstract": "Scaffold attachment factor B (SAFB) proteins are evolutionarily conserved DNA/RNA binding proteins that are involved in multiple processes of gene expression. These proteins are broadly expressed with particular high expression observed in the nervous system. However, their physiological roles in neurons are largely unclear. Here we show that PHM-2, the sole SAFB ortholog in C. elegans, regulates synaptic transmission at the neuromuscular junctions through an effect on SLO-2 potassium channel. We found that phm-2 mutants suppress a sluggish phenotype of worms expressing a hyperactive SLO-2 channel, greatly reduces SLO-2-mediated neuronal whole-cell currents, and enhances neuromuscular synaptic transmission. In addition, we found that PHM-2 genetically interacts with another DNA/RNA binding protein, HRPU-2/hnRNP U, to control SLO-2 expression through a posttranscriptional mechanism. These results reveal a novel function of a SAFB protein in regulating neuronal activity, and may help understand the physiological roles of SAFB proteins in the nervous system of other species.",
+  "data_availability": "Supporting informationS1 FigLoss of phm-2 or hrpu-2 do not suppress the sluggish locomotion of slo-1(gf).(A) Comparison of average locomotion speed among various worm strains. (B) Comparison of the percentage of forward and backward locomotion among various worm strains. For both A and B, the sample sizes were 19 wild type, 20 slo-1(gf), 22 slo-1(gf);phm-2(zw93); and 20 slo-1(gf);hrpu-2(zw97). The asterisk (*) indicates a statistically significant difference compared with wild type (** p < 0.01, *** p < 0.001, one-way ANOVA with Tukey’s post hoc tests).(TIF)S1 TableList of strains.(DOCX)S1 DataMaster Data Table.Excel file with graph values for Figs 1, 3 – 6, and S1.(XLSX)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13016476?pdf=render"
+}

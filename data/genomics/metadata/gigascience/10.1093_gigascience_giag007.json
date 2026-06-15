@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Federated knowledge retrieval elevates large language model performance on biomedical benchmarks",
+  "doi": "10.1093/gigascience/giag007",
+  "openalex_id": "https://openalex.org/W7124749737",
+  "pmcid": "PMC12888809",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag007",
+  "authors": [
+    "Janet Joy",
+    "Andrew I Su"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Large language models (LLMs) have significantly advanced natural language processing in biomedical research; however, their reliance on implicit, statistical representations often results in factual inaccuracies or hallucinations, posing significant concerns in high-stakes biomedical contexts. RESULTS: To overcome these limitations, we developed BioThings Explorer-Retrieval-Augmented Generation (BTE-RAG), a Retrieval-Augmented Generation framework that integrates the reasoning capabilities of advanced language models with explicit mechanistic evidence sourced from BTE, an API federation of more than sixty authoritative biomedical knowledge sources. We systematically evaluated BTE-RAG in comparison to traditional LLM-only methods across three benchmark datasets that we created from DrugMechDB. These datasets specifically targeted gene-centric mechanisms (798 questions), metabolite effects (201 questions), and drug-biological process relationships (842 questions). On the gene-centric task, BTE-RAG increased accuracy from 51 to 75.8% for GPT-4o mini and from 69.8 to 78.6% for GPT-4o. In metabolite-focused questions, the proportion of responses with cosine similarity scores of at least 0.90 rose by 82% for GPT-4o mini and 77% for GPT-4o. While overall accuracy was consistent in the drug-biological process benchmark, the retrieval method enhanced response concordance, producing a greater than 10% increase in high-agreement answers (from 129 to 144) using GPT-4o. We additionally evaluated BTE-RAG alongside GeneGPT-based models on the GeneTuring gene-disease association benchmark and on our mechanistic gene benchmark, demonstrating that the BTE-RAG layer consistently improves accuracy relative to alternative approaches. CONCLUSION: Federated knowledge retrieval provides transparent improvements in accuracy for LLMs, establishing BTE-RAG as a valuable and practical tool for mechanistic exploration and translational biomedical research.",
+  "data_availability": "Data Availability StatementAll BTE retrieval caches, LLM outputs, and evaluation metrics used in this study are archived in our public GitHub repository [55]. Cached files include complete API responses with query identifiers, entity identifiers, predicates, source names, and all intermediate analysis results.",
+  "datasets": [
+    {
+      "url": "https://github.com/janjoy/BTE-RAG/tree/main/data/analysis_results",
+      "platform": "GitHub",
+      "context": "55. BTE-RAG/data/analysis_results at main · janjoy/BTE-RAG. GitHub. https://github.com/janjoy/BTE-RAG/tree/main/data/analysis_results. Accessed 17 December 2025."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12888809?pdf=render"
+}

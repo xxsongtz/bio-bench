@@ -1,0 +1,26 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Improved genome assembly of whale shark, the world’s biggest fish: revealing intragenomic heterogeneity in molecular evolution",
+  "doi": "10.1093/gigascience/giag014",
+  "openalex_id": "https://openalex.org/W7128252101",
+  "pmcid": "PMC13100897",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag014",
+  "authors": [
+    "Yawako W. Kawaguchi",
+    "Rui Matsumoto",
+    "Shigehiro Kuraku"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: High-quality chromosome-level assemblies are essential for understanding genome evolution but remain difficult to obtain for complex genomes such as those of vertebrates. The whale shark (Rhincodon typus) is an endangered species whose ecology and evolutionary history remain poorly understood. Although genomic resources have been developed for this species, available assemblies have left key uncertainties in the chromosome structure. RESULTS: We generated a near gap-free genome assembly of the whale shark using long-read sequencing and Hi-C scaffolding, markedly improving contiguity and completeness. In particular, the X chromosome was extended to nearly twice its previous length, and putative pseudoautosomal regions were identified. Moreover, we report the first Y-linked scaffolds for this species. Comparative analyses with the zebra shark revealed exceptionally low substitution rates across the genome. We further detected a negative correlation between chromosome length and synonymous substitution rate (dS), explained by a positional gradient, here referred to as \"chromocline,\" in which substitution rates gradually decrease from chromosomal ends toward central regions. Notably, the X chromosome exhibited lower dS compared with autosomes of similar size, consistent with male-driven evolution. CONCLUSIONS: This improved whale shark genome assembly overcomes major limitations of previous resources and enables refined analyses of sex chromosomes and genome-wide evolutionary dynamics. The enhanced sex chromosome resources provide a foundation for deeper investigations of reproductive biology in this species. Increased contiguity also reveals pronounced intragenomic heterogeneity in molecular evolutionary rates, indicating that positional effects and sex chromosome differences are key determinants of synonymous divergence. This resource will facilitate population genetic and conservation genomic studies in the whale shark.",
+  "data_availability": "Data availabilityThe assembled sequence and nanopore raw reads have been deposited in the NCBI under BioProject PRJNA703743 (GenBank: GCA_021869965.2) and BioProject PRJNA1310834 (Accession: SRX30272874, SRX30272875, and SRX30272876), respectively. Previously published DNA short-read, Hi-C, and RNA-seq data used in this study are available under BioProjects PRJNA703743. Pre-processing inputs (prior to NCBI submission) and gene models are deposited on Figshare [86]. All custom scripts used in this study are deposited on GitHub [59]. All additional supporting data are available in the GigaScience repository, GigaDB [87].",
+  "datasets": [
+    {
+      "url": "https://github.com/YawakoK/ykawaguchi-jinta",
+      "platform": "GitHub",
+      "context": "59. Kawaguchi Y W . ykawaguchi-jinta: analysis code for the whale shark genome project. GitHub. https://github.com/YawakoK/ykawaguchi-jinta. Accessed 27 January 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13100897?pdf=render"
+}

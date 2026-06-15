@@ -1,0 +1,33 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Robust and efficient annotation of cell states through gene signature scoring",
+  "doi": "10.1101/gr.280926.125",
+  "openalex_id": "https://openalex.org/W7130357117",
+  "pmcid": "PMC12951948",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280926.125",
+  "authors": [
+    "Laure Ciernik",
+    "Agnieszka Kraft",
+    "Florian Barkmann",
+    "Josephine Yates",
+    "Valentina Boeva"
+  ],
+  "published": "2026-02-18",
+  "abstract": "Gene signature scoring is integral to single-cell RNA sequencing (scRNA-seq) data analysis, particularly for unsupervised cellular state annotation based on maximum signature score values. However, this application requires robust and comparable score distributions across diverse signatures and experimental conditions. Our systematic evaluation of established scoring methodologies-Seurat, SCANPY, UCell, and JASMINE-across nine healthy and cancer scRNA-seq data sets demonstrates their insufficiency in fulfilling this requirement. To address this limitation, we present Adjusted Neighborhood Scoring (ANS), a deterministic algorithm with enhanced control gene selection that significantly improves score stability and cross-signature comparability, achieving cell-state annotation accuracy comparable to supervised methods. We demonstrate the practical utility of ANS by developing and validating a gene signature to differentiate cancer-associated fibroblasts from malignant cells undergoing epithelial-to-mesenchymal transition. Overall, ANS provides a robust and reliable gene signature scoring framework, significantly improving the accuracy of score-based annotation of cell types and states in single-cell studies.",
+  "data_availability": "Code availabilityThe Python package published in the GitHub repository (https://github.com/BoevaLab/ANS_signature_scoring) includes the implementations of all considered scoring methods. The repository also contains the R implementation of ANS. The experiments have been conducted in Python, and the code for reproducibility of the experiments and visualization can be found in the GitHub repository (https://github.com/BoevaLab/ANS_supplementary_information). In addition, the ANS packages and the code used for experiments and visualization are available at Zenodo (https://doi.org/10.5281/zenodo.17488720 and https://doi.org/10.5281/zenodo.17488855) and as Supplemental Code. Note that all package versions and environment information are included in the repository (construction_scoring_methods/session_info.txt for R, and environment.yml for Python). The method's tutorial is available at https://boevalab.github.io/ANS_signature_scoring/.",
+  "datasets": [
+    {
+      "url": "https://github.com/BoevaLab/ANS_signature_scoring",
+      "platform": "GitHub",
+      "context": "Code availabilityThe Python package published in the GitHub repository (https://github.com/BoevaLab/ANS_signature_scoring) includes the implementations of all considered scoring methods. The repository also contains the R implementation of ANS. The experiments have been conducted in Python, and the "
+    },
+    {
+      "url": "https://github.com/BoevaLab/ANS_supplementary_information",
+      "platform": "GitHub",
+      "context": "Code availabilityThe Python package published in the GitHub repository (https://github.com/BoevaLab/ANS_signature_scoring) includes the implementations of all considered scoring methods. The repository also contains the R implementation of ANS. The experiments have been conducted in Python, and the "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951948?pdf=render"
+}

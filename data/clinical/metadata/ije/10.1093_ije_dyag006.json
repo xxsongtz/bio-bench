@@ -1,0 +1,29 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Towards an African-led model for strengthening capacity in medical statistics and epidemiology in sub-Saharan Africa: an equitable partnership approach",
+  "doi": "10.1093/ije/dyag006",
+  "openalex_id": "https://openalex.org/W7128253551",
+  "pmcid": "PMC13135358",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag006",
+  "authors": [
+    "Miriam Abdulla",
+    "N. N. Mohammed",
+    "Tobias Chirwa",
+    "Andrew Abaasa",
+    "S. Floyd",
+    "Emily L. Webb",
+    "Philip Ayieko",
+    "Victoria D. Simms",
+    "E. P. GEORGE",
+    "Thomas Gachie",
+    "Francis Kiroro",
+    "Helen A Weiss"
+  ],
+  "published": "2026-01-02",
+  "abstract": "The demand for expertise in applied medical statistics and epidemiology in Africa exceeds the supply [1, 2] and it is rapidly increasing, with large-scale data sources such as electronic health records, bioimaging, genomics, social media, geospatial data, mobile phones, and wearable technology. In parallel, the expansion of statistical methods and tools (such as machine learning) means that it is essential to increase the number of people who are trained to analyse available data and stay abreast of methodological and technological advances for improving health in Africa. Rigorous study design and analysis are essential elements of good research and require well-trained, experienced statisticians who are integrated into research teams; a common misconception is that statisticians are only needed to analyse data rather than being an integral part of the research process.",
+  "data_availability": "Data availability No new data were generated or analysed in support of this research.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13135358?pdf=render"
+}

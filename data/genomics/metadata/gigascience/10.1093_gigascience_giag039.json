@@ -1,0 +1,36 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "<i>GEfetch2R</i> : fetching single-cell/bulk RNA-seq data from public repositories to R and benchmarking the subsequent format conversion tools",
+  "doi": "10.1093/gigascience/giag039",
+  "openalex_id": "https://openalex.org/W7153603546",
+  "pmcid": "PMC13147242",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag039",
+  "authors": [
+    "Yabing Song",
+    "Jianbin Wang",
+    "Jiaxin Gao"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Downloading and reanalyzing the existing single-cell RNA sequencing (scRNA-seq) data provides an efficient choice to gain clues and new insights. However, no tool can fetch the diverse scRNA-seq data types (raw data, count matrix, and processed object) distributed in various repositories, process and load the downloaded data to R, convert formats between scRNA-seq objects, and benchmark the format conversion tools. FINDINGS: Here, we present GEfetch2R, an R package with Docker image to (i) download diverse scRNA-seq data types, including raw data (SRA and ENA), count matrix (GEO, UCSC Cell Browser, and PanglaoDB), and processed objects (GEO, Zenodo, CELLxGENE, and HCA); (ii) process the downloaded data, load the count matrices/annotations/rds files to R (SeuratObject/DESeqDataSet), filter the SeuratObject based on cell metadata and genes, and dissect and extract the RData files; and (iii) convert formats between the widely used scRNA-seq objects, including SeuratObject, AnnData, SingleCellExperiment, CellDataSet/cell_data_set, and loom, and benchmark format conversion tools in terms of information kept, usability, running time, and scalability to guide the tool selection. Furthermore, GEfetch2R can also download, process, and load bulk RNA-seq raw data (SRA and ENA) and count matrices (GEO) to R (DESeqDataSet). CONCLUSIONS: GEfetch2R is an R package that facilitates researchers in accessing and exploring existing gene expression data from various public repositories. It can function as a data downloader (supports all 3 scRNA-seq and 2 bulk RNA-seq data types), a data processor (processes and loads the output/downloaded count matrices and annotations to R), and an object format converter (between the widely used scRNA-seq objects).",
+  "data_availability": "Data Availability StatementThe datasets used in this study are freely available from UCSC Cell Browser (“COVID-19 Immunological Response”/“T-cells”), SeuratData (built-in dataset: pbmc3k.final) [33], 10x Genomics (3k PBMCs from a healthy donor), and CELLxGENE (Supplementary Table S1). All scripts used for the COVID-19 scRNA-seq atlas exploration and benchmark of format conversion tools, including downloading, processing, subsampling, running, and visualizing, are available in the GitHub repository [34]. Snapshots of the code and data are available in Software Heritage [35]. All supplementary material is available in the GigaScience repository, GigaDB [36].",
+  "datasets": [
+    {
+      "url": "https://github.com/satijalab/seurat-data",
+      "platform": "GitHub",
+      "context": "33. satijalab. SeuratData. https://github.com/satijalab/seurat-data. Accessed 11 February 2026."
+    },
+    {
+      "url": "https://github.com/showteeth/GEfetch2R/tree/main/man/benchmark",
+      "platform": "GitHub",
+      "context": "34. Song Y. Code and data used for exploration and benchmark. https://github.com/showteeth/GEfetch2R/tree/main/man/benchmark. Accessed 23 March 2026."
+    },
+    {
+      "url": "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/showteeth/GEfetch2R",
+      "platform": "GitHub",
+      "context": "35. Song Y. An archival copy of GEfetch2R. https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/showteeth/GEfetch2R. Accessed 23 March 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13147242?pdf=render"
+}

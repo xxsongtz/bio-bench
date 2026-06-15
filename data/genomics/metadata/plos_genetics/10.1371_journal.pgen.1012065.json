@@ -1,0 +1,18 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Functional redundancy and formin-isoform independent localization of tropomyosin paralogs in Saccharomyces cerevisiae",
+  "doi": "10.1371/journal.pgen.1012065",
+  "openalex_id": "https://openalex.org/W7157565741",
+  "pmcid": "PMC13123984",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012065",
+  "authors": [
+    "The PLOS Genetics Staff"
+  ],
+  "published": "2026-04-28",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1011859.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13123984?pdf=render"
+}

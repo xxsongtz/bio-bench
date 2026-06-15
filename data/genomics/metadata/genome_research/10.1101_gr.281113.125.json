@@ -1,0 +1,44 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Single-nucleus multiomic profiling of the aging mouse substantia nigra reveals conserved gene alterations linked to Parkinson's disease",
+  "doi": "10.1101/gr.281113.125",
+  "openalex_id": "https://openalex.org/W7133566881",
+  "pmcid": "PMC13138337",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281113.125",
+  "authors": [
+    "Kangli Wang",
+    "Weikun Xia",
+    "Yingli Gu",
+    "Songpeng Zu",
+    "Qian Yang",
+    "Maria Luisa Amaral",
+    "Yaozhi Wang",
+    "Allen Wang",
+    "Xiang‐Dong Fu",
+    "William C. Mobley",
+    "Bing Ren"
+  ],
+  "published": "2026-03-04",
+  "abstract": "Parkinson's disease (PD) is a prevalent neurodegenerative disorder predominantly affecting individuals over 60. Its motor symptoms stem from the deterioration of dopaminergic neurons within the substantia nigra. Despite aging being a significant risk factor, the specific mechanisms linking aging and PD pathology remain unclear. Leveraging advancements in single-cell genomics, this study utilizes single-nucleus multiome sequencing to capture transcriptomic and epigenetic profiles from 40,125 cells across the lifespan of the mouse substantia nigra. Our analysis pinpoints age-associated changes at a cell type–specific level, revealing a subset of genes that increasingly express with age and are enriched in PD-related pathways, notably in oligodendrocytes at late aging stages. Integration with five public PD single-cell RNA-seq data sets highlights 85 genes consistently differentially expressed with aging and PD. Key genes such as Hsp90aa1 and Hsp90ab1 are upregulated at late aging stages in oligodendrocytes, microglia, and glutamatergic neurons. Additionally, Apoe in microglia and genes related to protein folding in oligodendrocytes are upregulated at late aging stages, whereas genes involved in myelination are downregulated at early aging stages in oligodendrocyte. Our multiomic atlas underscores the substantial regulatory network changes during aging that may predispose to PD, providing valuable insights for furthering understanding of PD pathogenesis and potential therapeutic targets.",
+  "data_availability": "Data accessDemultiplexed and processed data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE267831. Custom code and scripts used for analysis are available at GitHub (https://github.com/wkl1990/SN_aging) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data accessDemultiplexed and processed data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE267831. Custom code and scripts used for analysis are available at GitHub (https://github.com/wkl1990/SN_agin"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267831",
+      "platform": "NCBI GEO",
+      "context": "Data accessDemultiplexed and processed data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE267831. Custom code and scripts used for analysis are available at GitHub (https://github.com/wkl1990/SN_agin"
+    },
+    {
+      "url": "https://github.com/wkl1990/SN_aging",
+      "platform": "GitHub",
+      "context": "Data accessDemultiplexed and processed data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE267831. Custom code and scripts used for analysis are available at GitHub (https://github.com/wkl1990/SN_agin"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13138337?pdf=render"
+}

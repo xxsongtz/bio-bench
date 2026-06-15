@@ -1,0 +1,37 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Parallel analysis of replication timing, gene expression, and copy number with PARTAGE",
+  "doi": "10.1101/gr.281532.125",
+  "openalex_id": "https://openalex.org/W7138899499",
+  "pmcid": "PMC13138012",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281532.125",
+  "authors": [
+    "Lakshana Sruthi Sadu Murari",
+    "Quinn Dickinson",
+    "Silvia Meyer-Nava",
+    "Juan Carlos Rivera‐Mulia"
+  ],
+  "published": "2026-03-19",
+  "abstract": "The human genome is partitioned into functional compartments that replicate at specific times during S-phase. This temporal program, referred to as replication timing (RT), is coregulated with the 3D genome organization, is cell type–specific, and changes during development in coordination with gene expression. Moreover, RT alterations are linked to abnormal gene expression, genome instability, and structural variation in multiple diseases, including cancer. However, mechanistic links between RT, large-scale 3D genome architecture, and transcriptional regulation remain poorly understood. A major limitation is that current approaches require the separate profiling of RT and transcriptomes from independent batches of samples, which obscures the complex coregulation between the epigenome and transcriptome. Here, we present PARTAGE , a multiomics approach that enables joint profiling of copy number variation (CNV), RT, and gene expression from the same sample, providing a more accurate integrated view of the complex relationships between RT and gene regulation.",
+  "data_availability": "Data accessAll raw sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1312882. Processed data have been submitted to the NCBI Gene Expression Omnibus (GEO; http://www.ncbi.nlm.nih.gov/geo/) under accession number GSE307022. Open-source code used in the analysis of PARTAGE data and generation of the figures is available at GitHub (https://github.com/Rivera-Mulia-Lab/PARTAGE) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "http://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1312882. Processed data have been submitted to the NCBI Gene Expression Omnibus (GEO; http://www.ncbi.nlm.nih.gov/geo/"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307022",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1312882. Processed data have been submitted to the NCBI Gene Expression Omnibus (GEO; http://www.ncbi.nlm.nih.gov/geo/"
+    },
+    {
+      "url": "https://github.com/Rivera-Mulia-Lab/PARTAGE",
+      "platform": "GitHub",
+      "context": "Data accessAll raw sequencing data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1312882. Processed data have been submitted to the NCBI Gene Expression Omnibus (GEO; http://www.ncbi.nlm.nih.gov/geo/"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13138012?pdf=render"
+}

@@ -1,0 +1,127 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Three-dimensional genome reorganization foreshadows zygotic genome activation in Drosophila",
+  "doi": "10.1038/s41588-026-02503-3",
+  "openalex_id": "https://openalex.org/W7131267186",
+  "pmcid": "PMC12987734",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02503-3",
+  "authors": [
+    "Noura Maziak",
+    "Yuchen Zhang",
+    "Fabian Groll",
+    "Haley E. Brown",
+    "Alla Madich",
+    "Yadwinder Kaur",
+    "Melissa M. Harrison",
+    "Jian Zhou",
+    "Juan M. Vaquerizas"
+  ],
+  "published": "2026-02-24",
+  "abstract": "How chromatin conformation relates to chromatin state remains a central challenge in genome regulation. Here we present Pico-C, a low-input Micro-C approach that enables high-resolution, temporally resolved three-dimensional genome mapping during early Drosophila embryogenesis. Contrary to a prevailing view of a disorganized genome before zygotic genome activation (ZGA), we uncover a dynamic and ordered emergence of chromatin loops during pre-ZGA nuclear cycles. Spatial autocorrelation analysis points to context-dependent regulatory influences on chromatin. Notably, inhibition of transcriptional elongation has site-specific effects, retaining some early loops while weakening insulation at active promoters, suggesting distinct regulatory dependencies. Machine learning models trained on sequence features identify orthogonal, motif-specific contributions to architecture. Co-depletion of the pioneer factors Zelda and GAF leads to factor-specific perturbations in chromatin architecture, further highlighting a modular regulatory logic in genome establishment. Together, our findings reveal that early genome organization is orchestrated by an interplay of overlapping yet separable regulatory inputs.",
+  "data_availability": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3) and ChromHMM analysis (cell-mark file information available in Supplementary Data 4): Gene Expression Omnibus accession nos. GSE83851, GSE152771, GSE86966, GSE152770, GSE161588, GSE30757, GSE125575, GSE41700, GSE130334, GSE218019, GSE58935, GSE140539, GSE86966, GSE62925, GSE141538, GSE65837 and GSE152598 and ArrayExpress accession no. E-MTAB-9156. Source data are provided with this paper.Code and scripts used in this study are available via GitHub at https://github.com/vaquerizaslab/Maziak_et_al_Drosophila_Pico-C and via Zenodo at 10.5281/zenodo.17584456 (ref. 92). In addition, Orca models trained on our data are available through Orca-Fly: https://github.com/jzhoulab/OrcaFly.",
+  "datasets": [
+    {
+      "url": "http://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-14477/",
+      "platform": "ArrayExpress",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83851",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152771",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE86966",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152770",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161588",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE30757",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125575",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41700",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130334",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE218019",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58935",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140539",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62925",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141538",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65837",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152598",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "http://www.ebi.ac.uk/arrayexpress/experiments/E-MTAB-9156/",
+      "platform": "ArrayExpress",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://github.com/vaquerizaslab/Maziak_et_al_Drosophila_Pico-C",
+      "platform": "GitHub",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    },
+    {
+      "url": "https://github.com/jzhoulab/OrcaFly",
+      "platform": "GitHub",
+      "context": "Data Availability StatementPico-C, ATAC–seq and RNA-seq data generated in this study have been deposited in ArrayExpress under accession no. E-MTAB-14477. In addition, we analyzed data from the following publicly available datasets, including for our cluster analysis (listed in Supplementary Data 3)"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12987734?pdf=render"
+}

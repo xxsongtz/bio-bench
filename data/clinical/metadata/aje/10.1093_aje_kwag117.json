@@ -1,0 +1,27 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Leveraging Electronic Health Record Data to Evidence Collider Stratification Bias and Inform Clinical Epidemiology: Obesity, Diabetes and Rotator Cuff Tears",
+  "doi": "10.1093/aje/kwag117",
+  "openalex_id": "https://openalex.org/W7163077074",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag117",
+  "authors": [
+    "D Ueland Simone",
+    "Basnet Til",
+    "Wenting Liu",
+    "H Ong Henry",
+    "Gangreddi Srushti",
+    "Wei‐Qi Wei",
+    "Wen Wanqing",
+    "E Hartmann Katherine",
+    "B Jain Nitin",
+    "Giri Ayush"
+  ],
+  "published": "2026-05-28",
+  "abstract": "Electronic health record (EHR) data are increasingly used for case-control investigations. Using multiple control groups in de-identified EHR-data we evidence how conditioning on imaging (descendent of a collider: symptomology) can perturb exposure estimations enough to reverse conclusions. Because imaging is often required for rotator cuff tear diagnosis, some argue imaging should be required for control selection. We constructed two control groups (with vs. without imaging) to evaluate selection bias through collider stratification involving metabolic exposures-body mass index (BMI), type 1 diabetes (T1D), and type 2 diabetes (T2D)-and rotator cuff tears. Cases and controls were identified using validated algorithms. We compared baseline characteristics and performed multivariable logistic regression across designs. Cases were older and more likely to have arthritis (57%), ligamentous disease (9%), and prior shoulder injury (99%) than controls. Controls requiring imaging more closely resembled cases, with more arthritis (9% vs. 1%), ligamentous disease (6% vs. 2%), and prior shoulder injury (54% vs. 7%). T1D prevalence was 3% in cases, 4% in controls-with-imaging, and 1% in controls-without, compared to ~1% nationally. T1D was positively associated with tears using controls-without-imaging (aOR=1.78; 95% CI: 1.64-1.92), but inversely using controls-with-imaging (aOR=0.75; 0.57-0.97).",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

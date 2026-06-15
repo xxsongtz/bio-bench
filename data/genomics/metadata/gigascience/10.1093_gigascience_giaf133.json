@@ -1,0 +1,22 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "RNA-SeqEZPZ: a point-and-click pipeline for comprehensive transcriptomics analysis with interactive visualizations",
+  "doi": "10.1093/gigascience/giaf133",
+  "openalex_id": "https://openalex.org/W4416143626",
+  "pmcid": "PMC12857227",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf133",
+  "authors": [
+    "Cenny Taslim",
+    "Yuan Zhang",
+    "Galen Rask",
+    "Genevieve C. Kendall",
+    "Emily R. Theisen"
+  ],
+  "published": "2025-11-12",
+  "abstract": "BACKGROUND: RNA sequencing (RNA-seq) analysis has become a routine task in numerous genomic research labs, driven by the reduced cost of bulk RNA sequencing experiments. These studies generate billions of reads that require easy-to-run, comprehensive, and reproducible analysis. However, many labs rely on in-house scripts, which can be challenging for bench scientists to use and hinder standardization and reproducibility. While existing RNA-seq pipelines attempt to address these challenges, they often lack a complete end-to-end user interface. FINDINGS: To bridge this gap, we developed RNA-SeqEZPZ, an automated pipeline with a user-friendly point-and-click interface, enabling rigorous and reproducible RNA-seq analysis without requiring programming or bioinformatics expertise. For advanced users, the pipeline can also be executed from the command line, allowing customization of steps to suit specific applications. The innovation of this pipeline lies in the combination of 3 key features: (i) all software is packaged within a Singularity container, eliminating installation issues; (ii) it offers a graphical, point-and-click interface from raw FASTQ files through differential expression and pathway analysis; and (iii) it includes a Nextflow implementation, enabling scalability and portability for seamless execution across various platforms, including job submission in the cloud and cluster computing. Additionally, RNA-SeqEZPZ generates a comprehensive statistical report and offers an option for batch adjustment to minimize effects of noise due to technical variation across replicates. Reports can also be reviewed by a bioinformatician to ensure the overall quality of the analysis. CONCLUSIONS: RNA-SeqEZPZ is a robust, accessible, and scalable solution for comprehensive RNA-seq analysis, enabling researchers to focus on biological insights rather than computational challenges.",
+  "data_availability": "Data AvailabilityNew data for A673 cells treated with DMSO or seclidemstat at IC50 and IC90 have been uploaded to the NCBI Gene Expression Omnibus (GEO) repository under accession number GSE306637. Additional datasets used in this study are available in GEO as follows: GSE173185 (knockdown/rescue of EWSR1::FLI1 and EWSR1::ETV4), GSE98787 and GSE94503 (knockdown/rescue of EWSR1::FLI1, iLuc control, and cells treated with DMSO or HCI 2509), GSE268944 (TTC-466 samples), and GSE270325 (zebrafish RNA-seq). Supplemental Files 1, 2, 5–9, and 11–12, along with the archived software and input files, are stored in the GigaDB [72].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12857227?pdf=render"
+}

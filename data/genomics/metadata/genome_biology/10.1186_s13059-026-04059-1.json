@@ -1,0 +1,77 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Highly efficient chromatin conformation capture with post-enrichment in single cells by HiChew",
+  "doi": "10.1186/s13059-026-04059-1",
+  "openalex_id": "https://openalex.org/W7155689101",
+  "pmcid": "PMC13112749",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04059-1",
+  "authors": [
+    "Zhichao Chen",
+    "Yeming Xie",
+    "Chen Zhang",
+    "Chen Tan",
+    "Fengying Ruan",
+    "Wenfang Chen",
+    "Meng Luo",
+    "Mei Guo",
+    "Zhe Xie",
+    "Huimin Cao",
+    "Meifang Tang",
+    "Xiuqing Zhang",
+    "Ying Zhang",
+    "Chong Tang"
+  ],
+  "published": "2026-04-26",
+  "abstract": "We present HiChew, a novel chromatin conformation capture method combining efficient sticky-end ligation with post-PCR methylation-based enrichment. HiChew achieves approximately 50% valid pair ratios compared to 8% for unenriched methods, while maintaining high sensitivity. Its single-cell implementation, snHiChew, achieves 45-50% valid pair ratios, and enables 5-10 kb resolution mapping with 70-80% bin coverage. Comparative analyses show strong concordance with conventional Hi-C for chromatin compartments, TADs, and loops. By combining scalability, cost-effectiveness and data quality, HiChew provides a powerful platform for advancing studies of 3D genome architecture analysis.",
+  "data_availability": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following accession numbers: ChIP-seq (*CTCF* ENCSR135CRI H3K4me3 ENCSR000DTU; H3K27ac ENCSR000FCH) [51], processed data of HEK293T RNA-seq(GSE85161) [52], mESC snHi-C (GSE94489) [53], mESC Dip-C (GSE146397) [54], HEK293T in situ Hi-C (GSE143465) [55], GM12878 Hi-C (GSE63525) [56], GM12878 LiMCA (GSE240114) [57], GM12878 sciHiC (4DNEXE63LNM5) [58], HEK293T Repli-seq (4DNBSR3CBAW3) [59], HEK293T bulk DamID (GSE156150) [60]. The source data are provided with this paper. Custom scripts used in this study are available from (https://github.com/genometube/snHiChew) [61]. Scripts were also uploaded to https://doi.org/10.5281/zenodo.19042390 [62]. MIT license is assigned to the Github and Zenodo scripts.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284602",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85161",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94489",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146397",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143465",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE63525",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240114",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156150",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    },
+    {
+      "url": "https://github.com/genometube/snHiChew",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe data were stored at NCBI BioProject PRJNA1109567 [49]. The data processed in this study have been submitted to the Gene Expression Omnibus with the accession code GSE284602 [50]. Other public datasets used in this study were downloaded from NCBI GEO with the following "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13112749?pdf=render"
+}

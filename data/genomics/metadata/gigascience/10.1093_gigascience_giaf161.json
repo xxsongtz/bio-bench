@@ -1,0 +1,18 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Charting immune variation through genetics and single-cell genomics",
+  "doi": "10.1093/gigascience/giaf161",
+  "openalex_id": "https://openalex.org/W7117785205",
+  "pmcid": "PMC12821369",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf161",
+  "authors": [
+    "Joseph E Powell"
+  ],
+  "published": "2025-12-22",
+  "abstract": "Large-scale single-cell genomics projects have revolutionized our understanding of human immune variation. Yet most studies to date have been Eurocentric, limited in cell-type resolution, or restricted to a single data modality. The newly published Chinese Immune Multi-Omics Atlas helps address these gaps by profiling 428 healthy Chinese adults using a multiomics single-cell approach that combines single-cell RNA sequencing and single-cell chromatin accessibility sequencing across over 10 million immune cells. This integrated strategy enabled the identification of 73 distinct immune cell subsets and the construction of cell-type-specific gene regulatory networks linking noncoding enhancers to target genes. The atlas delineated hundreds of enhancer modules (eRegulons), highlighting both established and novel regulators of immune cell identity. By aligning transcriptomic and epigenomic maps, Yin et al. show how expanding both the ancestral diversity and data modalities of immune cell genomics can reveal new biology and provide a valuable addition to global reference cell atlases.",
+  "data_availability": "Data Availability StatementNot applicable.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12821369?pdf=render"
+}

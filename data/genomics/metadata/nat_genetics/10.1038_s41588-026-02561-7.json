@@ -1,0 +1,49 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "High-content CRISPR activation screens identify synthetically lethal RNA-based mechanisms to sensitize cancer cells to targeted T cell cytotoxicity",
+  "doi": "10.1038/s41588-026-02561-7",
+  "openalex_id": "https://openalex.org/W7151409758",
+  "pmcid": "PMC13083246",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02561-7",
+  "authors": [
+    "Reece Villarin Akana",
+    "Jeehyun Yoe",
+    "Olivia Laveroni",
+    "Chang Sun",
+    "Young-Min Kim",
+    "Livnat Jerby"
+  ],
+  "published": "2026-04-01",
+  "abstract": "T cells recognize their target cells through the T cell receptor (TCR). Combining gain-of-function, single-cell and optical high-content screens, we identified RNA-based mechanisms that selectively sensitize target cells to TCR-specific T cell cytotoxicity. First, CRISPR activation screens in melanoma cells identify functionally diverse regulators of TCR-specific cytotoxicity, including SAFB, KHDRBS1, MYC, CD44, WNT3A, WNT1 and others. Expressing sensitizing hits in cancer and virally infected cells restores TCR-specific cytotoxicity. Next, we developed in situ Perturb-seq for optical pooled genetic screens with in situ detection of perturbations and spatial transcriptomic readouts. Perturb-seq and in vivo-in situ Perturb-seq show that the hits converge on shared cell-autonomous and intercellular mechanisms, map gene-environment interactions and reveal that Wnt ligands activate T cells. Introducing a scalable approach to decode gene function at the cell and tissue level, the study uncovered context-specific gene functions to restore targeted T cell-based elimination of dysfunctional cells via synthetically lethal, RNA-based interventions.",
+  "data_availability": "Data Availability StatementThe data collected in this study are available via figshare at the following: the CRISPRa screen data at 10.6084/m9.figshare.31128976 (ref. 79), Perturb-seq data at 10.6084/m9.figshare.31119196 (ref. 80), and in situ Perturb-seq data at 10.6084/m9.figshare.31119634 (ref. 81) and 10.6084/m9.figshare.31119607 (ref. 82). Gene expression data from The Cancer Genome Atlas were obtained from the International Cancer Genome Consortium repository (https://docs.icgc-argo.org/)35. Previously published CRISPRa Perturb-seq data were downloaded from the Gene Expression Omnibus https://www.ncbi.nlm.nih.gov/geo/ (accession no. GSE133344)39. Source data are provided with this paper.Code to reproduce results and figures presented in this study is available via GitHub at https://github.com/Jerby-Lab/High_content_CRISPR_immunomodulators under BSD 3-Clause License (10.6084/m9.figshare.31119718)83.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data collected in this study are available via figshare at the following: the CRISPRa screen data at 10.6084/m9.figshare.31128976 (ref. 79), Perturb-seq data at 10.6084/m9.figshare.31119196 (ref. 80), and in situ Perturb-seq data at 10.6084/m9.figshare.31119634 (ref. 8"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133344",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe data collected in this study are available via figshare at the following: the CRISPRa screen data at 10.6084/m9.figshare.31128976 (ref. 79), Perturb-seq data at 10.6084/m9.figshare.31119196 (ref. 80), and in situ Perturb-seq data at 10.6084/m9.figshare.31119634 (ref. 8"
+    },
+    {
+      "url": "https://github.com/Jerby-Lab/High_content_CRISPR_immunomodulators",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe data collected in this study are available via figshare at the following: the CRISPRa screen data at 10.6084/m9.figshare.31128976 (ref. 79), Perturb-seq data at 10.6084/m9.figshare.31119196 (ref. 80), and in situ Perturb-seq data at 10.6084/m9.figshare.31119634 (ref. 8"
+    },
+    {
+      "url": "https://github.com/",
+      "platform": "GitHub",
+      "context": "83.Jerby, L. High-content CRISPR activation screens identify synthetically lethal RNA-based mechanisms to sensitize cancer cells to targeted T cell cytotoxicity. GitHubhttps://github.com/Jerby-Lab/High_content_CRISPR_ immunomodulators (2026)."
+    },
+    {
+      "url": "https://github.com/Jerby-Lab/High_content_CRISPR_",
+      "platform": "GitHub",
+      "context": "83.Jerby, L. High-content CRISPR activation screens identify synthetically lethal RNA-based mechanisms to sensitize cancer cells to targeted T cell cytotoxicity. GitHubhttps://github.com/Jerby-Lab/High_content_CRISPR_ immunomodulators (2026)."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13083246?pdf=render"
+}

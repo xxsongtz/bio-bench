@@ -1,0 +1,33 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Mapping and quantifying nascent transcript start sites using TT-TSS-seq",
+  "doi": "10.1101/gr.280726.125",
+  "openalex_id": "https://openalex.org/W7129279842",
+  "pmcid": "PMC12951945",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280726.125",
+  "authors": [
+    "Eleanor Elgood Hunt",
+    "Claudia Vivori",
+    "Richard Mitter",
+    "Vedis Agnadottir",
+    "Folkert J. van Werven"
+  ],
+  "published": "2026-02-17",
+  "abstract": "Transcription initiation is a highly dynamic and tightly regulated process involving the coordinated action of transcription factors, chromatin remodelers, and RNA polymerase, which determine where and when transcription begins. Accurately mapping and quantifying transcription start sites (TSSs) from nascently transcribed RNAs remains a key area of interest, as it provides critical insights into transcription dynamics. Here, we combine transient transcriptome sequencing with transcription start site sequencing (TT-TSS-seq) to accurately map and quantify transcription initiation sites from nascent transcripts. Because transient metabolic labeling yields low-input RNA, we optimize the TSS-seq protocol to enhance sensitivity and accuracy. Specifically, we refine enzymatic reactions for decapping and RNA ligation and incorporate 5' oligonucleotides containing unique molecular identifiers (UMIs) and barcodes to enable accurate quantification and sample multiplexing. The TT-TSS-seq approach detects transcription initiation of unstable transcripts, such as enhancer RNAs. Moreover, we show that a large fraction of genes use multiple transcription initiation sites, yet often produce only a single stable transcript. Overall, TT-TSS-seq provides precise mapping and quantification of transcription initiation sites, offering new insights into transcriptional dynamics and expanding the toolkit for studying gene regulation.",
+  "data_availability": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE292786.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE292786."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292786",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE292786."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951945?pdf=render"
+}

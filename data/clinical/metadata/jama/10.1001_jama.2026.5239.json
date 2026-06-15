@@ -1,0 +1,20 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Nalbuphine for Cough Caused by Idiopathic Pulmonary Fibrosis",
+  "doi": "10.1001/jama.2026.5239",
+  "openalex_id": "https://openalex.org/W7162686883",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.5239",
+  "authors": [
+    "Alyn H. Morice",
+    "Dominic Sykes",
+    "Simon P. Hart"
+  ],
+  "published": "2026-05-28",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

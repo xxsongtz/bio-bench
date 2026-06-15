@@ -1,0 +1,20 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "The importance of nonsense errors: Estimating the rates and implications of ribosome drop-off during protein synthesis",
+  "doi": "10.1371/journal.pgen.1012162",
+  "openalex_id": "https://openalex.org/W7164040690",
+  "pmcid": "",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012162",
+  "authors": [
+    "Alexander L. Cope",
+    "Denizhan Pak",
+    "Michael A. Gilchrist"
+  ],
+  "published": "2026-06-09",
+  "abstract": "The process of translation is both energetically costly and relatively error-prone compared to transcription and replication. Nonsense errors during translation occur when a ribosome drops off a transcript before reaching a stop codon, resulting in energetic investment in an incomplete and likely non-functional protein. Nonsense errors impose a potentially significant energy burden on the cell, making it critical to quantify their frequency and energetic cost. Here, we present a model of ribosome movement for estimating protein production, elongation, and nonsense error rates from high-throughput ribosome profiling data. Applying this model to an exemplary ribosome profiling dataset in S. cerevisiae, we find that nonsense error rates vary substantially between codons and that these types of errors place an energetic burden on cells comparable to ribosome pausing. Overall, we present multiple lines of evidence that selection against nonsense errors is a prominent force shaping protein-coding sequence evolution and codon usage bias, in particular.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

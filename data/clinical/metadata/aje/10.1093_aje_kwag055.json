@@ -1,0 +1,27 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Metabolomic profiling of genotype-derived ABO blood group, secretor status, and Lewis antigens and association with pancreatic ductal adenocarcinoma risk",
+  "doi": "10.1093/aje/kwag055",
+  "openalex_id": "https://openalex.org/W7134803153",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag055",
+  "authors": [
+    "Ting Zhang",
+    "Steven Moore",
+    "Sheng Fu",
+    "Demetrius Albanes",
+    "Linda M Liao",
+    "Erikka Loftfield",
+    "Mary C. Playdon",
+    "Stephanie J. Weinstein",
+    "Kai Yu",
+    "Rachael Z Stolzenberg-Solomon"
+  ],
+  "published": "2026-03-10",
+  "abstract": "The ABO locus is associated with pancreatic ductal adenocarcinoma (PDAC). Potential metabolic mechanisms underlying these associations have not been investigated. We examined associations between genotype-derived ABO blood group (rs505922 and rs8176746) and 1478 prediagnostic serum metabolites in 4042 participants from 8 nested case-control studies within the Prostate, Lung, Colorectal, and Ovarian Cancer Screening Trial and Alpha-Tocopherol, Beta-Carotene Cancer Prevention Study using linear regression and fixed-effect meta-analysis. We then examined associations between the identified ABO-associated metabolites and PDAC in 2 nested case-control studies (493 cases, 640 controls) using logistic regression and evaluated metabolite mediation of the ABO-PDAC association. Non-O and A (vs O) blood groups were associated with 13 and 20 metabolites, respectively, at false discovery rate <0.20, with 9 in common. The ABO-associated metabolites, sphingosine (non-O: β = 0.15), aspartate (A: β = -0.11), and aspartylphenylalanine (A: β = -0.16) were positively, and fibrinopeptide B (1-13) (non-O: β = 0.13; A: β = 0.21) was inversely associated with PDAC (OR = 0.96-1.07 per SD change log10-metabolite, P <.05) after adjustment for blood group. Non-O (OR = 1.50 [95% CI, 1.16-1.94]) and A (OR = 1.46 [95% CI, 1.10-1.92]) (vs O) blood groups were associated with PDAC, however none of the ABO associated metabolites significantly mediated the association between ABO blood group and PDAC. Our results suggest the ABO-associated metabolites are independent risk factors for PDAC. Trial registration: NCT00342992 and NCT00339495.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,81 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "A sequence knowledge-guided deep learning method for single-cell multi-omics translation",
+  "doi": "10.1186/s13059-026-04070-6",
+  "openalex_id": "https://openalex.org/W7154139922",
+  "pmcid": "PMC13185235",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04070-6",
+  "authors": [
+    "Mengyuan Zhao",
+    "Jiawei Li",
+    "Yanlin Jiang",
+    "Jiahui Yan",
+    "Xinyue Tang",
+    "Cheng Liang",
+    "Jijun Tang",
+    "Fei Guo"
+  ],
+  "published": "2026-04-14",
+  "abstract": "BACKGROUND: Analysis of proteins is key to understanding biological processes, disease pathogenesis, and advancing therapeutic development. However, proteome profiling remains significantly limited when compared to the exponential growth of single-cell RNA sequencing data, owing to technical challenges and prohibitive costs associated with large-scale protein detection. Recent advancements in multi-omics technologies have established essential connections between transcriptome and proteome layers, facilitating innovative computational approaches for predicting protein abundance based on transcriptome data. RESULTS: Here, we present scProTrans, an interpretable deep learning framework that synergizes sequence knowledge and multi-omics integration to achieve cross-omics translation in single-cell resolution. Our framework deciphers gene-protein associations through three innovative components: Firstly, a hierarchical attention mechanism that aligns gene/protein sequences with cellular contexts using CITE-seq training data; secondly a bidirectional encoder architecture implementing sequence-to-embedding-to-profile learning for modality translation; finally cell-specific associations capturing dynamic gene-protein interplay across heterogeneous cell populations. Extensive evaluations across 17 multi-omics datasets demonstrate that scProTrans surpasses state-of-the-art methods in single-cell protein abundance translation and enhances downstream analyses, including cell clustering, subtype identification, and biomarker discovery. scProTrans improves protein prediction accuracy and preserves low-abundance protein signals, two significant aspects of single-cell protein abundance translation. Additionally, scProTrans is extended to tri-omics scenarios (ATAC-RNA-protein) via modular encoder refactoring, achieving cross-modal prediction concordance comparable to experimental replication. CONCLUSIONS: This work advances multi-omics integration by establishing a sequence-aware paradigm for cross-modal translation, overcoming key limitations in proteome data acquisition. This modular architecture and its zero-shot capability make it a versatile platform for emerging multi-modal single-cell technologies.",
+  "data_availability": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available at this link. The pretrained embeddings are also available on Zenodo (10.5281/zenodo.19217421 [76]. All the datasets used in this paper were previously published and freely available. They are in the GEO database (https://www.ncbi.nlm.nih.gov/geo/) under accession codes corresponding to GSE199424, GSE100866, GSE164378, GSE128639, GSE156473, GSE200417, GSE158013, GSE213264 and GSE96583.",
+  "datasets": [
+    {
+      "url": "https://github.com/MengyuanZhaoo/ProTrans",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199424",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100866",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128639",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156473",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE200417",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158013",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213264",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe scProTrans is available on GitHub (https://github.com/MengyuanZhaoo/ProTrans) [74] and Zenodo (10.5281/zenodo.19216928) [75] under MIT license. The pretrained gene sequence embeddings are available at this link. The pretrained protein sequence embeddings are available "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13185235?pdf=render"
+}

@@ -1,0 +1,35 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Complete genetic and epigenetic architecture of D4Z4 macrosatellites in FSHD, BAMS, and reference cohorts with D4Z4End2End",
+  "doi": "10.1101/gr.280907.125",
+  "openalex_id": "https://openalex.org/W7140085080",
+  "pmcid": "PMC13138017",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280907.125",
+  "authors": [
+    "Lin‐Jiu Xiao",
+    "Ayush Semwal",
+    "B. John",
+    "Kathleen Zeglinski",
+    "Shian Su",
+    "James Lancaster",
+    "Shifeng Xue",
+    "Bruno Reversade",
+    "Matthew E. Ritchie",
+    "Frédérique Magdinier",
+    "Marnie E. Blewitt",
+    "Quentin Gouil"
+  ],
+  "published": "2026-03-23",
+  "abstract": "The D4Z4 locus is a macrosatellite array on Chromosome 4q normally comprising 8 to &gt;100 3.3-kb repeat units. Its size and repetitiveness render it refractory to most sequencing technologies; consequently, its genetic and epigenetic architectures remain incompletely understood despite their relevance to facioscapulohumeral muscular dystrophy (FSHD). Current FSHD molecular testing relies on complex, multistep and low-resolution assays, which aim to identify contractions on permissive haplotypes (FSHD type 1) or epigenetic reactivation due to pathogenic variants in the epigenetic machinery, most often in SMCHD1 (FSHD type 2). Recent guideline updates highlight the need for more accurate and comprehensive diagnostic approaches. Here, we leverage ultra-long whole-genome and Cas9-targeted sequencing to develop a fast and accurate workflow, D4Z4End2End, for comprehensive genetic and methylation analysis of D4Z4 alleles. We apply it to samples from two controls, four FSHD1 patients, four FSHD2 patients, and two patients with Bosma arhinia microphthalmia syndrome (BAMS) caused by SMCHD1 variants, as well as publicly available data from 30 B-lymphoblastoid cell lines from the 1000 Genomes Project and Human Pangenome Reference Consortium. We attain high-depth sequencing of full-length D4Z4 arrays of up to 40 repeat units (∼132 kb), accurately capture contracted arrays, genetic mosaicism, and pathogenic SMCHD1 variants, and generate consensus sequences of all D4Z4 alleles. We identify new allelic variants, analyze complex D4Z4 rearrangements including in- cis duplications, and reveal length- and SMCHD1 -dependent methylation patterns across the D4Z4 array. Our findings offer insights into D4Z4 genetics and epigenetics, and demonstrate the potential of long-read nanopore sequencing to accelerate FSHD research and diagnostics.",
+  "data_availability": "Code availabilityThe D4Z4End2End pipeline inclusive of the interactive visualization tool is freely available at GitHub (https://github.com/lucindaxiao/D4Z4End2End) under an MIT licence, and archived as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/lucindaxiao/D4Z4End2End",
+      "platform": "GitHub",
+      "context": "Code availabilityThe D4Z4End2End pipeline inclusive of the interactive visualization tool is freely available at GitHub (https://github.com/lucindaxiao/D4Z4End2End) under an MIT licence, and archived as Supplemental Code."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13138017?pdf=render"
+}

@@ -1,0 +1,20 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Toward total recall: Enhancing data FAIRness through AI-driven metadata standardization",
+  "doi": "10.1093/gigascience/giag019",
+  "openalex_id": "https://openalex.org/W7133302038",
+  "pmcid": "PMC13108262",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag019",
+  "authors": [
+    "Sowmya S. Sundaram",
+    "Rafael S. Gonçalves",
+    "Musen Mark"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Scientific metadata often suffer from incompleteness, inconsistency, and formatting errors, which hinder effective discovery and reuse of the associated datasets. We present a method that combines Generative Pre-trained Transformer 4 (GPT-4) with structured metadata templates from the Center for Expanded Data Annotation and Retrieval (CEDAR) knowledge base to automatically standardize metadata and to ensure compliance with established standards. A CEDAR template specifies the expected fields of a metadata submission and their permissible values. Our standardization process involves using CEDAR templates to guide the GPT-4 in accurately correcting and refining metadata entries in bulk, resulting in significant improvements in metadata retrieval performance, especially in recall-the proportion of relevant datasets retrieved from the total relevant datasets available. Using the BioSample and Gene Expression Omnibus (GEO) repositories maintained by the National Center for Biotechnology Information (NCBI), we demonstrate that retrieval of datasets whose metadata are altered by GPT-4 when provided with CEDAR templates (GPT-4+CEDAR) is substantially better than retrieval of datasets whose metadata are in their original state and that of datasets whose metadata are altered using GPT-4 with only data-dictionary guidance (GPT-4+DD). The average recall increases dramatically, from 17.65% with baseline raw metadata to 62.87% with GPT-4+CEDAR. Furthermore, we evaluate the robustness of our approach by comparing GPT-4 against other large language models, including LLaMA-3 and MedLLaMA2, demonstrating consistent performance advantages for GPT-4+CEDAR. These results underscore the transformative potential of combining advanced language models with symbolic models of standardized metadata structures for more effective and reliable data retrieval, thus accelerating scientific discoveries and data-driven research.",
+  "data_availability": "Data availabilityThe data supporting the results of this article are available in the Zenodo repository [24].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13108262?pdf=render"
+}

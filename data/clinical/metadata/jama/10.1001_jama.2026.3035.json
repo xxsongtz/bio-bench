@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Peripheral Neuropathy",
+  "doi": "10.1001/jama.2026.3035",
+  "openalex_id": "https://openalex.org/W7163586741",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.3035",
+  "authors": [
+    "Kristin Walter"
+  ],
+  "published": "2026-06-04",
+  "abstract": "This JAMA Patient Page describes common symptoms, diagnosis, and treatment of peripheral neuropathy.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

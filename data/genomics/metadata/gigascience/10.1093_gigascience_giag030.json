@@ -1,0 +1,32 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "MADRe: Strain-level metagenomic classification through assembly-driven database reduction",
+  "doi": "10.1093/gigascience/giag030",
+  "openalex_id": "https://openalex.org/W7140120293",
+  "pmcid": "PMC13211987",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag030",
+  "authors": [
+    "Josipa Lipovac",
+    "Mile Šikić",
+    "Riccardo Vicedomini",
+    "Krešimir Križanović"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Strain-level metagenomic classification is essential for understanding microbial diversity and functional potential, yet remains challenging, particularly when sample composition is unknown and reference databases are large and redundant. Here, we present MADRe, a modular and scalable pipeline for long-read strain-level metagenomic classification based on Metagenome Assembly-Driven Database Reduction. Beyond system-level integration, MADRe introduces statistical strategies that leverage assembly-derived genomic context to guide database reduction and probabilistic read reassignment. Specifically, it combines long-read metagenome assembly, contig-to-reference reassignment using an expectation-maximization framework for reference reduction, and probabilistic read mapping reassignment on a reduced database to achieve sensitive and precise strain-level classification. We extensively evaluated MADRe on simulated datasets, mock communities, and a real anaerobic digester sludge metagenome. Across diverse similarity and coverage conditions, MADRe consistently improves precision by reducing false-positive strain detections. MADRe's design allows users to apply either the database reduction or read classification step individually. Using only the read classification step shows results on par with other tested tools. MADRe is open source and publicly available at https://github.com/lbcb-sci/MADRe.",
+  "data_availability": "Data availabilityThe source code for MADRe is available at [70]. Simulated data can be accessed via Zenodo [71]. Zymo D6322 ONT dataset is obtained from BioProject PRJNA1240873, zymo D6331 ONT dataset is obtained from [58], and zymo D6331 PacBio HiFi dataset from [59].",
+  "datasets": [
+    {
+      "url": "https://github.com/lbcb-sci/MADRe",
+      "platform": "GitHub",
+      "context": "70. Lipovac J, Lab Š. MADRe: Metagenome Assembly-Driven Database Reduction [Data set]. Zenodo. 2026. GitHub repository. https://github.com/lbcb-sci/MADRe.10.1093/gigascience/giag030PMC1321198741871361"
+    },
+    {
+      "url": "https://github.com/lbcb-sci/MADRe.10.1093/gigascience/giag030PMC1321198741871361",
+      "platform": "GitHub",
+      "context": "70. Lipovac J, Lab Š. MADRe: Metagenome Assembly-Driven Database Reduction [Data set]. Zenodo. 2026. GitHub repository. https://github.com/lbcb-sci/MADRe.10.1093/gigascience/giag030PMC1321198741871361"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13211987?pdf=render"
+}

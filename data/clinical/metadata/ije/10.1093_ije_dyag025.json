@@ -1,0 +1,27 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Data Resource Profile: The Japan COVID-19 and Society Internet Survey (JACSIS)",
+  "doi": "10.1093/ije/dyag025",
+  "openalex_id": "https://openalex.org/W7134900653",
+  "pmcid": "PMC13017115",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag025",
+  "authors": [
+    "Hidehiro Someko",
+    "Keisuke Anan",
+    "Takahiro Tabuchi",
+    "Takashi Yoshioka",
+    "Ryo Okubo",
+    "Yuki Furuse",
+    "Kota Katanoda",
+    "Takeo Fujiwara",
+    "Naoki Kondo",
+    "Yosuke Yamamoto"
+  ],
+  "published": "2026-02-14",
+  "abstract": "",
+  "data_availability": "Data availabilityThe data underlying this article will be shared on reasonable request to the corresponding author, subject to approval by the study investigators and in accordance with ethical approval, confidentiality agreements, and data-management protocols. Researchers wishing to access the data should submit a research proposal. Requests and enquiries should be addressed to the principal investigator, Dr Takahiro Tabuchi (tabuchitak@gmail.com).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13017115?pdf=render"
+}

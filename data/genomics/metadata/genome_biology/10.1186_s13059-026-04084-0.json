@@ -1,0 +1,27 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Histone H1 variants regulate neurodevelopmental transcriptional programs in autism with 16p11.2 deletion",
+  "doi": "10.1186/s13059-026-04084-0",
+  "openalex_id": "https://openalex.org/W7161972454",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04084-0",
+  "authors": [
+    "Roni Brudno",
+    "Dan Askayo",
+    "Doha Khair",
+    "Ronna Shayevitch",
+    "Ifat Keydar",
+    "Michal Zmudjak-Olevson",
+    "Galit Lev-Maor",
+    "Mihaela Zavolan",
+    "Ran Elkon",
+    "Gil Ast"
+  ],
+  "published": "2026-05-21",
+  "abstract": "BACKGROUND: Neurodevelopmental disorders, including autism spectrum disorder, involve widespread transcriptional dysregulation. Copy number variations at 16p11.2 are among the strongest genetic risk factors for autism spectrum disorder, yet the molecular mechanisms by which these copy number variations contribute to neurodevelopmental pathology remain unclear. RESULTS: We identify significant genetic associations between autism spectrum disorder susceptibility and the HIST1 histone gene cluster through genome-wide analysis. Transcriptomic profiling across post-mortem brain tissue, patient-derived neural progenitor cells, neurons, and cerebral organoids reveals consistent upregulation of linker histone variants H1.2 and H1.5 in idiopathic autism spectrum disorder and 16p11.2 hemi-deletion carriers, but not in schizophrenia or bipolar disorder. Functional assays demonstrate that dysregulated H1 expression disrupts gene networks involved in synaptic signaling, chromatin remodeling, and neural differentiation. Mechanistically, we link H1 upregulation to MAZ, a transcription factor encoded within the 16p11.2 locus. MAZ binds the promoter regions of H1 genes and represses their transcription. Knockdown of MAZ leads to H1 overexpression. H1 upregulation alone is sufficient to alter the expression of autism spectrum disorder-associated genes. CONCLUSIONS: Our findings define a MAZ-dependent regulation of H1 dosage as a critical chromatin-mediated mechanism contributing to transcriptional pathology in 16p11.2-associated autism spectrum disorder.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

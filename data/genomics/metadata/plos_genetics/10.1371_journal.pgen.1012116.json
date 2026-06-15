@@ -1,0 +1,18 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Transcriptional repression of reaper by Stand still ensures female germline development in Drosophila",
+  "doi": "10.1371/journal.pgen.1012116",
+  "openalex_id": "https://openalex.org/W7154450176",
+  "pmcid": "PMC13082591",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012116",
+  "authors": [
+    "The PLOS Genetics Staff"
+  ],
+  "published": "2026-04-15",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1012041.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13082591?pdf=render"
+}

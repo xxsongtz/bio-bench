@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Assessment of nanopore RNA modification calling in human cell lines and synthetic systems",
+  "doi": "10.1186/s13059-026-04096-w",
+  "openalex_id": "https://openalex.org/W7160373993",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04096-w",
+  "authors": [
+    "Neda Ghohabi Esfahani",
+    "Andrew J. Stein",
+    "Stuart Akeson",
+    "Talia Tzadikario",
+    "Connor Powell",
+    "Pooria Daneshvar Kakhaki",
+    "Miten Jain"
+  ],
+  "published": "2026-05-07",
+  "abstract": "BACKGROUND: Nanopore technology enables the direct sequencing of intact RNA molecules allowing for the detection of native chemical modifications. In 2024, Oxford Nanopore Technologies updated direct RNA sequencing from RNA002 to RNA004 platform as well as releasing an improved basecaller (Dorado) capable of de novo detection of eight RNA modifications. We compare RNA002 and RNA004 platforms for poly(A) RNA from GM12878 and HEK293 cell lines and evaluate Dorado-based RNA modification calling. RESULTS: We compute U-to-C mismatches, previously used to identify putative pseudouridine sites, and run m6anet for identifying putative N6-methyladenosine sites. We find that Dorado identifies global and site-specific differences when compared to RNA002 methods. We examine eight RNA modifications detected by Dorado for Nanopore direct RNA sequencing data and propose an analysis strategy for curating RNA modification predictions, including thresholds for read coverage and modification occupancy, canonical RNA-based false positive correction, and comparison with orthogonal information. When comparing modification sites called by Dorado versus those documented by orthogonal datasets, we note significant discordance and we document disagreements between our results and orthogonal datasets. CONCLUSIONS: The transition from RNA002 to RNA004 substantially improves sequencing accuracy and modification calling. However, Nanopore direct RNA sequencing-based RNA modification detection requires careful validation. We recommend combining Nanopore direct RNA sequencing with orthogonal methods and appropriate filtering strategies for increased confidence in modification calls.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

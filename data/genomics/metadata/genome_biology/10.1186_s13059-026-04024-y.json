@@ -1,0 +1,22 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Advances in single-cell and spatial omics for studying symbiotic nitrogen fixation: comparative cellular and evolutionary perspectives",
+  "doi": "10.1186/s13059-026-04024-y",
+  "openalex_id": "https://openalex.org/W7134931782",
+  "pmcid": "PMC13088453",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04024-y",
+  "authors": [
+    "Yan Shi",
+    "Huiru Liu",
+    "Weicai Yang",
+    "Jixian Zhai",
+    "Haifeng Wang"
+  ],
+  "published": "2026-03-11",
+  "abstract": "Single-cell and spatial transcriptomics have revolutionized studies of symbiotic nitrogen fixation by resolving cellular heterogeneity, spatial gene-expression, and regulatory dynamics within root nodules. Recent investigations in model legumes have revealed conserved and species-specific programs controlling immune recognition, nodule development, and nitrogen-fixation metabolism. Integrating these datasets with single-cell epigenomic profiles, such as chromatin accessibility and three-dimensional genome architecture, provides new insight into epigenetic mechanisms that regulate key symbiotic genes. Comparative single-cell analyses across legumes and non-legumes elucidate phenotypic diversity and core regulatory networks of symbiotic nitrogen fixation at the cellular level, offering critical frameworks for engineering this process in non-legume crops.",
+  "data_availability": "Data availabilityNo datasets were generated or analysed during the current study.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13088453?pdf=render"
+}

@@ -1,0 +1,53 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Genome-wide maps of CPD deamination in yeast reveal the impact of DNA sequence context and nucleosome architecture on cytosine deamination rates",
+  "doi": "10.1101/gr.280384.124",
+  "openalex_id": "https://openalex.org/W4417172376",
+  "pmcid": "PMC12887450",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280384.124",
+  "authors": [
+    "Marian F. Laughery",
+    "Bastian Stark",
+    "Benjamin Morledge-Hampton",
+    "Steven A. Roberts",
+    "John J. Wyrick"
+  ],
+  "published": "2025-12-09",
+  "abstract": "UV light induces cyclobutane pyrimidine dimers (CPDs) and other mutagenic lesions in cellular DNA. Cytosine-containing CPDs can subsequently undergo rapid deamination to uracil, a process that has been linked to UV mutagenesis. However, the impact of genomic context and chromatin architecture on CPD deamination rates in cells remains poorly understood. Here, we develop a method known as dCPD-seq to map deaminated CPDs (dCPDs) across the genome of repair-deficient yeast cells at single-nucleotide resolution. Our dCPD-seq data reveal that sequence context significantly modulates CPD deamination rates in UV-irradiated yeast cells, with CPDs in TCG contexts showing particularly rapid deamination rates. Our analysis indicates that rapid CPD deamination can explain why UV-induced mutations are specifically enriched at TCG sequences, both in UV-irradiated yeast cells and in human skin cancers. CPD deamination is suppressed near the transcription start and end sites of yeast genes, which may in part by mediated by DNA-bound transcription factors. Finally, we show that the wrapping of DNA in nucleosomes modulates CPD deamination in yeast cells. Our data indicate that CPD deamination is elevated at minor-in rotational positions where the DNA minor groove faces the histone octamer, likely owing to increased solvent accessibility of the C4 position of the cytosine base. Moreover, we also observe strand-specific enrichment of CPD deamination at rotational positions where the DNA backbone faces out toward the solvent. Taken together, these findings reveal how DNA sequence context and chromatin architecture modulates CPD deamination rates across a eukaryotic genome.",
+  "data_availability": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source data for the graphs shown in the figures are available at Zenodo (https://zenodo.org/records/17245989) and as Supplemental Data.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284099",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284778",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285152",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285153",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    },
+    {
+      "url": "https://zenodo.org/records/17245989",
+      "platform": "Zenodo",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession numbers GSE284099, GSE284778, GSE285152, and GSE285153. Custom scripts are available as Supplemental Code. Source "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12887450?pdf=render"
+}

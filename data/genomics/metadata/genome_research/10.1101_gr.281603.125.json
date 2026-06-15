@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Accurate delineation of cellular niches via integrated spatial transcriptomics and histological imaging with SYMOL",
+  "doi": "10.1101/gr.281603.125",
+  "openalex_id": "https://openalex.org/W7161126964",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281603.125",
+  "authors": [
+    "D Wang",
+    "Fengyi Zhou",
+    "Wenlan Chen",
+    "Cheng Liang",
+    "Fei Guo"
+  ],
+  "published": "2026-05-14",
+  "abstract": "Spatial transcriptomics enable fine-scale characterization of spatial heterogeneity and cellular niches within tissues, and have substantially advanced our understanding of tissue architecture and functional organization. However, existing spatial transcriptomic integration methods often struggle to effectively capture the rich morphological information provided by the histology and thus further limit their capacity for comprehensive cross-modality learning. In this paper, we present SYMOL, a unified synergistic self-supervised multimodal framework that integrates spatial coordinates, gene expression, and histological images covering both multichannel immunohistochemistry (IHC) and hematoxylin and eosin (H&E) stains for effective spatial transcriptomic integration and representation learning. Specifically, SYMOL extracts distinct visual characteristics via several pretrained large vision models and synergistically aggregates cross-modal features into unified morphology-aware embeddings. Comprehensive benchmarking on multiple publicly available spatial transcriptomic data sets with multichannel IHC images and H&E images shows that SYMOL consistently surpasses state-of-the-art methods in various downstream tasks, including cellular niche identification, multislice integration, cross-data set label transfer, and gene expression enhancement. In addition, SYMOL accurately delineates tumor microenvironment in lung tissues with histopathological imaging and enables fine-scale mapping of cellular niches in the mouse brain, thereby demonstrating both clinical relevance and robustness in complex neuroanatomical settings.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

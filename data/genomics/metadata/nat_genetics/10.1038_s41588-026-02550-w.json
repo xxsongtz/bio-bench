@@ -1,0 +1,89 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Systematic design of combination therapy by targeting master regulators of coexisting diffuse midline glioma cell states",
+  "doi": "10.1038/s41588-026-02550-w",
+  "openalex_id": "https://openalex.org/W7155210012",
+  "pmcid": "PMC13175895",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02550-w",
+  "authors": [
+    "Ester Calvo Fernández",
+    "Lorenzo Tomassoni",
+    "Xu Zhang",
+    "Junqiang Wang",
+    "Aleksandar Obradovic",
+    "Pasquale Laise",
+    "Aaron T. Griffin",
+    "Lukas Vlahos",
+    "Hanna E. Minns",
+    "Diana V. Morales",
+    "Christian Simmons",
+    "Matthew Gallitto",
+    "Hong-Jian Wei",
+    "Timothy J. Martins",
+    "Pamela S. Becker",
+    "John R. Crawford",
+    "Theophilos Tzaridis",
+    "Robert J. Wechsler-Reya",
+    "James H. Garvin",
+    "Robyn D. Gartrell",
+    "Luca Szalontay",
+    "Stergios Zacharoulis",
+    "Cheng–Chia Wu",
+    "Zhiguo Zhang",
+    "A Califano",
+    "Jovana Pavisic"
+  ],
+  "published": "2026-04-22",
+  "abstract": "Intratumor heterogeneity fundamentally challenges cancer treatment, as coexisting, molecularly distinct cell states with non-overlapping drug sensitivities can drive therapeutic resistance. We establish and validate a generalizable, network-based framework to systematically identify combination therapies targeting complementary tumor cell states. Applied to diffuse midline glioma (DMG)-a universally fatal pediatric malignancy-this approach identified master regulator protein dependencies in seven coexisting cell states, confirmed by pooled CRISPR-Cas9 assays. Perturbational transcriptional profiles for 372 clinically relevant drugs prioritized candidates predicted to invert state-specific master regulator activity. State-selective drug sensitivity was validated for eight out of nine (89%) drugs in vivo, including avapritinib, ruxolitinib and larotrectinib. Compared with monotherapy, co-administering drugs targeting complementary states significantly prolonged survival across virtually all combinations, with avapritinib plus ruxolitinib extending median survival nearly threefold versus vehicle and 1.5-fold versus avapritinib alone. These findings establish clinically actionable DMG combinations and a tumor-agnostic and mutation-agnostic framework for rational combination therapy design.",
+  "data_availability": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130), pooled CRISPR–Cas9 screen targeting all transcription factors in three DMG patient-derived cell lines (GSE267415), drug screen RNA-seq data on three DMG patient biopsies (GSE264412), scRNA-seq data of DIPG4423 syngeneic orthotopic brainstem tumors and normal brainstem (GSE262774) and scRNA-seq data of DIPG17 subcutaneous murine models (drug-treated and vehicle-treated) (GSE262775). Previously published DMG patient scRNA-seq data analyzed in this study are available under accession codes GSE102130 (ref. 20; raw FASTQ files were provided by the authors) and GSE184357 (ref. 21). Additionally, publicly available data were curated for 122 bulk RNA-seq profiles from three DMG datasets, including St. Jude26 (European Genome-phenome Archive (EGA) EGA0000100192), PNOC86 and CBTTC88). The latter two were downloaded from the Pediatric Brain Tumor Atlas (PBTA) through the Gabriella Miller Kids First Data Resource Center (kidsfirstdrc.org) (see Methods for details on criteria used for sample inclusion). The ARACNe regulatory networks used to run VIPER, including the DMG patient tumor single-cell networks, the DMG patient bulk network and the DIPG4423 syngeneic orthotopic mouse DMG tumor single-cell networks, are available on Figshare (10.6084/m9.figshare.30002785; 10.6084/m9.figshare.29988670; 10.6084/m9.figshare.29988511 and 10.6084/m9.figshare.29988508). The same Figshare link additionally contains the VIPER-inferred regulatory protein activity NES matrix for all significantly activated proteins across the DMG patient tumor single cells from which cell states and their MRs were derived. Source data are provided with this paper.No novel software or standalone custom code packages were generated for this study. All computational analyses were performed using established, publicly available algorithms and software, with software versions, key parameters, statistical thresholds and analytical choices fully specified in the Methods and Reporting Summary; accordingly, all components, including source data, required to reproduce the analyses are publicly accessible. Regulatory network inference and protein activity analyses were performed using the ARACNe and VIPER algorithms, including their single-cell extensions, with source code, documentation and example workflows publicly available at the following repositories: 10.5281/zenodo.18665401; 10.5281/zenodo.18665521 and 10.5281/zenodo.18665411. Reasonable requests for clarification, scripts or configuration details will be fulfilled by the corresponding author (A.C.).",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264130",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267415",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264412",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262774",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262775",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102130",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184357",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo:",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe following source data generated as part of this work have been made available through the Gene Expression Omnibus (GEO) https://www.ncbi.nlm.nih.gov/geo: Drug screen RNA-seq data from 372 oncology compounds in two patient-derived DMG cell lines (PLATE-seq) (GSE264130),"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13175895?pdf=render"
+}

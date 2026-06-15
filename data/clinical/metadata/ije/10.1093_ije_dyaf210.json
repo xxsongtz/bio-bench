@@ -1,0 +1,21 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Why can’t epidemiology be automated (yet)?",
+  "doi": "10.1093/ije/dyaf210",
+  "openalex_id": "https://openalex.org/W7118096580",
+  "pmcid": "PMC12758013",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf210",
+  "authors": [
+    "David Bann",
+    "Ed Lowther",
+    "L. G. Wright",
+    "Yevgeniya Kovalchuk"
+  ],
+  "published": "2025-11-21",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12758013?pdf=render"
+}

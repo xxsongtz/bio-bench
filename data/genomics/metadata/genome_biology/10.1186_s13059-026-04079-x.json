@@ -1,0 +1,42 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Single-cell and spatial transcriptomics in Phragmites australis reveal the association of B chromosomes with plant invasiveness",
+  "doi": "10.1186/s13059-026-04079-x",
+  "openalex_id": "https://openalex.org/W7155217077",
+  "pmcid": "PMC13235201",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04079-x",
+  "authors": [
+    "Cui Wang",
+    "James Ord",
+    "Mengxiao Yan",
+    "Yunfei Cai",
+    "Hongjin Shao",
+    "Lele Lin",
+    "Jarkko Salojärvi",
+    "Lele Liu",
+    "Weihua Guo"
+  ],
+  "published": "2026-04-22",
+  "abstract": "BACKGROUND: Invasive plants pose a major threat to global biodiversity, yet the molecular and genomic mechanisms underlying their success remain poorly understood. Here, we investigate the invasion of the common reed Phragmites australis, a grass species that became invasive in North America after its introduction from Europe, to elucidate the molecular mechanisms potentially underlying its invasion process. RESULTS: By integrating single-cell RNA sequencing, spatial transcriptomics, and comparative genomics, we construct a single-cell atlas of Phragmites australis, and identify 19 transcriptionally distinct cell types, including meristematic cells, parenchyma, mesophyll, epidermal, and vascular tissues. Comparative analysis of common garden-grown native populations from Europe and invasive populations from North America reveals a significant proportion of differentially expressed genes located on B chromosomes, which show copy number expansion in invasive genomes. Four B-chromosome genes, PaChr24B.43 (IMP-α3), PaChr24B.82 (GATA2), PaChr24B.218 (SCC3), and PaChr24B.240 (SCC3), are consistently differentially expressed between invasive and noninvasive populations across nearly all cell types. At the tissue level, mesophyll, parenchyma, vascular, and epidermal cells in the invasive population all exhibit increased gene expression in response to sugar starvation and light deprivation. Epidermal cells also show strong activated gene expression in response to hypoxia but suppressed expression of genes involved in the defence related respiratory burst. CONCLUSIONS: This study establishes a cell type-resolved molecular atlas of a nonmodel invasive plant and reveals cell type-specific gene regulatory mechanisms within the regenerative shoot system. These findings advance our understanding of the cellular and genomic basis of plant invasiveness and provide a foundation for future ecological research and management.",
+  "data_availability": "Data Availability StatementAll sequences generated in this study have been stored in the NCBI database. The single-cell transcriptomes of six samples and the spatial transcriptomic data were deposited in the Gene Expression Omnibus (GEO) database with the accession number GSE295468 [117]. The whole genome sequencing and RNA-seq data were deposited in the Sequence Read Archive (SRA) database under project number PRJNA1254975 [118]. The published RAD-seq data were obtained from the NCBI SRA database under project number PRJNA753984 [15, 119]. The scripts used for data analysis were deposited in Zenodo [120] and github [121] repositories.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295468",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementAll sequences generated in this study have been stored in the NCBI database. The single-cell transcriptomes of six samples and the spatial transcriptomic data were deposited in the Gene Expression Omnibus (GEO) database with the accession number GSE295468 [117]. The whole "
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE295468&format=file",
+      "platform": "NCBI GEO",
+      "context": "117.Wang C, Ord J, Yan M, Cai Y, Shao H, Lin L, Salojärvi J, Liu L, Guo W. Single-cell and spatial transcriptomics uncover the role of B chromosomes in driving plant invasiveness. Gene Expression Omnibus. 2026. https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE295468&format=file."
+    },
+    {
+      "url": "https://github.com/smallfishcui/Phrag_single_spatial_transcriptomics",
+      "platform": "GitHub",
+      "context": "121.Wang, C, Ord, J, Yan, M, Cai, Y, Shao, H, Lin, L, Salojarvi, J, Liu, L, & Guo, W. Single-cell and spatial transcriptomics in Phragmites australis reveal the associations of B chromosomes with plant invasiveness. 2026. Github. https://github.com/smallfishcui/Phrag_single_spatial_transcriptomics."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13235201?pdf=render"
+}

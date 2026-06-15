@@ -1,0 +1,22 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Rare-variant aggregation highlights disease-linked genes associated with brain volume variation",
+  "doi": "10.1016/j.ajhg.2026.01.011",
+  "openalex_id": "https://openalex.org/W7128675365",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.011",
+  "authors": [
+    "Douglas P. Wightman",
+    "Bernardo A.P.C. Maciel",
+    "Rachel M. Brouwer",
+    "Martijn P. van den Heuvel",
+    "Danielle Posthuma"
+  ],
+  "published": "2026-02-12",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

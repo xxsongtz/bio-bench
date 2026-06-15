@@ -1,0 +1,24 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "An evaluation of computational methods for reconstruction of human viral DNA genomes",
+  "doi": "10.1093/gigascience/giaf159",
+  "openalex_id": "https://openalex.org/W7117358989",
+  "pmcid": "PMC12927430",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf159",
+  "authors": [
+    "Maria J P Sousa",
+    "Mari Toppinen",
+    "Lari Pyöriä",
+    "Klaus Hedman",
+    "Antti Sajantila",
+    "Maria F. Perdomo",
+    "Diogo Pratas"
+  ],
+  "published": "2025-12-19",
+  "abstract": "BACKGROUND: The increasing availability of viral sequencing data has led to the emergence of many optimized viral genome reconstruction tools. Given that the number of new tools is steadily increasing, it is complex to identify functional and optimized tools that offer an equilibrium between accuracy and computational resources, as well as the features that each tool provides. RESULTS: In this article, we surveyed open-source computational tools (including pipelines) used for human viral genome reconstruction, identifying specific characteristics, features, similarities, and dissimilarities between these tools. For quantitative comparison, we created an open-source reconstruction benchmark based on viral data. The benchmark was executed using both synthetic and real datasets. With the former, we evaluated the effects on the reconstruction process of using different human DNA viruses with simulated mutation rates, contamination and mitochondrial DNA inclusion, and various coverage depths. Each reconstruction program was also evaluated using real datasets, demonstrating their performance in real-life scenarios. The evaluation measures include the identity, a normalized compression semi-distance, and the normalized relative compression between the genomes before and after reconstruction, as well as metrics regarding the length of the genomes reconstructed, computational time, and resources spent by each tool. CONCLUSIONS: We provide a fully reproducible benchmark capable of evaluating currently available reconstruction programs. The benchmark is open-source and freely available at https://github.com/viromelab/HVRS. Additionally, based on the knowledge obtained from the systematic review and the benchmark, we provide some program recommendations for different reconstruction scenarios.",
+  "data_availability": "Data Availability StatementAll additional supporting data are available in the GigaScience repository, GigaDB [154].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12927430?pdf=render"
+}

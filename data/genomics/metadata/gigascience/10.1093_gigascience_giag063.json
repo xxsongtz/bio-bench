@@ -1,0 +1,22 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Charting human organogenesis across the Carnegie stages from a whole-embryo perspective",
+  "doi": "10.1093/gigascience/giag063",
+  "openalex_id": "https://openalex.org/W7162681788",
+  "pmcid": "PMC13231842",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag063",
+  "authors": [
+    "Pan Jiexue",
+    "Zhongliang Lin",
+    "Gaochen Zhang",
+    "H Huang",
+    "Guolian Ding"
+  ],
+  "published": "2026-01-01",
+  "abstract": "The Carnegie stages represent a critical window in human development, during which organ primordia emerge, tissue identities diversify, and many congenital disorders are thought to originate. However, this period has remained difficult to study at the whole-embryo scale. Recent advances in spatial and single-cell genomics are beginning to close this gap. This article discusses the significance of the spatiotemporal transcriptomic atlas of post-gastrulation human embryos spanning Carnegie stages 12-23, which provides one of the most comprehensive dynamic molecular maps of this developmental window to date. Beyond its value as a reference resource, this atlas offers biological insights into early cardiac patterning, brain regionalization, the timing of inhibitory and excitatory neurogenesis, tissue-specific susceptibility to prenatal infection, and spatially resolved allelic imbalance. Equally importantly, it illustrates a broader shift in the field from fragmented organ-specific datasets toward integrated developmental frameworks that can connect embryology, human genetics, and disease mechanisms. Future progress will depend not only on generating more data but also on harmonizing multimodal datasets across sources, stages, and platforms, an effort that will increasingly rely on advances in computational biology and artificial intelligence.",
+  "data_availability": "Data availabilityNot applicable.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231842?pdf=render"
+}

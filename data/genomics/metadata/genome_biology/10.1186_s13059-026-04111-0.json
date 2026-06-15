@@ -1,0 +1,30 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "pAnno: a comprehensive, precise, and fast proteogenomic workflow for the discovery of novel coding regions",
+  "doi": "10.1186/s13059-026-04111-0",
+  "openalex_id": "https://openalex.org/W7163135018",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04111-0",
+  "authors": [
+    "Kaifei Wang",
+    "魏卓红",
+    "Changrong Li",
+    "Yaping Peng",
+    "Jiale Zhao",
+    "Pengzhi Mao",
+    "Ching Tarn",
+    "Jinyang Li",
+    "Rui Chen",
+    "Jiaxiang Ding",
+    "Feng Ge",
+    "Mingkun Yang",
+    "Hao Chi"
+  ],
+  "published": "2026-06-02",
+  "abstract": "Proteogenomics is a transformative approach for deciphering novel coding regions through integration of genomic, transcriptomic, and proteomic data. Here, we present pAnno, an end-to-end workflow designed to uncover hidden protein-coding elements with high precision and efficiency. pAnno generates customized protein databases by integrating multi-omic data, employs a multi-stage iterative open search strategy, and incorporates an efficient peptide-to-coding sequence mapping algorithm. Despite a 50-fold increase in database size, pAnno maintains high sensitivity and accuracy in peptide identification and achieves genomic localization of novel events with only \\(\\sim\\) 3% additional processing time, delivering unprecedented resolution and speed in proteogenomic analysis. By detecting splicing, mutations, and novel protein isoforms, pAnno supports various downstream applications and reveals overlooked events, identifying 1.73 \\(\\times\\) more novel proteins in Pyrus and 34 \\(\\times\\) more non-canonical HLA peptides in lung cancer. These capabilities position pAnno as a gold-standard proteogenomic workflow, excelling in non-canonical coding discovery and large-scale database processing.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

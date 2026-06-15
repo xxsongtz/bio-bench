@@ -1,0 +1,33 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Chromosome-level genome assembly and transcriptomes of the leaf insect <i>Cryptophyllium westwoodii</i> provide insights into the evolution of leaf-like masquerade",
+  "doi": "10.1093/gigascience/giag022",
+  "openalex_id": "https://openalex.org/W7133187164",
+  "pmcid": "PMC13108252",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag022",
+  "authors": [
+    "CHUYANG MAO",
+    "ZHIWEI DONG",
+    "Zihe Li",
+    "Botong Zhou",
+    "Yi Hu",
+    "Jun Li",
+    "GUICHUN LIU",
+    "Zheng Zhou",
+    "Jinwu He",
+    "Yuhan Wu",
+    "Wenting Wan",
+    "Haoran Gao",
+    "Ruoping Zhao",
+    "Wenhui Nie",
+    "Wen Wang",
+    "Xueyan Li"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Leaf insects in the family Phylliidae are regarded as nature's ultimate masqueraders, evolving the leaf-resembling morphology to avoid predation. However, the lack of a high-quality reference genome for the leaf insects has hindered the exploration of the genetic mechanisms of leaf-like masquerade in insects. RESULTS: We generated a chromosome-level genome assembly of Cryptophyllium westwoodii using Nanopore and Hi-C sequencing. 98.3% of the 4.12 Gb assembly (scaffold N50 = 256.9 Mb, 98.6% BUSCO completeness) was anchored onto 15 pseudo-chromosomes, including 13 autosomes, an X chromosome, and a putative B chromosome. Genome annotation predicted a total of 2.29 Gb repetitive sequences and 19,131 protein-coding genes. The chromosomal collinearity analysis indicated that many homologous gene fragments were detected between B chromosome and the other 14 A chromosomes in C. westwoodii, suggesting the B chromosome could have a mosaic origin based on homologous gene fragments from A chromosomes. Comparative genomic and transcriptomic analyses indicated that resilin gene with 24 copies expanded in C. westwoodii, of which 10 copies showed significantly different expression in the laterally leaf-like abdominal expansions at five developmental stages. These findings suggest that Cuticle genes, particularly resilin, may contribute to the leaf masquerade morphology in C. westwoodii, implying their possible role in the evolution of this adaptive trait. CONCLUSIONS: This study not only provides the first chromosome-level reference genome of leaf insects in Phylliidae, but also offers new insights into the leaf-like masquerade in leaf insects.",
+  "data_availability": "Data AvailabilityGenomic assembly sequences and the raw sequencing data (including Nanopore long reads, Illumina short reads, Hi-C reads, and RNA-seq reads) of C. westwoodii in this study have been submitted to the NCBI Database and can be accessed with Bioproject numbers PRJNA1314718 and PRJNA682332. All additional supporting data are available in the GigaScience repository, GigaDB [132].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13108252?pdf=render"
+}

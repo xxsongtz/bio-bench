@@ -1,0 +1,35 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Strain-level metagenomic profiling using pangenome graphs with PanTax",
+  "doi": "10.1101/gr.280858.125",
+  "openalex_id": "https://openalex.org/W7124144645",
+  "pmcid": "PMC12863173",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280858.125",
+  "authors": [
+    "Wenhai Zhang",
+    "Yuansheng Liu",
+    "Guangyi Li",
+    "Jialu Xu",
+    "Enlian Chen",
+    "Alexander Schönhuth",
+    "Xiao Luo"
+  ],
+  "published": "2026-01-14",
+  "abstract": "Microbes are omnipresent, thriving in a range of habitats, from oceans to soils, and even within our gastrointestinal tracts. They play a vital role in maintaining ecological equilibrium and promoting the health of their hosts. Consequently, understanding the diversity in terms of strains in microbial communities is crucial, as variations between strains can lead to different phenotypic expressions or diverse biological functions. However, current methods for taxonomic classification from metagenomic sequencing data have several limitations, including their reliance solely on species resolution, support for either short or long reads, or their confinement to a given single species. Most notably, most existing strain-level taxonomic classifiers rely on the sequence representation of multiple linear reference genomes, which fails to capture the sequence correlations among these genomes, potentially introducing ambiguity and biases in metagenomic profiling. Here, we present PanTax, a pangenome graph-based taxonomic profiler that overcomes the shortcomings of sequence-based approaches, because pangenome graphs possess the capability to depict the full range of genetic variability present across multiple evolutionarily or environmentally related genomes. PanTax provides a comprehensive solution to taxonomic classification for strain resolution, compatibility with both short and long reads, and compatibility with single or multiple species. Extensive benchmarking results demonstrate that PanTax drastically outperforms state-of-the-art approaches, primarily evidenced by its significantly higher F1 score at the strain level, while maintaining comparable or better performance in other aspects across various data sets.",
+  "data_availability": "Code availabilityThe source code of PanTax is GPL-3.0 licensed, and publicly available at GitHub (https://github.com/LuoGroup2023/PanTax) and as Supplemental Code. To ensure reproducibility, we provide a Code Ocean capsule with minimal runnable examples of the software’s core functionality (https://codeocean.com/capsule/8284706/tree/v1). All custom scripts necessary to reproduce the benchmarking experiments can be accessed at GitHub (https://github.com/LuoGroup2023/pantax-eval) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/LuoGroup2023/PanTax",
+      "platform": "GitHub",
+      "context": "Code availabilityThe source code of PanTax is GPL-3.0 licensed, and publicly available at GitHub (https://github.com/LuoGroup2023/PanTax) and as Supplemental Code. To ensure reproducibility, we provide a Code Ocean capsule with minimal runnable examples of the software’s core functionality (https://"
+    },
+    {
+      "url": "https://github.com/LuoGroup2023/pantax-eval",
+      "platform": "GitHub",
+      "context": "Code availabilityThe source code of PanTax is GPL-3.0 licensed, and publicly available at GitHub (https://github.com/LuoGroup2023/PanTax) and as Supplemental Code. To ensure reproducibility, we provide a Code Ocean capsule with minimal runnable examples of the software’s core functionality (https://"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12863173?pdf=render"
+}

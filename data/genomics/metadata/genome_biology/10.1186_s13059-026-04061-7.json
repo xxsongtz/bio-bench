@@ -1,0 +1,70 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "An integrative single-nucleus multiomic atlas of the human left ventricle identifies gene regulatory network dynamics across cardiac development, aging, and disease",
+  "doi": "10.1186/s13059-026-04061-7",
+  "openalex_id": "https://openalex.org/W7150073495",
+  "pmcid": "PMC13067603",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04061-7",
+  "authors": [
+    "William Gao",
+    "Peng Hu",
+    "Brittney Wick",
+    "Qi Qiu",
+    "Hongjie Zhang",
+    "Ying Li",
+    "Xiangjin Kang",
+    "Kenneth Bedi",
+    "Maximilian Haeussler",
+    "Kotaro Sasaki",
+    "Kenneth Margulies",
+    "Hao Wu"
+  ],
+  "published": "2026-04-06",
+  "abstract": "BACKGROUND: As the first organ to develop in utero, the human heart undergoes extensive molecular, structural and metabolic remodeling during development and must sustain its function throughout life. RESULTS: We generate an integrated multiomic atlas of human cardiac cells, combining newly generated and publicly available single-nucleus RNA sequencing datasets from 299 donors and single nucleus ATAC-seq datasets from 106 donors. Developmental and disease-associated processes drive far more extensive molecular remodeling than sex-associated or aging-dependent effects. Across nearly all cardiac cell types, developmental and disease-driven changes exhibit strong overlap at both the transcriptomic and epigenomic levels, revealing widespread reactivation of fetal-associated gene programs beyond cardiomyocytes. Both cardiac development and disease show convergent shifts in intercellular communication, including increased TGFβ signaling. Integration of gene expression and chromatin accessibility data reveals putative cell-type-specific transcriptional factors driving fetal reactivation in major cardiac diseases. Spatial transcriptomics data orthogonally identifies localization of this fetal reactivation signature within spatially distinct niches in ischemic and fibrotic zones of acute myocardial infarction. Finally, we construct a cell-type-resolved enhancer-to-gene linkage map that refines the association of dilated and hypertrophic cardiomyopathy genetic risk loci to downstream target genes. CONCLUSIONS: This study presents a comprehensive multimodal, cell-type-resolved atlas of the human heart, providing a foundation for understanding human cardiac gene regulation across the human lifespan and in cardiac diseases.",
+  "data_availability": "Data Availability StatementThe processed aggregated snRNA-seq dataset with 2,275,105 nuclei, the aggregated snATAC-seq dataset with 690,044 nuclei, and the newly generated raw expression matrices and raw sequence files generated for this study (labeled as “This study” in Additional file 1: Fig. S1a and Additional file 1: Fig. S6a) will be available on the Gene Expression Omnibus (GEO) under the accession GSE290367 [120]. All code used for analysis in this study are provided in Github (https://github.com/wgao688/Human-cardiac-multiome-analysis) [121] and are deposited under Zenodo DOI (https://zenodo.org/uploads/18061421) [122] under the MIT license. The previously published datasets included in this integrated analysis are included in Additional file 2: Table S1. For snRNA-seq, they include Chaffin 2022 [123], ENCODE v4 [124], Hill 2022 [125], Kanemaru 2023 [126], Koenig 2022 [127], Kuppe 2022 [128], Litvinukova 2020 [129], Reichart 2022 [130], Sim 2021 [131], and Simonson 2023 [132]. For snATAC-seq, they include ENCODE v4 [124], Kanemaru 2023 [126], and Kuppe 2022 [128].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE290367",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe processed aggregated snRNA-seq dataset with 2,275,105 nuclei, the aggregated snATAC-seq dataset with 690,044 nuclei, and the newly generated raw expression matrices and raw sequence files generated for this study (labeled as “This study” in Additional file 1: Fig. S1a "
+    },
+    {
+      "url": "https://github.com/wgao688/Human-cardiac-multiome-analysis",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe processed aggregated snRNA-seq dataset with 2,275,105 nuclei, the aggregated snATAC-seq dataset with 690,044 nuclei, and the newly generated raw expression matrices and raw sequence files generated for this study (labeled as “This study” in Additional file 1: Fig. S1a "
+    },
+    {
+      "url": "https://zenodo.org/uploads/18061421",
+      "platform": "Zenodo",
+      "context": "Data Availability StatementThe processed aggregated snRNA-seq dataset with 2,275,105 nuclei, the aggregated snATAC-seq dataset with 690,044 nuclei, and the newly generated raw expression matrices and raw sequence files generated for this study (labeled as “This study” in Additional file 1: Fig. S1a "
+    },
+    {
+      "url": "https://github.com/wgao688/Human-cardiac-multiome-analysis/tree/main",
+      "platform": "GitHub",
+      "context": "121.Gao W. Source Code: An integrative single-nucleus multiomic atlas of the human left ventricle identifies gene regulatory network dynamics across development, aging, and disease. Github. 2026. https://github.com/wgao688/Human-cardiac-multiome-analysis/tree/main."
+    },
+    {
+      "url": "https://zenodo.org/records/18061421",
+      "platform": "Zenodo",
+      "context": "122.Gao W. Source code: An integrative single-nucleus multiomic atlas of the human left ventricle identifies gene regulatory network dynamics across development, aging, and disease. Zenodo. 2026. https://zenodo.org/records/18061421."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203275",
+      "platform": "NCBI GEO",
+      "context": "125.Hill M. Integrated multiomic characterization of congenital heart disease. Gene ExpressionOmnibus. 2022. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203275."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183852",
+      "platform": "NCBI GEO",
+      "context": "127.Koenig AL. Cellular Atlas of Human Heart Failure. Gene Expression Omnibus. 2022. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183852."
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156703",
+      "platform": "NCBI GEO",
+      "context": "131.Porrello E, Sim C. Sex-specific control of human heart maturation by the progesterone receptor [snRNAseq_human]. Gene Expression Omnibus. 2021. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156703."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13067603?pdf=render"
+}

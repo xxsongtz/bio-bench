@@ -1,0 +1,27 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Expression-driven genetic dependency reveals targets for precision oncology",
+  "doi": "10.1093/gigascience/giag011",
+  "openalex_id": "https://openalex.org/W7126223547",
+  "pmcid": "PMC12970598",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag011",
+  "authors": [
+    "Abdülkadir Elmas",
+    "Hillary M. Layden",
+    "Jacob Ellis",
+    "Luke N. Bartlett",
+    "Xian Zhao",
+    "Reika Kawabata‐Iwakawa",
+    "Zishan Wang",
+    "Hideru Obinata",
+    "Scott W. Hiebert",
+    "Kuan-lin Huang"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Cancer cells are heterogeneous, each harboring distinct molecular aberrations and being dependent on different genes for their survival and proliferation. While targeted therapies based on driver DNA mutations have shown success, many tumors lack druggable mutations, limiting treatment options. We hypothesize that new precision oncology targets may be identified through \"expression-driven dependency,\" where cancer cells with high expression of specific genes are more vulnerable to the knockout of those same genes. RESULTS: We developed BEACON, a Bayesian approach to identify expression-driven dependency targets by analyzing global transcriptomic and proteomic profiles alongside genetic dependency data from cancer cell lines across 17 tissue lineages. BEACON successfully identified known druggable genes, including BCL2, ERBB2, EGFR, ESR1, and MYC, while revealing novel targets confirmed by both mRNA- and protein-expression-driven dependency. The identified genes showed a 3.8-fold enrichment for approved drug targets and a 7- to 10-fold enrichment for druggable oncology targets. Experimental validation demonstrated that depletion of GRHL2, TP63, and PAX5 effectively reduced tumor cell growth and survival in their dependent cells. CONCLUSIONS: Our approach provides a systematic method to identify precision oncology targets based on expression-driven dependency patterns. By integrating multi-omics data with genetic dependency screens, we have created a comprehensive catalog of potential therapeutic targets that may expand treatment options for cancer patients lacking druggable mutations. This resource offers new opportunities for precision oncology target discovery beyond mutation-based approaches.",
+  "data_availability": "Data availabilityAll additional supporting data are available in the GigaScience repository, GigaDB [54].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12970598?pdf=render"
+}

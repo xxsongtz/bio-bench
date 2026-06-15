@@ -1,0 +1,22 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "SurGen: 1020 H&amp;E-stained whole-slide images with survival and genetic markers",
+  "doi": "10.1093/gigascience/giaf086",
+  "openalex_id": "https://openalex.org/W4415507442",
+  "pmcid": "PMC12569769",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf086",
+  "authors": [
+    "Craig Myles",
+    "In Hwa Um",
+    "Craig Marshall",
+    "David Harris‐Birtill",
+    "David J. Harrison"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Cancer remains one of the leading causes of morbidity and mortality worldwide. Comprehensive datasets that combine histopathological images with genetic and survival data across various tumour sites are essential for advancing computational pathology and personalised medicine. RESULTS: We present SurGen, a dataset comprising 1,020 H&E-stained whole-slide images (WSIs) from 843 colorectal cancer cases. The dataset includes detailed annotations for key genetic mutations (KRAS, NRAS, BRAF) and mismatch repair status, as well as survival data for 426 cases. We illustrate SurGen's utility with a proof-of-concept model that predicts mismatch repair status directly from WSIs, achieving a test area under the receiver operating characteristic curve of 0.8273. These preliminary results underscore the dataset's potential to facilitate research in biomarker discovery, prognostic modelling, and advanced machine learning applications in colorectal cancer and beyond. CONCLUSIONS: SurGen offers a valuable resource for the scientific community, enabling studies that require high-quality WSIs linked with comprehensive clinical and genetic information on colorectal cancer. Our initial findings affirm the dataset's capacity to advance diagnostic precision and foster the development of personalised treatment strategies in colorectal oncology. Data available online: https://doi.org/10.6019/S-BIAD1285.",
+  "data_availability": "Data AvailabilityThe dataset supporting this article is available in the European Molecular Biology Laboratory European Bioinformatics Institute (EMBL-EBI) BioImage Archive [89] repository and is available via [90] or accessible from within the GitHub README file.Patch embeddings generated during the preprocessing stages using the UNI foundation model have also been made available to reduce the barrier for entry to researchers wishing to utilise this dataset [91].Dome-ML (Data, Optimisation, Model and Evaluation in Machine Learning) annotations are available via the DOME registry under accession vuknweu17e [92]. Supporting data are available via the GigaScience database, GigaDB [93].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12569769?pdf=render"
+}

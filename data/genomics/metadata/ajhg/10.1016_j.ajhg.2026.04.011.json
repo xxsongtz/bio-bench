@@ -1,0 +1,25 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Integrative genomics and single-cell CRISPRi screening dissect Alzheimer GWAS non-coding variants regulating TSPAN14",
+  "doi": "10.1016/j.ajhg.2026.04.011",
+  "openalex_id": "https://openalex.org/W7162470997",
+  "pmcid": "PMC13240668",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.04.011",
+  "authors": [
+    "Shannon Laub",
+    "Natalia Tulina",
+    "Matthew Hoffman",
+    "Joe Bormeh Faryean",
+    "Sandhya Ramachandran",
+    "Khanh Trang",
+    "Stephanie M. Lewkiewicz",
+    "Alessandra Chesi"
+  ],
+  "published": "2026-05-26",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13240668?pdf=render"
+}

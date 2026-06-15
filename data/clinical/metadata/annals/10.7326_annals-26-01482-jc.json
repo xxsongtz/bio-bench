@@ -1,0 +1,19 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In uncontrolled asthma, adding glycopyrronium to budesonide–formoterol reduced annualized severe exacerbations",
+  "doi": "10.7326/annals-26-01482-jc",
+  "openalex_id": "https://openalex.org/W7163034671",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01482-jc",
+  "authors": [
+    "Christopher Worsnop",
+    "C McDonald"
+  ],
+  "published": "2026-06-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP: [Formula: see text] Allerg & Immunol: [Formula: see text] Pulmonology: [Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

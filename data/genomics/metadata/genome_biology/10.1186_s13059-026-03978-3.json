@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Benchmarking Hi-C scaffolders using reference genomes and de novo assemblies",
+  "doi": "10.1186/s13059-026-03978-3",
+  "openalex_id": "https://openalex.org/W7134830382",
+  "pmcid": "PMC13085270",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-03978-3",
+  "authors": [
+    "Aakash Sur",
+    "William Stafford Noble",
+    "Peter J. Myler"
+  ],
+  "published": "2026-03-10",
+  "abstract": "BACKGROUND: Studying a new species using high-throughput sequencing requires a high-quality reference genome. However, assembling chromosome length sequences remains challenging. Recent advances in chromatin conformation capture (Hi-C) have provided a new approach to scaffolding genome assemblies, and the last ten years have seen a proliferation of such methods. However, to our knowledge no comprehensive benchmarking of Hi-C scaffolders has been conducted to date. RESULTS: Through a literature review we identify the most popular Hi-C scaffolders - Lachesis, HiRise, 3d-dna, SALSA, and AllHiC. We test their ability to scaffold four well studied genomes - S. cerevisiae, L. tarentolae, A. thaliana, and H. sapiens. Scaffolders are tasked with both scaffolding fragmented versions of the reference genome as well as de novo assemblies derived from long read datasets. We find that all scaffolders can exceed 80% accuracy under ideal circumstances but that their performance quickly deteriorates under more challenging conditions. Surprisingly, many scaffolders also show poor performance on the best assemblies, where contigs are near chromosome length. Overall, we find that HiRise and Lachesis offer the best performance on average across all conditions. CONCLUSIONS: We compare the performance of five Hi-C scaffolders using multiple reference species under both ideal and real-life conditions, thereby illuminating their strengths and weaknesses.",
+  "data_availability": "Data Availability StatementAll the scripts used in this study are available at https://github.com/Noble-Lab/hic_scaffolder_benchmarks and Zenodo under the MIT license [21, 22]. All the docker containers created containing the Hi-C scaffolders are also available under open licenses—aakashsur/3d-dna, aakashsur/lachesis, aakashsur/hirise, at dockerhub (https://hub.docker.com/u/aakashsur). Specifics about the reference sequences and sequencing BioProjects can be found in the Methods section.",
+  "datasets": [
+    {
+      "url": "https://github.com/Noble-Lab/hic_scaffolder_benchmarks",
+      "platform": "GitHub",
+      "context": "Data Availability StatementAll the scripts used in this study are available at https://github.com/Noble-Lab/hic_scaffolder_benchmarks and Zenodo under the MIT license [21, 22]. All the docker containers created containing the Hi-C scaffolders are also available under open licenses—aakashsur/3d-dna, "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13085270?pdf=render"
+}

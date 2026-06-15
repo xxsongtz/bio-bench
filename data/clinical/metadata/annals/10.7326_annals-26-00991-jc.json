@@ -1,0 +1,20 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In adults with T2D and ASCVD, tirzepatide was noninferior to dulaglutide for a composite CV outcome at a median 4 y",
+  "doi": "10.7326/annals-26-00991-jc",
+  "openalex_id": "https://openalex.org/W7160284191",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-00991-jc",
+  "authors": [
+    "Thomas Karagiannis",
+    "Ioannis Avgerinos",
+    "Apostolos Tsapas"
+  ],
+  "published": "2026-05-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP:[Formula: see text] Cardiology:[Formula: see text] Endocrinology:[Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

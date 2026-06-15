@@ -1,0 +1,29 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Early feature extraction drives model performance in high-resolution chromatin accessibility prediction",
+  "doi": "10.1101/gr.281042.125",
+  "openalex_id": "https://openalex.org/W7123335657",
+  "pmcid": "PMC12951969",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281042.125",
+  "authors": [
+    "Aayush Grover",
+    "Till Muser",
+    "Liine Kasak",
+    "L. Zhang",
+    "Ekaterina Krymova",
+    "Valentina Boeva"
+  ],
+  "published": "2026-01-12",
+  "abstract": "Fine-grained prediction of chromatin accessibility from DNA sequence is a foundational step in modeling gene expression changes resulting from sequence variants. Yet, few methods operate at the resolution necessary to capture subtle effects of single-nucleotide changes. Furthermore, it remains unclear which architectural components, such as residual connections, normalization strategies, or attention mechanisms, drive performance in these high-resolution predictions. To address these knowledge gaps, we systematically evaluate classic architectural choices and introduce ConvNeXt V2 blocks, originally developed for computer vision, as high-resolution feature extractors in deep learning models for genomic data. Integrated into diverse architectures such as convoluted neural networks (CNNs), long short-term memory (LSTM), dilated CNNs, and transformers, ConvNeXt V2 blocks consistently improve performance, leading to similar prediction accuracy across these different model types. This reveals that early feature extraction, rather than downstream architecture, is the primary determinant of prediction accuracy. A comprehensive evaluation of these models on ATAC-seq signal prediction at 4-bp resolution in a cell type-specific manner identifies the ConvNeXt-based dilated CNN as the most robust performer, better preserving the signal's shape. Our codebase and benchmarks provide practical tools for high-resolution chromatin modeling.",
+  "data_availability": "Code availabilityASAP is available as a Python package at https://pypi.org/project/atac-asap/, released under the MIT license. Detailed documentation and installation instructions are provided at GitHub (https://github.com/BoevaLab/ASAP/wiki). All results presented in this paper can be reproduced using the source code and scripts, which are deposited at Zenodo (https://doi.org/10.5281/zenodo.15377297) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://github.com/BoevaLab/ASAP/wiki",
+      "platform": "GitHub",
+      "context": "Code availabilityASAP is available as a Python package at https://pypi.org/project/atac-asap/, released under the MIT license. Detailed documentation and installation instructions are provided at GitHub (https://github.com/BoevaLab/ASAP/wiki). All results presented in this paper can be reproduced us"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951969?pdf=render"
+}

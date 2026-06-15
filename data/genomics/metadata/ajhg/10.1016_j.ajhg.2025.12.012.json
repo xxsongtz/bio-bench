@@ -1,0 +1,21 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Competition in human genetic technologies: The current US legal landscape",
+  "doi": "10.1016/j.ajhg.2025.12.012",
+  "openalex_id": "https://openalex.org/W7125250583",
+  "pmcid": "PMC12914580",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.12.012",
+  "authors": [
+    "Abdulai Rashid",
+    "Nicole A. Rincon",
+    "Nathan Rihani",
+    "Jennifer K. Wagner"
+  ],
+  "published": "2026-01-21",
+  "abstract": "Competition plays a crucial role in driving innovation in the industry of human genetics and genomics technologies. However, the US's policy on competition (such as enforcement of antitrust laws) has shifted over time, affecting the level of regulatory scrutiny that business decisions in the industry will receive. Here, we offer an overview of this changing legal landscape, noting key policy changes at the Federal Trade Commission (FTC) and Department of Justice (DOJ) relevant to the human genetics and genomics industry. Focusing on the regulatory challenge of Illumina's acquisition of Grail as a case study, we highlight how shifting anti-competition enforcement policy could affect spin-offs, startups, and industry consolidations. Balancing competition and consumer protection policies remains essential for the continued advancement of human genetic and genomic technologies. We offer this perspective in the hopes that it will help inform scientists in the field of the relevant legal considerations and stimulate discussions to shape policy-public and private alike-in ways that promote responsible innovation in genetic and genomic science and technology.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12914580?pdf=render"
+}

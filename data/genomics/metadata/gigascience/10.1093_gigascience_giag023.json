@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Stereo-cell deciphers the spatial and functional heterogeneity of polyploid hepatocytes",
+  "doi": "10.1093/gigascience/giag023",
+  "openalex_id": "https://openalex.org/W7133220189",
+  "pmcid": "PMC13100898",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag023",
+  "authors": [
+    "Yanhui Yang",
+    "Jiahui Luo",
+    "Yier Cai",
+    "Pengcheng Guo",
+    "Qiang Guo",
+    "Zhigang Wu",
+    "Longqi Liu",
+    "Shijie Hao"
+  ],
+  "published": "2026-01-01",
+  "abstract": "A characteristic feature of the liver is the presence of numerous polyploid hepatocytes. However, the functional distinctions among diploid, tetraploid, and octoploid hepatocytes remain poorly understood. In this study, we employed the spatially resolved single-cell sequencing technology, Stereo-cell, to dissect the transcriptomic and functional heterogeneity across hepatocyte ploidy subtypes. We detail the development of Stereo-cell imaging-based ploidy identification (SCIPI), a technical pipeline that integrates bright-field cell contour recognition, DAPI-based nuclear area and number quantification, and UMI-barcoded single-cell transcriptomics. This approach enables precise identification of 6 core hepatocyte subtypes: mononucleated diploid (2n×1), mononucleated tetraploid (4n×1), binucleated tetraploid (2n×2), mononucleated octoploid (8n×1), binucleated octoploid (4n×2), and binucleated hexadecaploid (8n×2) hepatocytes. Single-cell transcriptomic analysis based on ploidy annotation revealed that gene expression levels positively with increasing ploidy and nuclear number. Metabolic pathway-associated genes were significantly upregulated in polyploid cells, suggesting that cellular polyploidization enhances the metabolic activity of hepatocytes. Furthermore, this SCIPI strategy is broadly applicable to the study of various polyploid tissues, offering a novel and versatile framework for innovative ploidy-resolved research across diverse biological researches.",
+  "data_availability": "Data Availability StatementRaw sequencing data supporting the findings of this study have been deposited in the CNGB Nucleotide Sequence Archive (CNSA) under accession number CNP0008257. Supplementary material, including processed data, imaging data, and code used to generate figures, are available in the GigaDB [60].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13100898?pdf=render"
+}

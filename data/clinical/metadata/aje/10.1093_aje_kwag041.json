@@ -1,0 +1,26 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Assessing bias and precision in state policy evaluations: a comparative analysis of time-varying estimators using policy simulations",
+  "doi": "10.1093/aje/kwag041",
+  "openalex_id": "https://openalex.org/W7132844630",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag041",
+  "authors": [
+    "Max Griswold",
+    "Beth Ann Griffin",
+    "Max Rubinstein",
+    "Mincen Liu",
+    "Megan S. Schuler",
+    "Elizabeth M. Stone",
+    "Pedro Nascimento de Lima",
+    "Bradley D Stein",
+    "Elizabeth A Stuart"
+  ],
+  "published": "2026-02-27",
+  "abstract": "Using state-level opioid overdose mortality data (1999-2016), we evaluated the performance of panel data estimators for capturing time-varying impacts of state-level policies. Most health policy evaluations assume static treatment effects, yet many interventions exhibit dynamic impacts, raising methodological questions about optimal estimation strategies. We simulated four time-varying treatment scenarios reflecting common policy dynamics (gradual increase, gradual decline, temporary effects, and inconsistent trajectories) and compared seven methods: two-way fixed effects event study, debiased autoregressive model, augmented synthetic control, difference-in-differences with staggered adoption, event study with heterogeneous treatment, two-stage differences-in-differences, and differences-in-differences imputation. Performance was assessed using bias, standard errors, coverage probability, and root mean squared error. Estimator performance varied substantially across scenarios. Augmented synthetic controls showed lower bias but higher variance when policy effectiveness diminished over time. Difference-in-difference approaches provided reasonable coverage in some scenarios but struggled with non-monotonic effects, while autoregressive methods exhibited lower variability but underestimated uncertainty. Overall, no single estimator performed best across settings. For epidemiological policy evaluations, particularly time-sensitive interventions like opioid-related policies, researchers should weigh bias-variance tradeoffs and align methodological choices with expected effect trajectories. Careful selection of analytic approaches is critical to avoid misattribution of policy effects and ensure valid conclusions about population health outcomes.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

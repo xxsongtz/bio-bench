@@ -1,0 +1,21 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Enabling efficient and robust analysis of tandem repeats in genomic data using Wavefront-based String Decomposer",
+  "doi": "10.1101/gr.281346.125",
+  "openalex_id": "https://openalex.org/W7151754846",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281346.125",
+  "authors": [
+    "Junhai Qi",
+    "Zhidong Yang",
+    "Tie Yu",
+    "Guojun Li"
+  ],
+  "published": "2026-04-08",
+  "abstract": "Tandem repeat (TR) analysis is crucial for understanding genome structure and variation. However, string decomposition, a key challenge in TRs analysis, remains computationally demanding. In this study, we introduce W avefront-based S tring D ecomposer (WSD), a novel algorithm that enhances efficiency and accuracy in TRs decomposition. By integrating wavefront techniques, WSD significantly reduces computational and memory costs. Additionally, two adaptive strategies minimize parameter sensitivity and further improve efficiency. Through extensive experiments, we demonstrate that WSD outperforms current state-of-the-art (SOTA) methods, achieving an average speedup of ∼2.33× and reducing memory usage by two orders of magnitude when analyzing human TRs.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,30 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Comparative evaluation of gene selection approaches in transcriptomics: bias correction and visualization with TransPro",
+  "doi": "10.1093/gigascience/giag057",
+  "openalex_id": "https://openalex.org/W7161585506",
+  "pmcid": "PMC13215095",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag057",
+  "authors": [
+    "Dongyue Yu",
+    "Chen Li",
+    "Shuo Yan",
+    "Lujiale Guo",
+    "Jingyu Liang",
+    "Shengquan Chen",
+    "Wenjun Bu"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Differential gene selection is fundamental to transcriptomics; however, mainstream methods typically fit each gene independently via marginal analyses. Although multifactor designs can be accommodated, gene-gene interactions are not explicitly modeled, rendering results susceptible to systematic bias driven by coexpression patterns. Additionally, heterogeneous tools, inconsistent metrics, and fragmented workflows compromise the reproducibility and interpretability of downstream enrichment and visualization analyses. FINDINGS: We developed TransPro, an open-source integrated framework comprising 2 complementary packages, TransProPy and TransProR, for systematic benchmarking, bias correction, and reproducible visualization in differential gene selection. TransProPy (Python) combines multivariate AUC-based complementarity quantification with ensemble learning for interaction-aware gene selection, whereas TransProR (R) provides standardized differential analysis, pathway enrichment, and 7 visualization workflows (circular dendrograms, chord diagrams, spiral plots, and interaction networks). Cross-dataset generalizability was assessed using 12 independent datasets spanning multiple cancer types and normal tissues with broad heterogeneity in data origin, platform, batch structure, and sample size. Under stringent thresholds, positively and negatively correlated genes maintained a near-equal proportion at the gene level, and activated and suppressed pathway proportions exhibited good concordance with gene-level correlation patterns; critically, TransProPy produced meaningful enrichment results under conditions where conventional methods failed. Quantitative comparisons of core-enriched gene proportions further supported these differences (Kruskal-Wallis and pairwise Wilcoxon tests, P < 0.001). CONCLUSIONS: TransPro establishes a unified, reproducible framework that corrects method-specific biases while bridging computational discovery and biological interpretation. All code, workflows, documentation, and example data are openly accessible to support reproducibility and community reuse.",
+  "data_availability": "Data availabilityThe source code for TransProR (R) and TransProPy (Python) is publicly available. Detailed user documentation is provided in TransProRBook [44] for TransProR and TransProPyBook [45] for TransProPy. The raw data, analysis pipeline, intermediate results, and documentation source files (Quarto) have been deposited in Zenodo [46]. The DOME-ML annotation for this study is available in the DOME-ML Registry [47]. These resources support reproducibility and facilitate the application of the methodologies presented in this study.",
+  "datasets": [
+    {
+      "url": "https://zenodo.org/records/14561230",
+      "platform": "Zenodo",
+      "context": "46. Complete Initial Data for TransProPyBook and TransProRBook: Full Reproduction Using Scripts from Both Manuals. https://zenodo.org/records/14561230. Accessed 30 January 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13215095?pdf=render"
+}

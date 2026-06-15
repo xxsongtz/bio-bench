@@ -1,0 +1,25 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Smoking hot joint models for attrition bias—XMAR-ks the spot",
+  "doi": "10.1093/aje/kwag063",
+  "openalex_id": "https://openalex.org/W7155400356",
+  "pmcid": "PMC13231849",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag063",
+  "authors": [
+    "Michael Griswold",
+    "Ravi Varadhan"
+  ],
+  "published": "2026-03-20",
+  "abstract": "It's been said that smoking is a leading cause of statistics. Striving to understand relationships between smoking, cognition, dementia and death has long served as a prototypical example of selection bias issues when studying longitudinal change in the presence of likely informative censoring events. The article by Stuckwisch et al. (Am J Epidemiol. 2025: https://doi.org/10.1093/aje/kwaf107) compares results between a standard linear mixed model and an increasingly used Joint Model approach to investigate this long-vexing problem. We describe the nature of the \"extended missing at random\" (XMAR) assumption of the Joint Model, position the XMAR assumption in an expanded four-level missingness taxonomy, and illustrate a sequential sensitivity analysis using example data on smoking and cognitive decline with attrition by dementia and death events to illuminate approaches.",
+  "data_availability": "Data Availability StatementARIC data can be made available to interested researchers through established study protocols (https://sites.cscc.unc.edu/aric/). Example code and complementary synthetic data are available at https://github.com/MichaelGriswold/XMAR-JMs.",
+  "datasets": [
+    {
+      "url": "https://github.com/MichaelGriswold/XMAR-JMs",
+      "platform": "GitHub",
+      "context": "Data Availability StatementARIC data can be made available to interested researchers through established study protocols (https://sites.cscc.unc.edu/aric/). Example code and complementary synthetic data are available at https://github.com/MichaelGriswold/XMAR-JMs."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13231849?pdf=render"
+}

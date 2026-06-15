@@ -1,0 +1,23 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Benchmarking genetic birth prevalence estimates against newborn screening data",
+  "doi": "10.1016/j.ajhg.2026.04.002",
+  "openalex_id": "https://openalex.org/W7155562581",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.04.002",
+  "authors": [
+    "Michael C. Sierant",
+    "Nicholas Knoblauch",
+    "Evan Witt",
+    "Daniel Gaffney",
+    "Sara L. Pulit",
+    "Arthur Wüster"
+  ],
+  "published": "2026-04-24",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

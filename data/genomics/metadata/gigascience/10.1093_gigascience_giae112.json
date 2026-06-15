@@ -1,0 +1,31 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Chromosome-level echidna genome illuminates evolution of multiple sex chromosome system in monotremes",
+  "doi": "10.1093/gigascience/giae112",
+  "openalex_id": "https://openalex.org/W4406239491",
+  "pmcid": "PMC11710854",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giae112",
+  "authors": [
+    "Yang Zhou",
+    "Jiazheng Jin",
+    "Xuemei Li",
+    "Gregory Gedman",
+    "Sarah Pelan",
+    "Arang Rhie",
+    "Chuan Jiang",
+    "Olivier Fédrigo",
+    "Kerstin Howe",
+    "Adam M. Phillippy",
+    "Erich D. Jarvis",
+    "Frank Grützner",
+    "Qi Zhou",
+    "Guojie Zhang"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: A thorough analysis of genome evolution is fundamental for biodiversity understanding. The iconic monotremes (platypus and echidna) feature extraordinary biology. However, they also exhibit rearrangements in several chromosomes, especially in the sex chromosome chain. Therefore, the lack of a chromosome-level echidna genome has limited insights into genome evolution in monotremes, in particular the multiple sex chromosomes complex. RESULTS: Here, we present a new long reads-based chromosome-level short-beaked echidna (Tachyglossus aculeatus) genome, which allowed the inference of chromosomal rearrangements in the monotreme ancestor (2n = 64) and each extant species. Analysis of the more complete sex chromosomes uncovered homology between 1 Y chromosome and multiple X chromosomes, suggesting that it is the ancestral X that has undergone reciprocal translocation with ancestral autosomes to form the complex. We also identified dozens of ampliconic genes on the sex chromosomes, with several ancestral ones expressed during male meiosis, suggesting selective constraints in pairing the multiple sex chromosomes. CONCLUSION: The new echidna genome provides an important basis for further study of the unique biology and conservation of this species.",
+  "data_availability": "Data Availability StatementThe genomic data generated in this study have been submitted to the NCBI BioProject database under accession number PRJNA1191144. The genome assembly is available at NCBI under BioProject PRJNA607237. All additional supporting data are available in the GigaScience repository, GigaDB [85].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC11710854?pdf=render"
+}

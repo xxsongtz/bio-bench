@@ -1,0 +1,31 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Elevated lipid levels and altered semen parameters in men of couples seeking fertility care",
+  "doi": "10.1093/aje/kwag103",
+  "openalex_id": "https://openalex.org/W7160925712",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag103",
+  "authors": [
+    "Sonia Marzia Grandi",
+    "Sunni L. Mumford",
+    "Stefanie N. Hinkle",
+    "Lauren Tailor",
+    "Lindsey A Sjaarda",
+    "Kerry S Flanagan",
+    "Kenneth I Aston",
+    "Timothy Jenkins",
+    "Jim Hotaling",
+    "Erica Johnstone",
+    "Bradley J. Van Voorhis",
+    "Ginny Ryan",
+    "Neil J. Perkins",
+    "Enrique F. Schisterman"
+  ],
+  "published": "2026-05-12",
+  "abstract": "Elevated lipid levels may adversely impact sperm quality, raising concerns about infertility, amid the rising prevalence of cardiometabolic disease. However, evidence on associations between elevated lipids and semen quality parameters is limited, with the need for real-world studies. We examined this association using data from the Folic Acid and Zinc Supplementation Trial (FAZST), a double-blind, placebo-controlled, block-randomized trial from 2013-2017. We included 2321 males (≥18 years) in couples seeking infertility treatment who completed baseline questionnaires and provided blood and semen samples. We examined associations between elevated lipid levels, and semen volume, concentration, morphology, count, and total motility at baseline and 6-months, and DNA fragmentation at 6-months. Generalized linear and log-binomial models with inverse probability of treatment and selection weights were used to address confounding and losses-to-follow-up. At baseline, 1343 (57.9%) men had elevated lipid levels, with a higher likelihood of increased BMI, comorbidity burden, and male factor infertility. In baseline-adjusted linear models, men with elevated lipid levels had reduced semen volume and altered morphology. Reductions in sperm concentration and count were observed, but imprecise. Similar patterns were observed at 6-months, including reduced total motility. These findings suggest that elevated lipid levels may negatively affect semen quality and fertility.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

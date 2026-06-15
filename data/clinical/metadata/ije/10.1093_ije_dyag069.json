@@ -1,0 +1,30 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "A tutorial on conducting sample size and power calculations for detecting treatment effect heterogeneity in cluster randomized trials with linear mixed models",
+  "doi": "10.1093/ije/dyag069",
+  "openalex_id": "https://openalex.org/W4407012385",
+  "pmcid": "PMC13171178",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag069",
+  "authors": [
+    "Mary Ryan Baumann",
+    "Monica Taljaard",
+    "Patrick J. Heagerty",
+    "Michael O. Harhay",
+    "Guangyu Tong",
+    "Rui Wang",
+    "Fan Li"
+  ],
+  "published": "2026-04-17",
+  "abstract": "Cluster-randomized trials (CRTs) are a well-established class of designs for evaluating community-based interventions. An essential task in planning these trials is determining the number of clusters and cluster sizes needed to achieve sufficient statistical power for detecting a clinically relevant effect size. While methods for evaluating the average treatment effect (ATE) for the entire study population are well-established, sample size methods for testing heterogeneity of treatment effects (HTEs), i.e. treatment-covariate interaction or difference in subpopulation-specific treatment effects, in CRTs have only recently been developed. For pre-specified analyses of HTEs in CRTs, effect-modifying covariates should, ideally, be accompanied by sample size or power calculations to ensure the trial has adequate power for the planned analyses. Power analysis for testing HTEs is more complex than for ATEs due to the additional design parameters that must be specified. Power and sample size formulas for testing HTEs via linear mixed-effects models have been separately derived for different cluster-randomized designs, including single and multi-period parallel designs, crossover designs, and stepped-wedge designs, and for continuous and binary outcomes. This tutorial provides a consolidated reference guide for these methods and enhances their accessibility through an online R Shiny Calculator. We further discuss key considerations for conducting sample size and power calculations to test pre-specified HTE hypotheses in CRTs, highlighting the importance of specifying advanced estimates of intracluster correlation coefficients for both outcomes and covariates and their implications for power. The sample size methodology and calculator functionality are demonstrated through a real CRT example.",
+  "data_availability": "Data Availability StatementNo new data were generated or analyzed in support of this research. Source code for our CRT HTE Shiny Calculator can be found on GitHub: https://github.com/maryryan/CRT-HTE-calculator-app.",
+  "datasets": [
+    {
+      "url": "https://github.com/maryryan/CRT-HTE-calculator-app",
+      "platform": "GitHub",
+      "context": "Data Availability StatementNo new data were generated or analyzed in support of this research. Source code for our CRT HTE Shiny Calculator can be found on GitHub: https://github.com/maryryan/CRT-HTE-calculator-app."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13171178?pdf=render"
+}

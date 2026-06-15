@@ -1,0 +1,22 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Sex chromosome evolution mediated by a large inversion and a possible switch of the sex determination gene",
+  "doi": "10.1186/s13059-026-04038-6",
+  "openalex_id": "https://openalex.org/W7138953623",
+  "pmcid": "PMC13064059",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04038-6",
+  "authors": [
+    "Xiaomeng Mao",
+    "Nima Rafati",
+    "Christian Tellgren-Roth",
+    "Pär Ingvarsson",
+    "Sophie Karrenberg"
+  ],
+  "published": "2026-03-19",
+  "abstract": "BACKGROUND: Sex chromosomes often evolve faster than autosomes and commonly degenerate after recombination arrest. However, the underlying evolutionary processes are under persistent debate. In particular, it is unclear whether or not recombination arrest generally evolves in a stepwise manner and how switches in sex determination genes contribute to sex chromosome evolution. Here, we investigate sex chromosome evolution in the dioecious plant genus Salix. RESULTS: We identify Z- and W-regions (~ 8 Mb) on chromosome 15 of the dwarf willow Salix herbacea using a new haplotype-resolved assembly. The W-region harbours a large (5 Mb) embedded inversion. Analyses of synteny with other Salix species, sequence divergence between sex chromosomes and sequence degeneration suggest that this inversion recently incorporated pseudoautosomal sequence into the W-region, extending its length nearly three-fold. The W-region exclusively contains seven pairs of inverted partial repeats of the male essential floral identity gene PISTILLATA, suggesting a possible PISTILLATA suppression mechanism by interfering RNA in females. Such PISTILLATA pseudogenes are also found in other Salix species with ZW sex determination but not in those with XY sex determination. CONCLUSIONS: Our study provides rare and compelling support for the long-standing theory of inversions underlying stepwise recombination reduction and raises the hypothesis that the turnover of sex chromosomes in the Salicaceae family might be associated with a switch of the sex determination gene.",
+  "data_availability": "Supplementary Information Additional file 1: Figures S1-9.Additional file 2: Figures S10-16.Additional file 3: Tables S1-9.Additional file 4: Dataset S1. Summary of female-specific single-nucleotide variants on the W-haplotype of Salix herbacea.Additional file 5: Dataset S2. Summary of female-specific sites on the W-haplotype of Salix herbacea.Additional file 6: Dataset S3. Blast result of ARR17 gene in 10 genome assemblies of Salix species.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13064059?pdf=render"
+}

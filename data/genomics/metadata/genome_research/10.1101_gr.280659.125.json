@@ -1,0 +1,35 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "A spectral component approach leveraging identity-by-descent graphs to address recent population structure in genomic analysis",
+  "doi": "10.1101/gr.280659.125",
+  "openalex_id": "https://openalex.org/W7116984202",
+  "pmcid": "PMC12951965",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280659.125",
+  "authors": [
+    "Ruhollah Shemirani",
+    "Gillian M. Belbin",
+    "Sinéad Cullina",
+    "Christa Caggiano",
+    "Christopher R. Gignoux",
+    "Noah Zaitlen",
+    "Eimear Kenny"
+  ],
+  "published": "2025-12-23",
+  "abstract": "Population structure is a well-known confounder in statistical genetics, particularly in genome-wide association studies (GWAS), in which it can lead to inflated test statistics and spurious associations. Traditional methods, such as principal components (PCs), commonly used to adjust for population structure, are limited in capturing fine-scale, nonlinear patterns that arise from recent demographic events, patterns that are crucial for understanding rare variant effects. To address this challenge, we propose a novel method called spectral components (SPCs), which leverages identity-by-descent (IBD) graphs to capture and transform local, nonlinear fine-scale population structure into continuous representations that can be seamlessly integrated into genetic analysis pipelines. Using both simulated data sets and empirical data from the UK Biobank (N ≈ 420,000), we demonstrate that SPCs outperform PCs in adjusting for fine-scale population structure. In simulations, SPCs explain &gt;90% of the fine-scale population structure with fewer components, whereas PCs capture &lt;5%. In the UK Biobank, SPCs reduce the inflation of P -values in the GWAS of an environmental-driven phenotype by 12% compared with PCs, while maintaining a similar performance to PCs in height, a highly heritable phenotype. Additionally, SPCs improve rare variant association analyses, reducing genomic inflation (e.g., from 7.6 to 1.2 in one analysis), and provide more accurate heritability estimates. Spatial autocorrelation analysis further confirms the ability of SPCs to account for environmental effects, reducing Moran's I for both environmental and heritable phenotypes more effectively than PCs. Overall, our findings demonstrate that SPCs provide a robust, scalable adjustment for recent population structure, offering a powerful alternative or complement to PCs in large-scale biobank studies.",
+  "data_availability": "Code availabilityA Python implementation of the SPC algorithm is available as Supplemental Code and at GitHub (https://github.com/roohy/spc). Our simulation pipeline is available as Supplemental Code and at GitHub (https://github.com/roohy/msprime_ancestry_simulation).",
+  "datasets": [
+    {
+      "url": "https://github.com/roohy/spc",
+      "platform": "GitHub",
+      "context": "Code availabilityA Python implementation of the SPC algorithm is available as Supplemental Code and at GitHub (https://github.com/roohy/spc). Our simulation pipeline is available as Supplemental Code and at GitHub (https://github.com/roohy/msprime_ancestry_simulation)."
+    },
+    {
+      "url": "https://github.com/roohy/msprime_ancestry_simulation",
+      "platform": "GitHub",
+      "context": "Code availabilityA Python implementation of the SPC algorithm is available as Supplemental Code and at GitHub (https://github.com/roohy/spc). Our simulation pipeline is available as Supplemental Code and at GitHub (https://github.com/roohy/msprime_ancestry_simulation)."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12951965?pdf=render"
+}

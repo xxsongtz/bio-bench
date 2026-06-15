@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Multicancer Detection Tests",
+  "doi": "10.1001/jama.2026.7683",
+  "openalex_id": "https://openalex.org/W7162855567",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7683",
+  "authors": [
+    "Richard Sullivan",
+    "Christopher M. Booth"
+  ],
+  "published": "2026-05-30",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,22 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Case 15-2026: A 64-Year-Old Woman with Fatigue, Memory Changes, and Falls",
+  "doi": "10.1056/nejmcpc2517865",
+  "openalex_id": "https://openalex.org/W7162532297",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmcpc2517865",
+  "authors": [
+    "Shamik Bhattacharyya",
+    "Samuel Cartmell",
+    "Albert Y. Hung",
+    "Philippe Bilodeau",
+    "Elizabeth C. Conner"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,27 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Expanded chromatin accessibility mapping explains genetic variation associated with complex traits in liver",
+  "doi": "10.1016/j.ajhg.2026.01.003",
+  "openalex_id": "https://openalex.org/W7127994078",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.003",
+  "authors": [
+    "Brandon M. Wenz",
+    "Max F. Dudek",
+    "Shweta Ramdas",
+    "Kate Townsend Creasy",
+    "Dong Xin",
+    "Kim Olthoff",
+    "Abraham Shaked",
+    "Daniel J. Rader",
+    "Christopher D. Brown",
+    "Benjamin F. Voight"
+  ],
+  "published": "2026-02-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

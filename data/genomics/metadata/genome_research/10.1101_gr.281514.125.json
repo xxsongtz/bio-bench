@@ -1,0 +1,21 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "High-resolution genotype-free mapping of genetic variation with CRI-SPA-Map",
+  "doi": "10.1101/gr.281514.125",
+  "openalex_id": "https://openalex.org/W7140097103",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281514.125",
+  "authors": [
+    "Sheila Lutz",
+    "Megan Lawler",
+    "Samuel Amidon",
+    "Frank W. Albert"
+  ],
+  "published": "2026-03-23",
+  "abstract": "Genetic variation within species shapes phenotypes, but identifying the specific genes and variants that cause phenotypic differences is costly and challenging. Here, we introduce CRI-SPA-Map, a genetic mapping strategy combining CRISPR-Cas9 genome engineering, selective ploidy ablation (SPA), and high-throughput phenotyping for precise genetic mapping with or without genotyping in the yeast Saccharomyces cerevisiae . In CRI-SPA-Map, a donor strain carrying SPA machinery is mated to a genetically different recipient strain harboring a genome-integrated selectable cassette. In the resulting diploid, CRISPR-Cas9 cuts the cassette for replacement with DNA from the homologous donor chromosome. Donor chromosomes are then removed using SPA to yield haploid recombinant strains. To establish CRI-SPA-Map, we mate a W303 SPA strain to 92 strains from the BY4742 yeast knockout collection that carry gene deletion cassettes on the left arm of Chromosome XIV and create 1451 recombinant isolates. Whole-genome sequencing verifies that deletion cassette replacement introduces short donor DNA tracts of variable length, resulting in a finely recombined mapping population. Using only the known locations of the gene deletions, which mark where donor DNA is introduced, we identify a 6.5 kb region shaping yeast growth. We further dissect this region and identify two causal variants in two genes, MKT1 and SAL1 . Engineering these variants alone and in combination reveals gene-by-environment interactions at both genes, as well as epistatic interactions between them that are dependent on the environment. CRI-SPA-Map is a cost-effective, meiosis-free strategy for creating high-resolution recombinant panels of yeast strains for identifying the genetic basis of phenotypic variation.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

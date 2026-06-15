@@ -1,0 +1,24 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Tree reconstruction guarantees from CRISPR-Cas9 lineage tracing data using Neighbor-Joining",
+  "doi": "10.1101/gr.280564.125",
+  "openalex_id": "https://openalex.org/W7161165356",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280564.125",
+  "authors": [
+    "Kevin An",
+    "Sebastian Prillo",
+    "Wilson Wu",
+    "Ivan Kristanto",
+    "Matthew G. Jones",
+    "Yun S. Song",
+    "Nir Yosef"
+  ],
+  "published": "2026-05-14",
+  "abstract": "CRISPR-Cas9-based lineage tracing technologies have enabled the reconstruction of single-cell phylogenies from transcriptional readouts. However, developing tree-reconstruction algorithms with theoretical guarantees in this setting is challenging. In this work, we derive a reconstruction algorithm with theoretical guarantees using Neighbor-Joining (NJ) on distances that are moment-matched to estimate the true tree distances. We develop a series of tools to analyze this algorithm and prove its theoretical guarantees. When the parameters of the data generating process are known and there is no missing data, our results align with established results from common evolutionary models, such as Cavender-Farris-Neyman and Jukes-Cantor. However, to account for the realistic case where the parameters of the data generating process are not known and there is missing data, we develop new theory that shows for the first time that it is still possible to obtain reconstruction guarantees in the CRISPR-Cas9 case and in other models of evolution. Empirically, we show on both simulated lineage tracing data and on real data from a mouse model of lung cancer the improved performance of our method as compared to the traditional use of NJ.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

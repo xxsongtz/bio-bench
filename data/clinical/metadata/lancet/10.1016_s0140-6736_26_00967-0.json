@@ -1,0 +1,27 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Efficacy and safety of retatrutide, a GIP, GLP-1, and glucagon receptor agonist, in people with type 2 diabetes and inadequate glycaemic control with diet and exercise (TRANSCEND-T2D-1): a double-blind, randomised, phase 3 trial",
+  "doi": "10.1016/s0140-6736(26)00967-0",
+  "openalex_id": "https://openalex.org/W7163753784",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00967-0/fulltext",
+  "authors": [
+    "Harpreet S. Bajaj",
+    "Michelle Welch",
+    "Parag Shah",
+    "Eduardo Luna",
+    "Fatima-Zahra Jaouimaa",
+    "Bing Liu",
+    "Rong Liu",
+    "Yanyun Chen",
+    "Hiren Patel",
+    "Amy Bartee"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

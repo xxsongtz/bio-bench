@@ -1,0 +1,32 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Centromere evolution in annual and perennial soybeans and its implication for hybridization in cultivated species",
+  "doi": "10.1186/s13059-026-04036-8",
+  "openalex_id": "https://openalex.org/W7136409864",
+  "pmcid": "PMC12990462",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04036-8",
+  "authors": [
+    "Jiamin Hou",
+    "Yanni Wei",
+    "Hui Liu",
+    "Boran Zhuang",
+    "Zhengkun Chen",
+    "Xinyu Zhu",
+    "Jing Han",
+    "Weifeng Su",
+    "Hui Tan",
+    "Wannan Xu",
+    "Ruyi Lai",
+    "Haifeng Peng",
+    "Dajian Zhang",
+    "Yingxiang Wang",
+    "Yalin Liu"
+  ],
+  "published": "2026-03-16",
+  "abstract": "BACKGROUND: Centromeres are comprised of repeats and centromeric specific histone H3 (CENH3), and they play essential roles in maintaining genome stability and defining chromosome karyotypes. Previous studies in monocotyledons show inter-species diversity of centromeric repeats and relatively stable transmission of CENH3 regions in polyploids and hybrids. Meanwhile, different CENH3 loading patterns exist in tetraploid cotton and soybean hybrid offsprings from their diploid donors. However, the dynamics of centromeric repeats and CENH3 regions during evolution and hybridization in soybean remain largely unknown. RESULTS: By comparative analysis of centromere structure between perennial and annual soybeans, we find that retrotransposons and tandem repeats are the dominant centromeric specific repeats in perennial and annual soybeans, respectively. Both types of repeats exhibit low sequence similarity and minimal exchange during evolution, suggesting distinct mechanisms for centromere chromatin assembly. Furthermore, in perennial tetraploid soybeans, we detect the highest frequency of centromere repositioning among all reported polyploid plants when compared to their diploid progenitors. Interestingly, we identify diverse CENH3 loading patterns in F1 hybrids derived from different intra-species crosses, particularly those newly formed and parentally biased CENH3 loading. Different parental lines exhibit various capacities to induce distinct CENH3 loading patterns in F1 hybrids. Our results reveal recurrent CENH3 loading dynamics during soybean polyploidization and intra-species hybridization, suggesting active centromere reorganization during genetic transmission. CONCLUSIONS: Our findings reveal substantial turnover of centromeric repeats between perennial and annual soybeans, but also demonstrate various centromere repositioning in soybean polyploids and intra-species hybrids. This work expands our understanding in centromere biology.",
+  "data_availability": "Supplementary Information Additional file 1: Fig. S1. Improved centromere assembly in soybean T2T genomes. Fig. S2. CENH3 homologous genes identified in perennial soybeans. Fig. S3. CENH3 binding regions on each chromosome of the FF genome. Fig. S4. CENH3 binding regions on each chromosome of the BB genome. Fig. S5. CENH3 binding regions on each chromosome of the CC genome. Fig. S6. CENH3 binding regions on each chromosome of the AA genome. Fig. S7. CENH3 binding regions on each chromosome of the DD genome. Fig. S8. GO terms for centromeric genes of each perennial and annual soybean. Fig. S9. IGV screenshots for CENH3 binding regions on chromosome 12 of each individual annual soybean genome. Fig. S10. The quantification result for the mean level of CENH3 enrichment) on each chromosome of annual wild soybeans, landraces and cultivars by mapping CENH3 ChIP-seq data to the ZH13-T2T reference. Fig. S11. The IGV screenshot of identified centromeric specific repeats in perennial soybeans. Fig. S12. The proportions of CRSs and CentGms in chromosomal arms. Fig. S13. IGV screenshot for centromeric distribution of CentGm, CRS-BB and CRS-AA similar sequences in chromosome 12 of the ZH13-T2T genome. Fig. S14. The sequence identity and CENH3 binding ability of CRS similar repeats in perennial soybeans and ZH13. Fig. S15. The genome synteny of DDAA, DD and AA. Fig. S16. CENH3 nucleosome density in centromeric regions of the DDAA sub-genomes as well as diploid DD and AA. Fig. S17. Centromeric specific repeats identified in DDAA. Fig. S18. Phylogeny tree of CRS-DDAAs, CRS-DDs, CRS-AAs and CentGms. Fig. S19. Sequence identity for the similar repeats of each type of CRS-DDAAs, CRS-DDs and CRS-AAs from the DDAA, DD and AA genomes. Fig. S20. Phylogeny tree of CRS-DDAAs, CRS-DDs and CRS-AAs similar repeats from the AA, DD and DDAA genomes. Fig. S21. CENH3 binding regions on chromosome 1–20 of DDAA and AA. Fig. S22. CENH3 binding regions on chromosome 21–40 of DDAA and DD. Fig. S23. The positions of shifted centromeres in DDAA. Fig. S24. The numbers of centromeric genes from the DDAA, DD and AA genomes. Fig. S25. DNA methylation levels of the shifted centromeres in DDAA and the corresponding regions before and after tetraploid formation. Fig. S26. CENH3 loading patterns in different F1 hybrids. Fig. S27. The transcription and DNA methylation levels in centromeric regions of parents and F1 hybrids.Additional file 2: Table S1. The proportions of CentGm arrays in the CENH3 binding regions among Wm82-NJAU,Wm82.a6 and Wm82.a5 reference genomes. Table S2. Mapping quality of anti-CENH3 ChIP-seq data used in this work. Table S3. The sizes of core centromeric regions of each soybean variety used in this work. The core centromeric regions were identified by mapping anti-CENH3 ChIP-seq data of each variety to its own reference genome. Table S4. Sequence composition of core centromeric regions for perennial soybeans. Table S5. The number of genes in centromeric regions of all the soybean varieties. The genome data of each variety was used for the calculation. Table S6. The density of CENH3 containing nucleosomes within centromeric regions in each soybean variety. The CENH3 nucleosome density was identified by mapping anti-CENH3 ChIP-seq data of each variety to its own reference genome. Table S7. The centromeric positions of varied centromeres in parents and F1 hybrids. The centromeric regions in these parents and hybrids were identified by mapping anti-CENH3 ChIP-seq data of each variety to the ZH13-T2T reference genome.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12990462?pdf=render"
+}

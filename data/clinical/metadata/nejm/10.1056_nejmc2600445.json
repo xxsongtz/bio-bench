@@ -1,0 +1,20 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Current Causes of Death among Children and Adolescents in the United States",
+  "doi": "10.1056/nejmc2600445",
+  "openalex_id": "https://openalex.org/W7161032506",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmc2600445",
+  "authors": [
+    "Caroline Raymond-King",
+    "Molly M. Jeffery",
+    "Edward R. Melnick"
+  ],
+  "published": "2026-05-13",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

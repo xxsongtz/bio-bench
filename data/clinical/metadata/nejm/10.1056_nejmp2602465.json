@@ -1,0 +1,20 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "War and Famine",
+  "doi": "10.1056/nejmp2602465",
+  "openalex_id": "https://openalex.org/W7162870264",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmp2602465",
+  "authors": [
+    "Kevin Stephenson",
+    "Christa Lolley",
+    "Mark Manary"
+  ],
+  "published": "2026-05-30",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

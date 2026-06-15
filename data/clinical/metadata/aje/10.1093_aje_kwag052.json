@@ -1,0 +1,22 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "How to identify the healthy worker survivor effect empirically and how to interpret results from published studies: the National Institute for Occupational Safety and Health ethylene oxide cohort as a case study",
+  "doi": "10.1093/aje/kwag052",
+  "openalex_id": "https://openalex.org/W7134255489",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag052",
+  "authors": [
+    "Sally Picciotto",
+    "Kaitlin Kelly-Reif",
+    "E A Eisen",
+    "Leslie Stayner",
+    "S. Costello"
+  ],
+  "published": "2026-03-06",
+  "abstract": "Modern causal methods are underutilized in occupational epidemiology, despite the development of robust methods to adequately control time-dependent confounding affected by prior exposure, the root of the healthy worker survivor effect. We demonstrate how to detect the healthy worker survivor effect empirically and explain how to interpret analyses that have not adjusted for it. For lymphohematopoietic cancer mortality and female breast cancer mortality, we performed pathway analyses assessing whether employment is a time-varying confounder affected by prior workplace exposure to ethylene oxide. These analyses ascertained whether the relevant causal relationships depicted in a directed acyclic graph were present. For both outcomes, workers employed longer were at lower risk. Workers exposed to higher levels of ethylene oxide were also more likely to leave work. Thus, employment is a time-varying confounder affected by prior exposure. The directions of these associations imply that healthy worker survivor effect is operating. Previously published estimates of health effects of workplace exposures to ethylene oxide on both lymphohematopoietic cancer mortality and female breast cancer mortality are underestimates of the true impacts. Applying these methods to other occupational cohorts can aid interpretations of analyses that have not adjusted for the healthy worker survivor effect.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

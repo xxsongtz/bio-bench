@@ -1,0 +1,24 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "An interpretable Graph-Regularized Optimal Transport Framework for Diagonal Single-Cell Integrative Analysis",
+  "doi": "10.1093/gigascience/giag012",
+  "openalex_id": "https://openalex.org/W7128389775",
+  "pmcid": "PMC12970605",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag012",
+  "authors": [
+    "Zexuan Wang",
+    "Qipeng Zhan",
+    "Shu Yang",
+    "Zhuoping Zhou",
+    "Mengyuan Kan",
+    "Tianhuan Zhai",
+    "Li Shen"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Recent advancements in single-cell omics technologies have enabled detailed characterization of cellular processes. However, coassay sequencing technologies remain limited, resulting in unpaired single-cell omics datasets with differing feature dimensions. FINDING: We present GROTIA (Graph-Regularized Optimal Transport Framework for Diagonal Single-Cell Integrative Analysis), a computational method to align multi-omics datasets without requiring any prior correspondence information. GROTIA achieves global alignment through optimal transport while preserving local relationships via graph regularization. Additionally, our approach provides interpretability by deriving domain-specific feature importance from partial derivatives, highlighting key biological markers. Moreover, the transport plan between modalities can be leveraged for post-integration clustering, enabling a data-driven approach to discover novel cell subpopulations. CONCLUSIONS: We demonstrate GROTIA's superior performance on four simulated and four real-world datasets, surpassing state-of-the-art unsupervised alignment methods and confirming the biological significance of the top features identified in each domain.",
+  "data_availability": "Data availabilityAll additional supporting data are available in the GigaScience repository, GigaDB [43]. Machine learning annotations have been deposited in the DOME registry [44].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12970605?pdf=render"
+}

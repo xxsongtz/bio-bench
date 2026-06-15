@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "HFpEF May Be a Different Disease in Patients With Severe Obesity",
+  "doi": "10.1001/jama.2026.7580",
+  "openalex_id": "https://openalex.org/W7163673300",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7580",
+  "authors": [
+    "Jennifer Abbasi"
+  ],
+  "published": "2026-06-05",
+  "abstract": "This Medical News article discusses a new study that found weakened heart muscle cell contractions in patients with heart failure with preserved ejection fraction and very high body mass index.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

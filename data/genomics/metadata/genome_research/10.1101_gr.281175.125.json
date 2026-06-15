@@ -1,0 +1,32 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Centromeric instability and chromoanasynthesis observed in nine supernumerary marker chromosomes resolved with long-read genome sequencing",
+  "doi": "10.1101/gr.281175.125",
+  "openalex_id": "https://openalex.org/W7140471901",
+  "pmcid": "PMC13138008",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281175.125",
+  "authors": [
+    "Kristine Bilgrav Sæther",
+    "Angelo Salazar Mantero",
+    "Marlene Ek",
+    "Maria Pettersson",
+    "Elisabeth Syk Lundberg",
+    "Christopher M. Grochowski",
+    "Claudia M B Carvalho",
+    "Jesper Eisfeldt",
+    "Anna Lindstrand"
+  ],
+  "published": "2026-03-25",
+  "abstract": "Small supernumerary marker chromosomes (sSMCs) remain a diagnostic challenge despite sequencing advances. As the field shifts toward cytogenomics, there is a need to establish methodologies to resolve these complex genetic variants at base pair resolution, as well as to identify their chromosomal origin and formation mechanism. Here, we apply long-read genome sequencing (lrGS) in combination with the telomere-to-telomere (T2T-CHM13) assembly to characterize the structure and genomic content of 10 clinically detected sSMCs. We use sequencing data to reconstruct the derivative chromosomes, identify breakpoint junctions (BPJs), and infer formation mechanisms. We resolve the BPJs of nine of the 10 sSMCs at base pair resolution. The analysis reveals six simple intrachromosomal rearrangements (one continuous and five discontinuous) with one to three BPJs, one complex three-way translocation with two BPJs, and two highly complex intrachromosomal rearrangements with five and nine BPJs, respectively. Breakpoint analysis reveals distinct mechanistic signatures: Simple sSMCs show features consistent with microhomology-mediated end joining (MMEJ) or microhomology-mediated break-induced replication (MMBIR), whereas complex sSMCs demonstrate evidence of translocation, chromoanasynthesis, and breakage-fusion-bridge (BFB) cycles. Haplotype analysis supports trisomy rescue in four cases, including all three complex sSMCs. In summary, our study demonstrates that lrGS combined with T2T-CHM13 enables detailed structural and mechanistic characterization of sSMCs, providing experimental support for disruption of trisomy rescue as a key formation mechanism. This work illustrates the feasibility of resolving highly challenging chromosomal abnormalities using long-read sequencing technologies.",
+  "data_availability": "Data accessThe long-read sequencing data generated in this study have been submitted to the European Genome-phenome Archive (EGA; https://ega-archive.org) under accession number EGAS50000001466.",
+  "datasets": [
+    {
+      "url": "https://ega-archive.org",
+      "platform": "EGA",
+      "context": "Data accessThe long-read sequencing data generated in this study have been submitted to the European Genome-phenome Archive (EGA; https://ega-archive.org) under accession number EGAS50000001466."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13138008?pdf=render"
+}

@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "DNA damaging properties of G-quadruplex ligand QN-302 are potentiated by the DNA repair inhibitor Olaparib and mitigated by the molecular helicase PhpC",
+  "doi": "10.1186/s13059-026-04035-9",
+  "openalex_id": "https://openalex.org/W7153614249",
+  "pmcid": "PMC13185417",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04035-9",
+  "authors": [
+    "Garance Psalmon",
+    "Angélique Pipier",
+    "Manon Barbotte",
+    "Robert H. E. Hudson",
+    "Stephen Neidle",
+    "David Monchaud"
+  ],
+  "published": "2026-04-11",
+  "abstract": "BACKGROUND: QN-302 is a tetra-substituted naphthalene diimide (NDI) designed to bind G-quadruplex (G4) DNA and is in a phase 1 clinical trial for pancreatic ductal adenocarcinoma (PDAC) and other solid tumors. The mechanistic basis of its anticancer activity remains to be fully understood. RESULTS: Using in vitro fluorescence quenching and FRET-melting assays together with cell-based in situ click imaging and γH2AX immunodetection, we show that QN-302 engages cellular G4s and triggers G4-associated DNA damage in human cancer cells. In HeLa cells, short exposures increase G4 foci and double strand break (DSB) markers, whereas pre-incubation with the G4-disruptor PhpC reduces both, supporting a G4-dependent mechanism. In PDAC (MIA PaCa-2) cells, QN-302's antiproliferative activity synergizes with the PARP1 inhibitor Olaparib. Combination treatment produces supra-additive increases in γH2AX foci and yields Bliss synergy across multiple dose pairs, consistent with chemically induced synthetic lethality. CONCLUSIONS: QN-302 induces G4-mediated DNA damage that underpins potent antiproliferative effects. Inhibition of DNA repair with Olaparib augments this activity, whereas pharmacological G4 destabilization with PhpC attenuates it. These findings support a defined mechanism of action for QN-302 and provide a rationale for clinical combination strategies in PDAC and potentially other cancer.",
+  "data_availability": "Supplementary Information Additional file 1: Figure S1. Cytotoxicity curves obtained with QN-302, PDS and Olaparib. Figure S2. Details about the quantification of azMultiTASQ foci in HeLa cells treated by QN-302 or PDS, without or with pre-incubation of PhpC. Figure S3. Representative example of quantification of azMultiTASQ foci in HeLa cells treated by QN-302 or PDS, without or with pre-incubation of PhpC. Figure S4. FQA curves obtained with QN-302 and PDS. Figures S5 and S6. FRET-melting curves obtained with QN-302 and PDS, without or with PhpC. Figure S7. Synergistic interactions between QN-302 and Olaparib assessed by the SRB assay in MIA PaCa-2 cells. Figure S8. Synergistic interactions between QN-302 and Olaparib assessed by the immunodetection of DSBs in MIA PaCa-2 cells. Figure S9. Synergistic interactions between QN-302 and Olaparib assessed by the SRB assay in HeLa cells. Figure S10. Synergistic interactions between QN-302 and Olaparib assessed by the immunodetection of DSBs in HeLa cells.Additional file 2: Table S1. Determination of IC50 values by SRB.Additional file 3: Table S2. In situ click imaging for the quantification of G4 foci.Additional file 4: Table S3. Immunodetection of ligand-induced DSBs.Additional file 5: Table S4. Characterization of the G4-affinity of small molecules in vitro.Additional file 6: Table S5. Synergistic interactions between QN-302 and Olaparib assessed by the immunodetection of DSBs in MIA PaCa-2 cells.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13185417?pdf=render"
+}

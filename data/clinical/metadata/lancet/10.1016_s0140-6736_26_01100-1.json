@@ -1,0 +1,18 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Responding to Ebola: a test",
+  "doi": "10.1016/s0140-6736(26)01100-1",
+  "openalex_id": "https://openalex.org/W7163547728",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01100-1/fulltext",
+  "authors": [
+    "The Lancet"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

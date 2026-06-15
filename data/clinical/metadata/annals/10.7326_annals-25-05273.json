@@ -1,0 +1,23 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "Amputation Rates Among Opioid-Related Hospitalizations in the United States, 2016 to 2022",
+  "doi": "10.7326/annals-25-05273",
+  "openalex_id": "https://openalex.org/W7160298977",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-25-05273",
+  "authors": [
+    "George Karandinos",
+    "Fernando Montero",
+    "Yuchiao Chang",
+    "Travis P. Baggett",
+    "Jay Unick",
+    "Daniel Ciccarone"
+  ],
+  "published": "2026-05-04",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

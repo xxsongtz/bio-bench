@@ -1,0 +1,28 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "WHO and Africa CDC declare the 2026 Ebola disease outbreak a public health emergency",
+  "doi": "10.1016/s0140-6736(26)01101-3",
+  "openalex_id": "https://openalex.org/W7163646307",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01101-3/fulltext",
+  "authors": [
+    "Ngashi Ngongo",
+    "Marie-Roseline Belizaire",
+    "Kyeng Mercy",
+    "Nebiyu Dereje",
+    "Shanelle Hall",
+    "Patrick Otim",
+    "Merawi Aragaw",
+    "Tolbert Nyenswah",
+    "Yap Boum",
+    "Mohamed Janabi",
+    "Jean Kaseya"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

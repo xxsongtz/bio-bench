@@ -1,0 +1,24 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Association of cultural racism with breast cancer survival among United States adults, 2018-2020",
+  "doi": "10.1093/aje/kwag126",
+  "openalex_id": "https://openalex.org/W7163534952",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag126",
+  "authors": [
+    "Anjali Gupta",
+    "Oyomoare L. Osazuwa‐Peters",
+    "Andrea Thoumi",
+    "Hugo G Quezada-Pinedo",
+    "Nancy Krieger",
+    "Tyson Brown",
+    "Tomi Akinyemiju"
+  ],
+  "published": "2026-06-02",
+  "abstract": "There are marked racial/ethnic disparities in breast cancer mortality. Cultural racism, expressed through societal norms, stereotypes, and implicit biases, may contribute. We utilized a previously validated state-level multidimensional latent measure, the cultural racism factor (CRF). Using data from the Surveillance, Epidemiology, and End Results (SEER) Program (2018-2020), we evaluated associations between CRF and risk of death using Cox proportional hazards models with state as random effect. We examined time-varying effects and conducted race and ethnicity-stratified analyses. Among 225 991 patients, 63% were Non-Hispanic (NH) White, 12% NH Black, and 16% Hispanic. In the overall cohort, patients in higher CRF states experienced 8% higher risk of death per unit increase in CRF after adjusting for covariates (aHR = 1.08; 95% CI: 1.05-1.11). Time-varying models revealed strongest effects early in follow-up (baseline HR = 1.30; 95% CI: 1.08-1.57), with attenuation over time (interaction HR = 0.99; 95% CI: 0.99-1.00). NH Black women exhibited a pattern suggestive of early elevated mortality risk that attenuated over follow-up (baseline HR = 1.14; 95% CI: 0.96, 1.35; interaction HR = 0.99; 95% CI, 0.97-1.00). In conclusion, cultural racism is associated with breast cancer survival at the population level, with time-dependent effects strongest early in follow-up.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

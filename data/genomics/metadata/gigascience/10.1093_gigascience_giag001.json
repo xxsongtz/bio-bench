@@ -1,0 +1,18 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Beyond volume and toward coherence: a research parasite’s perspective",
+  "doi": "10.1093/gigascience/giag001",
+  "openalex_id": "https://openalex.org/W7125267727",
+  "pmcid": "PMC12927410",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag001",
+  "authors": [
+    "Gina Turco"
+  ],
+  "published": "2026-01-01",
+  "abstract": "The Pacific Symposium on Biocomputing recognized my work with the 2024 Junior Research Parasite Award, an honor established to highlight the scientific value of reanalyzing, integrating, and reinterpreting existing datasets. The award invites recipients to reflect on the role of research parasites within the broader ecosystem of computational biology and data reuse. For me, this perspective is rooted in years of working across diverse -omics datasets, where I've seen firsthand how the structure, resolution, and context of a dataset shape the biological insight it can support. Rather than focusing on data volume alone, meaningful discovery often emerges from understanding what each dataset can-and cannot-reveal. Here, I outline how different modes of secondary analysis, from integrating complementary datasets to deeply mining a single omics layer.",
+  "data_availability": "Data Availability StatementNot applicable.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12927410?pdf=render"
+}

@@ -1,0 +1,46 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Loss-of-function variants in SAXO6, encoding a microtubule inner protein of photoreceptor cilia, cause a late-onset retinal dystrophy",
+  "doi": "10.1016/j.ajhg.2026.02.001",
+  "openalex_id": "https://openalex.org/W7131297325",
+  "pmcid": "PMC13087473",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.001",
+  "authors": [
+    "Abigail R. Moye",
+    "Caitlyn L. McCafferty",
+    "Siying Lin",
+    "Ji Hoon Han",
+    "Ľubica Ďuďáková",
+    "Kim Rodenburg",
+    "Viktória Szabó",
+    "Zoltán Zsolt Nagy",
+    "Dinah Zur",
+    "Marie Vajter",
+    "Bohdan Kousal",
+    "Alexandre Moulin",
+    "Alexandra Graff-Meyer",
+    "Susanne Roosing",
+    "Omar A. Mahroo",
+    "Gavin Arno",
+    "Andrew R. Webster",
+    "Tamar Ben‐Yosef",
+    "Petra Liskova",
+    "Benjamin D. Engel",
+    "Ditta Zobor",
+    "Mathieu Quinodoz",
+    "Carlo Rivolta"
+  ],
+  "published": "2026-02-24",
+  "abstract": "Over 500 genes have been linked to various forms of inherited retinal diseases (IRDs), a class of Mendelian conditions that affect the survival and function of rod and cone photoreceptors and, in most instances, lead to progressive visual loss. Yet some affected individuals still lack a clear genetic diagnosis, suggesting that more disease-associated genes remain to be discovered. Following the genetic analysis of extended cohorts of individuals diagnosed with late-onset recessive retinal dystrophy, we identified bi-allelic combinations of six predicted null variants in MDM1 (now renamed SAXO6, stabilizer of axonemal microtubules 6) in six subjects from five families. Iterative ultrastructure expansion microscopy coupled with immuno-gold transmission electron microscopy revealed co-localization of SAXO6 with distinct ciliary microtubules from the immotile cilium present in rod and cone photoreceptors in human retina, as well as from the motile cilia present in lung epithelial cells. Cross-linking mass spectrometry uncovered an interaction between SAXO6 and α-tubulin, supporting its classification as a microtubule inner protein (MIP). These results link SAXO proteins to Mendelian conditions, highlighting the fundamental role for MIPs in the preservation of long-term retinal function.",
+  "data_availability": "Data and code availabilityAll variants identified in this study have been deposited in the ClinVar database (https://www.ncbi.nlm.nih.gov/clinvar/). The XL network datasets are available on ProteomeXchange/PRIDE (https://www.proteomexchange.org/), under accession numbers MassIVE: MSV000100624 and ProteomeXchange: PXD073717.",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/pride/PXD073717",
+      "platform": "PRIDE",
+      "context": "Data and code availabilityAll variants identified in this study have been deposited in the ClinVar database (https://www.ncbi.nlm.nih.gov/clinvar/). The XL network datasets are available on ProteomeXchange/PRIDE (https://www.proteomexchange.org/), under accession numbers MassIVE: MSV000100624 and Pr"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13087473?pdf=render"
+}

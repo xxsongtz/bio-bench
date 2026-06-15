@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "HistoGWAS: an AI-enabled framework for automated genetic analysis of tissue phenotypes in histology cohorts",
+  "doi": "10.1186/s13059-026-04031-z",
+  "openalex_id": "https://openalex.org/W7144153556",
+  "pmcid": "PMC13063728",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04031-z",
+  "authors": [
+    "Shubham Chaudhary",
+    "Almut Voigts",
+    "Michael Bereket",
+    "Matthew L. Albert",
+    "Kristina Schwamborn",
+    "Eleftheria Zeggini",
+    "Francesco Paolo Casale"
+  ],
+  "published": "2026-03-31",
+  "abstract": "Understanding how genetic variation shapes tissue structure is crucial for disease biology, yet scalable, general-purpose frameworks for genetic analysis of histology traits are lacking. We present HistoGWAS, a framework for genome-wide association studies of histology data that leverages foundation models for automated trait definition, variance component models for efficient association testing, and generative models for variant effect interpretation. Applied to 11 tissues from the Genotype-Tissue Expression project, HistoGWAS identifies four genome-wide significant loci associated with tissue histology-tissue quantitative trait loci (tissueQTLs)-which we link to molecular changes and complex traits. Power analyses demonstrate scalability to population-scale histology cohorts.",
+  "data_availability": "Supplementary Information Additional file 1: Dataset S1. Overview of genotype, expression, and histology data across the analyzed GTEx tissues.Additional file 2: Supplementary information. Detailed methodological descriptions and Figs S1–S17.Additional file 3: Dataset S2. Association statistics linking cluster signature abundance to gene expression levels across tissues.Additional file 4: Dataset S3. Association statistics for lead variants at genome-wide significant loci, including links to expression of highly variable genes and pathway enrichment results for upregulated and downregulated gene sets.Additional file 5: Dataset S4. Histological annotations for all 68 cluster signatures described in the Methods.Additional file 6: Dataset S5. Sample sizes used in GWAS analyses for each histological cluster signature.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13063728?pdf=render"
+}

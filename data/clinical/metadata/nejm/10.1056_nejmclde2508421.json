@@ -1,0 +1,22 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Virtual-Only or In-Person Interviews for Residency Applicants",
+  "doi": "10.1056/nejmclde2508421",
+  "openalex_id": "https://openalex.org/W7163393894",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmclde2508421",
+  "authors": [
+    "Sarah Gorey",
+    "Cheryl O’Malley",
+    "Ciara Voy",
+    "Anne Richardson",
+    "Jennifer Corbelli"
+  ],
+  "published": "2026-06-03",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

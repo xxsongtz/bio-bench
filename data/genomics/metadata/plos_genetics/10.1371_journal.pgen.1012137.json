@@ -1,0 +1,22 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Cas9-expressing HC-04 hepatocytes facilitate CRISPR-based analysis of Plasmodium falciparum sporozoite-host interactions",
+  "doi": "10.1371/journal.pgen.1012137",
+  "openalex_id": "https://openalex.org/W7161543427",
+  "pmcid": "PMC13215610",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012137",
+  "authors": [
+    "Lisa Verzier",
+    "Eva Hesping",
+    "Marcel Doerflinger",
+    "Marco J. Herold",
+    "Justin A. Boddey"
+  ],
+  "published": "2026-05-18",
+  "abstract": "Sporozoites of Plasmodium falciparum, the deadliest malaria parasite, are injected into the skin by infected mosquitoes and must reach the liver to initiate infection. There, they invade hepatocytes and develop into exoerythrocytic merozoites that eventually enter the bloodstream and invade erythrocytes, causing malaria. The sporozoite's journey requires cell traversal, where sporozoites transiently enter and exit host cells, lysing membranes to move deeper into tissue and evade immune cell destruction. After reaching the liver and traversing several hepatocytes, sporozoites productively invade a final hepatocyte to establish an exoerythrocytic form. The molecular mechanisms underlying traversal, invasion, and intracellular development remain incompletely understood, particularly with respect to host factors. To address this, we engineered human HC-04 hepatocytes, the only known cell line supporting P. falciparum liver-stage development, to express Cas9-mCherry, enabling CRISPR-based functional genomics studies. We validated Cas9 activity of HC-04.2B3 and demonstrated successful guide-RNA-directed gene disruption via non-homologous end joining. Optimized traversal and invasion assays led to a robust cytometric readout suitable for screening human genes involved in P. falciparum infection. Disruption of 10 human genes previously implicated in infection by bacterial and viral pathogens confirmed utility of this platform. This study provides the basis for genome-wide CRISPR screens to uncover hepatocyte biology and host determinants of infection.",
+  "data_availability": "Supporting informationS1 FigFlow cytometry strategies.(a) HC-04 cells transduced with Cas9-mCherry construct were analyzed by flow cytometry before FACS cloning. (b) Cell traversal was determined by flow cytometry of live HC-04 4 hours post addition of sporozoites. Cells were gated before singlets were selected and dextran-FITC was determined using a well containing dextran-FITC in the medium but no sporozoites (top). (c) Similar strategy was used to determine invasion, though fixed cells (left) show different scatter profile.(TIF)S1 TableNumerical data for all graphs, including absolute traversal and invasion rates of assays normalized as shown in Fig 5.(XLSX)",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13215610?pdf=render"
+}

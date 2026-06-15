@@ -1,0 +1,94 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Allelic variation at a single locus distinguishes spring and winter faba beans",
+  "doi": "10.1038/s41588-026-02524-y",
+  "openalex_id": "https://openalex.org/W7134929722",
+  "pmcid": "PMC12987728",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02524-y",
+  "authors": [
+    "Hailin Zhang",
+    "Alex Windhorst",
+    "Elesandro Bornhofen",
+    "Zuzana Tulpová",
+    "Petr Novák",
+    "Jir̆ı́ Macas",
+    "Hana Šimková",
+    "Marcin Nadzieja",
+    "Jung Min Kim",
+    "Dustin Cram",
+    "Yongguo Cao",
+    "David J. F. Konkin",
+    "Olaf Sass",
+    "Gregor Welna",
+    "A. Himmelbach",
+    "Martin Mascher",
+    "Wolfgang Link",
+    "Soon-Jae Kwon",
+    "Tae‐Jin Yang",
+    "Steinar Andersen",
+    "Murukarthick Jayakodi"
+  ],
+  "published": "2026-03-01",
+  "abstract": "Winter faba beans exhibit significant yield advantages over spring cultivars and hold promise for enhancing local protein production and agricultural sustainability. However, the threat of winter kill limits wider cultivation, and the genetics of faba bean winter hardiness remain unresolved. Here we develop a greatly improved faba bean reference genome and combine this with resequencing and phenotyping of winter and spring accessions to identify genetic determinants of winter hardiness. Genome-wide association analysis of frost tolerance traits identifies a major winter hardiness locus, the most strongly associated variant of which explains the vast majority of phenotypic variation and accurately differentiates between winter and spring types. Furthermore, we identify additional signals within the winter faba bean gene pool that could lead to further improvement of winter hardiness. Our work provides improved genomic resources and resolves the genetics of a key agronomic trait in a global protein crop to facilitate future breeding efforts.",
+  "data_availability": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCBI Sequence Read Archive accessions ERR9966691, ERR9966692, ERR9966693 and ERR9966694. Iso-Seq and RNA-seq data are available via ENA under accessions PRJEB76804 and PRJEB81208.Scripts used in this study are available via Zenodo at 10.5281/zenodo.18347618 (ref. 93). The development version of the code is available via GitHub at https://github.com/helen5588/IPK_faba_codes. The script merge_repeat_annotations.R (obtained from https://github.com/kavonrtep/granges_tools/blob/main/merge_repeat_annotations.R) has been copied into the Zenodo repository.",
+  "datasets": [
+    {
+      "url": "https://www.ebi.ac.uk/ena/data/view/PRJEB77688",
+      "platform": "ENA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/ena/data/view/PRJEB76803",
+      "platform": "ENA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERR9966691",
+      "platform": "NCBI SRA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERR9966692",
+      "platform": "NCBI SRA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERR9966693",
+      "platform": "NCBI SRA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=ERR9966694",
+      "platform": "NCBI SRA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/ena/data/view/PRJEB76804",
+      "platform": "ENA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/ena/data/view/PRJEB81208",
+      "platform": "ENA",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://github.com/helen5588/IPK_faba_codes",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://github.com/kavonrtep/granges_tools",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    },
+    {
+      "url": "https://github.com/kavonrtep/granges_tools/blob/main/merge_repeat_annotations.R",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe Hedin/2 v.2 genome is deposited at the European Nucleotide Archive (ENA) under accession PRJEB77688. The gene annotation files are stored at 10.5447/ipk/2024/10. Resequencing reads are available via ENA under accession PRJEB76803. ChIP–seq data are accessible under NCB"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12987728?pdf=render"
+}

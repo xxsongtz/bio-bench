@@ -1,0 +1,26 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Spatio-temporal trends in pleural mesothelioma mortality in Italy: a 40-year analysis by calendar period and birth cohort",
+  "doi": "10.1093/ije/dyaf227",
+  "openalex_id": "https://openalex.org/W7125645588",
+  "pmcid": "PMC12831928",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyaf227",
+  "authors": [
+    "A. Sartore",
+    "Giorgia Stoppa",
+    "Giada Minelli",
+    "Lucia Fazzo",
+    "Valerio Manno",
+    "Carolina Mensi",
+    "Alessandro Marinaccio",
+    "Annibale Biggeri",
+    "Dolores Catelan"
+  ],
+  "published": "2026-01-02",
+  "abstract": "BACKGROUND: Italy, among the leading asbestos producers and users until the national ban in 1992, continues to register a high burden of asbestos-related diseases, mainly due to their long latency and delays in remediation. This study investigates the spatio-temporal evolution of pleural mesothelioma (PM) mortality over the past 40 years. MATERIALS AND METHODS: Malignant pleural tumours and PM deaths (1980-2020) were extracted from the national death registry, adjusted for misclassification of pleural tumours, and analysed by region and birth cohort (1905-1984). The analyses by calendar period and cohort, stratified by sex assigned at birth, were followed by a space-cohort Bayesian Hierarchical Model with structured random effects for time (cohorts up to 1960-1969) and space (administrative regions). RESULTS: In Italy, from 1980 to 2020, 35 134 people died from PM (24 380 males and 10 754 females). A mortality decrease was observed in males after 2010-14 and in females after 2000-4. Mortality steadily declined in both males and females across cohorts after 1935-44. The space-time analysis enabled the clear identification of the Italian regions most affected by PM. CONCLUSION: Italy's trend mirrors those of other Western countries that have banned asbestos, with the highest risks for birth cohorts in working age before the ban. The results reveal distinct spatio-temporal patterns, with the northern regions exhibiting the highest rates. The Italian experience with asbestos-related diseases detection could help other countries to assess the impact of asbestos, raise awareness, and promote a global ban on asbestos.",
+  "data_availability": "Data availabilityThe data supporting the findings of this study are available from Istituto Superiore di Sanità; however, restrictions apply to their availability, as they were used under licence for the current study and are not publicly accessible. Data are, however, available from the authors upon reasonable request and with the permission of Istituto Superiore di Sanità. Requests for access to the mortality dataset should be directed to giada.minelli@iss.it.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12831928?pdf=render"
+}

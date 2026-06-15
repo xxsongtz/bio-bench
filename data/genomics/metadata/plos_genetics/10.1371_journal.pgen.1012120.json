@@ -1,0 +1,27 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Nebivolol suppresses glioblastoma progression via dual modulation of mitochondrial metabolism and AKT/mTOR/4EBP1 signaling axis",
+  "doi": "10.1371/journal.pgen.1012120",
+  "openalex_id": "https://openalex.org/W7155503708",
+  "pmcid": "PMC13108772",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012120",
+  "authors": [
+    "Lingni Zhou",
+    "Hongyu Che",
+    "Hongyan Jiang",
+    "Luxin Yin",
+    "Yongang Jiang",
+    "Yuhui Zhang",
+    "Haoran Liang",
+    "Rutong Yu",
+    "Xu Zhang",
+    "Xuejiao Liu"
+  ],
+  "published": "2026-04-24",
+  "abstract": "Emerging evidence reveals the pivotal involvement of mitochondrial metabolic dysregulation in glioblastoma (GBM) pathogenesis, considering mitochondrial metabolism as a potential therapeutic target. Nebivolol, a third-generation β-adrenergic receptor antagonist clinically employed in cardiovascular diseases, has recently exhibited notable anti-neoplastic properties. Nevertheless, its therapeutic efficacy and mechanistic underpinnings in GBM remain largely unexplored. In this investigation, we comprehensively assessed the impact of nebivolol on GBM cellular proliferation and elucidated its molecular mechanisms. Our findings revealed that nebivolol markedly suppressed the proliferation and clonogenic abilities of multiple GBM cell lines, concomitant with cell cycle arrest and apoptotic induction. Mechanistically, nebivolol impaired mitochondrial respiratory chain complex I activity, diminished adenosine triphosphate (ATP) synthesis, and augmented ROS production, collectively precipitating neoplastic cell apoptosis. Furthermore, nebivolol attenuated AKT/mTOR/4EBP1 signaling cascade activation, thereby impeding GBM malignant proliferation. In vivo studies corroborated these observations, demonstrating that nebivolol administration significantly attenuated orthotopic GBM xenograft progression and extended survival in tumor-bearing murine models. This study delineates a novel dual mechanism whereby nebivolol exerts anti-GBM effects through concurrent modulation of mitochondrial bioenergetics and AKT/mTOR/4EBP1 signaling transduction. These results provide robust preclinical evidence supporting nebivolol's clinical repurposing for GBM therapy.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13108772?pdf=render"
+}

@@ -1,0 +1,38 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Genome-wide nucleosome and transcription factor responses to genetic perturbations reveal chromatin-mediated mechanisms of transcriptional regulation",
+  "doi": "10.1101/gr.279637.124",
+  "openalex_id": "https://openalex.org/W4417166638",
+  "pmcid": "PMC12758391",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.279637.124",
+  "authors": [
+    "Kevin Moyung",
+    "Yulong Li",
+    "Heather K. MacAlpine",
+    "Alexander J. Hartemink",
+    "David M. MacAlpine"
+  ],
+  "published": "2025-12-09",
+  "abstract": "Epigenetic mechanisms contribute to gene regulation by altering chromatin accessibility through changes in transcription factor (TF) and nucleosome occupancy across the genome. Despite numerous studies focusing on changes in gene expression, the intricate chromatin-mediated regulatory code remains largely uncharted on a comprehensive scale. We address this by employing a factor-agnostic, reverse-genetics approach that uses MNase-seq to capture genome-wide TF and nucleosome occupancies in response to the individual deletion of 201 transcriptional regulators in Saccharomyces cerevisiae , thereby assaying nearly 1 million mutant–gene interactions. We develop a principled new approach to identify and quantify chromatin changes genome-wide, allowing us to observe differences in TF and nucleosome occupancy that recapitulate well-established pathways identified by gene expression data. We also discover distinct chromatin signatures associated with the up- and downregulation of genes and use these signatures to reveal regulatory mechanisms previously unexplored in expression-based studies. Finally, we demonstrate that chromatin features are predictive of transcriptional activity, and we leverage these features to reconstruct chromatin-based transcriptional regulatory networks. Overall, these results illustrate the power of an approach combining genetic perturbation with high-resolution epigenomic profiling; the latter enables a close examination of the interplay between TFs and nucleosomes genome-wide, providing a deeper, more mechanistic understanding of the complex relationship between chromatin organization and transcription.",
+  "data_availability": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE263367. Code to reproduce all analyses and figures is available on GitHub (https://github.com/HarteminkLab/Moyung_2025_YeastDeletion) and as Supplemental Code.",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE263367. Code to reproduce all analyses and figures is available on GitHub (https://github.com/HarteminkL"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263367",
+      "platform": "NCBI GEO",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE263367. Code to reproduce all analyses and figures is available on GitHub (https://github.com/HarteminkL"
+    },
+    {
+      "url": "https://github.com/HarteminkLab/Moyung_2025_YeastDeletion",
+      "platform": "GitHub",
+      "context": "Data accessAll raw and processed sequencing data generated in this study have been submitted to the NCBI Gene Expression Omnibus (GEO; https://www.ncbi.nlm.nih.gov/geo/) under accession number GSE263367. Code to reproduce all analyses and figures is available on GitHub (https://github.com/HarteminkL"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12758391?pdf=render"
+}

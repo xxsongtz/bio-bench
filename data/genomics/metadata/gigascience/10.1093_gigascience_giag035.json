@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Dissecting glioblastoma risk signatures in the tumor immune microenvironment based on multi-dimensional transcriptomics",
+  "doi": "10.1093/gigascience/giag035",
+  "openalex_id": "https://openalex.org/W7140307106",
+  "pmcid": "PMC13154832",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag035",
+  "authors": [
+    "Tengyue Li",
+    "Wanqi Mi",
+    "Huarui Yan",
+    "Yining Ma",
+    "Han Jiang",
+    "X. Yang",
+    "Yunpeng Zhang",
+    "Congxue Hu"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Glioblastoma (GBM) is characterized by pronounced tumor heterogeneity and a complex immune microenvironment, contributing to poor patient survival outcomes. In this study, we comprehensively dissected the tumor microenvironment (TME) and uncovered potential molecular mechanisms by integrating single-cell, bulk, and spatial transcriptomic data. Hallmarks of malignancy and cell cycle regulatory pathways were consistently enriched across these modalities, promoting tumor cell proliferation and progression. Using a machine learning algorithm, we identified seven hallmark-related prognostic signatures (HMsig), namely AEBP1, ASF1A, PRPS1, DCC, OPHN1, IL13RA2, and HDAC5-whose predictive importance was validated through SHAP analysis. Ligand-receptor (LR) interaction analysis further revealed that interactions involving OPHN1 were associated with poorer prognosis. Along the pseudotime trajectory of T cell differentiation, immune checkpoint genes (ICGs) LAG3, PDCD1, and HAVCR2 were substantially upregulated. Notably, synergistic transcriptional regulation between tumor-related HMsig genes and ICGs in T cells was identified as a key factor influencing patient survival. Spatial transcriptomic analysis demonstrated the existence of synergistic gene interactions, deciphering the immunomodulatory functions of GBM biomarkers within the TME.",
+  "data_availability": "Data availabilityAll datasets analyzed in this study are publicly available from established repositories. Single-cell RNA-seq data for GBM were obtained from the GEO under accession GSE182109 [96]. Bulk transcriptomic training cohort (n = 428) was assembled from TCGA (TCGA-GBM [97], TCGA-GBMLGG [98]) and CGGA (CGGA.mRNAseq_325.RSEM-genes [99], CGGA.mRNAseq_693.RSEM-genes [100]). Normal brain transcriptomic profiles (n = 105) were retrieved from GTEx project [101]. Independent validation microarray datasets were obtained from GEO under accessions GSE7696 [102], GSE42669 [103], GSE16011 [104], and GSE108474 [105]. Spatial transcriptomics data for primary IDH-wildtype GBM were obtained from GEO under accessions GSE194329 [87] and GSE237183 [88].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13154832?pdf=render"
+}

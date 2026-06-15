@@ -1,0 +1,20 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "A versatile type VI CRISPR-based approach for targeted m <sup>6</sup> A demethylation in mRNAs",
+  "doi": "10.1101/gr.280476.125",
+  "openalex_id": "https://openalex.org/W4417247836",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280476.125",
+  "authors": [
+    "Panagiotis G. Adamopoulos",
+    "Konstantina Athanasopoulou",
+    "Andreas Scorilas"
+  ],
+  "published": "2025-12-11",
+  "abstract": "Epitranscriptomics, a rapidly evolving field mainly driven by massive parallel sequencing technologies, explores post-transcriptional RNA modifications. N 6 -methyladenosine (m 6 A) has emerged as the most prominent and dynamically regulated modification in human mRNAs, being implicated in the regulation of diverse biological processes, including spermatogenesis, heat shock response, ultraviolet-induced DNA damage response and maternal mRNA clearance. Despite the recognized significance of m 6 A in mRNA regulation, limited studies have focused on the targeted and efficient manipulation of this modification in mRNAs. Here, we present Dem6A-Vec, an “all-in-one” plasmid vector designed for site-specific m 6 A demethylation in human mRNAs. Dem6A-Vec integrates the expression of a catalytically inactive RfxCas13d fused to the m 6 A demethylase ALKBH5 and a U6-driven customizable guide RNA in a single construct, simplifying experimental workflows and enhancing targeting efficiency. Using nanopore direct RNA sequencing, we identify high-confident m 6 A sites in HeLa cells, which serve as targets for Dem6A-Vec. We validate the targeted demethylation of m 6 A sites in the EEF2 and RRAGA genes using the established SELECT-qPCR method, confirming the impacts on mRNA stability and highlighting the tool's precision and versatility. The presented approach is implemented in multiple mRNA sites with diverse methylation stoichiometries, underscoring its adaptability to various transcriptomic contexts. This study provides a robust and scalable method for investigating the functional roles of m 6 A modifications, offering a transformative platform for advancing epitranscriptomic research and potential therapeutic applications.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

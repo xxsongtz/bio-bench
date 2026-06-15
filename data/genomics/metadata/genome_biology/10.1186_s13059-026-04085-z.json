@@ -1,0 +1,20 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Data-driven AI system for learning how to run transcript assemblers",
+  "doi": "10.1186/s13059-026-04085-z",
+  "openalex_id": "https://openalex.org/W7160819813",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04085-z",
+  "authors": [
+    "Yihang Shen",
+    "Zhiwen Yan",
+    "Carl Kingsford"
+  ],
+  "published": "2026-05-12",
+  "abstract": "We introduce AutoTuneX, a data-driven, AI system designed to automatically predict optimal parameters for transcript assemblers - tools for reconstructing transcripts from the reads in a given RNA-seq sample. AutoTuneX is built by learning parameter knowledge from existing RNA-seq samples and transferring this knowledge to unseen samples. On 1588 human RNA-seq samples tested with two transcript assemblers, AutoTuneX predicts parameters that resulted in 98% of samples achieving more accurate transcript assembly compared to using default parameters, with some samples experiencing up to a 600% improvement in AUC. AutoTuneX offers a new strategy for automatically optimizing use of sequence analysis tools.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

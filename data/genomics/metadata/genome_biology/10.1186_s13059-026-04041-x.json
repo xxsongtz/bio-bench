@@ -1,0 +1,42 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Co-occurrence of rare variants implicates gene pairs in cytoskeletal pathways and is associated with increased severity in autism spectrum disorder",
+  "doi": "10.1186/s13059-026-04041-x",
+  "openalex_id": "https://openalex.org/W7140140243",
+  "pmcid": "PMC13134247",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04041-x",
+  "authors": [
+    "Hyeji Lee",
+    "Kahee Ko",
+    "Seoyeon Kim",
+    "G.Q. Lee",
+    "Soowhee Kim",
+    "Jihae Lee",
+    "Da-Yea Song",
+    "Guiyoung Bong",
+    "Jae Hyun Han",
+    "Jeewon Lee",
+    "Ye Rim Kim",
+    "Yoojeong Lee",
+    "Eunjoon Kim",
+    "A. Børglum",
+    "J. Grove",
+    "So Hyun Kim",
+    "Woong Sun",
+    "Hee Jeong Yoo",
+    "Jiwoo An"
+  ],
+  "published": "2026-03-23",
+  "abstract": "BACKGROUND: The genetic basis of autism spectrum disorder (ASD) is complicated by high heritability and substantial heterogeneity, in which de novo variants and polygenic burden from common variants have not been comprehensively elucidated. Increasing evidence indicates that aggregates of rare variants can exert additive or synergistic effects that modulate disease risk. Using an approach that considers variant co-occurrence, we aim to detect the contribution of rare variants with modest effect in ASD. RESULTS: We analyze large-scale genomic data from individuals of East-Asian and European ancestry and identify disrupted gene pairs affected by co-occurring rare deleterious variants. Candidate genes comprising disrupted gene pairs are enriched in cytoskeletal pathways, and those involving cytoskeletal genes are highly co-expressed in neural precursor cells. Phenotype analysis reveals that affected males with co-occurring rare variants in disrupted gene pairs exhibit increased symptom severity, a pattern not observed in females. Unaffected parents harboring these variants display elevated autistic traits, suggesting potential impacts beyond diagnosed individuals. CONCLUSIONS: This study employs large-scale, multi-ancestry genomic datasets to identify gene pairs affected by the co-occurrence of rare variants and assess their biological and clinical impact. Our findings highlight the significance of rare variants with modest effects in ASD and offer insights into the complex mechanisms underlying ASD.",
+  "data_availability": "Data Availability StatementThe WGS data of the Korean ASD families in this study are included in the Autism Speaks MSSNG study [22, 97, 98], a controlled-access genomic data resource for autism research. Raw data for the Korean ASD families are available to approved researchers through the MSSNG database (https://research.mss.ng). Sequencing and phenotypic data from SSC [69] and SPARK [70] cohorts are available to approved researchers through SFARI Base (https://base.sfari.org/). Sequencing and phenotypic data from the Korean Genome and Epidemiology Study (KoGES) can be requested via the National Project of Bio Big Data at the National Biobank of Korea (https://biobank.nih.go.kr/; accession ID CODA D22001). The source code used in this study is available at GitHub (https://github.com/Leehyeji789/Co-occurrence-analysis-in-ASD) under the MIT License [99]. The exact version of the code used for the analyses is archived at Zenodo (https://doi.org/10.5281/zenodo.17695517) [100]. The derived datasets required to reproduce the main analyses of this study are available at Zenodo (https://doi.org/10.5281/zenodo.18860575), including the de novo variant list from the Korean ASD cohort, sample-by-gene matrices of rare deleterious variants, and RareComb statistical results for gene pairs [101]. Microscopy images are available on Zenodo (https://doi.org/10.5281/zenodo.17696088) [102].",
+  "datasets": [
+    {
+      "url": "https://github.com/Leehyeji789/Co-occurrence-analysis-in-ASD",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe WGS data of the Korean ASD families in this study are included in the Autism Speaks MSSNG study [22, 97, 98], a controlled-access genomic data resource for autism research. Raw data for the Korean ASD families are available to approved researchers through the MSSNG dat"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13134247?pdf=render"
+}

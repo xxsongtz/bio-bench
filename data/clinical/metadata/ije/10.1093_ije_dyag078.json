@@ -1,0 +1,21 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Data Resource Profile: the British Columbia Chronic Disease Registry (BCCDR)",
+  "doi": "10.1093/ije/dyag078",
+  "openalex_id": "https://openalex.org/W7162686472",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag078",
+  "authors": [
+    "Andrea D. Olmstead",
+    "K. D. McLean",
+    "Imelda S. Wong",
+    "Xibiao Ye"
+  ],
+  "published": "2026-04-17",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,24 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Multiple-testing corrections in case-control studies using identity-by-descent segments",
+  "doi": "10.1016/j.ajhg.2026.01.013",
+  "openalex_id": "https://openalex.org/W7129257521",
+  "pmcid": "PMC13087415",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.013",
+  "authors": [
+    "Seth D Temple",
+    "Nicola H. Chapman",
+    "Seung Min Choi",
+    "Anita L. DeStefano",
+    "Timothy A. Thornton",
+    "Ellen M. Wijsman",
+    "Elizabeth E. Blue"
+  ],
+  "published": "2026-02-17",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13087415?pdf=render"
+}

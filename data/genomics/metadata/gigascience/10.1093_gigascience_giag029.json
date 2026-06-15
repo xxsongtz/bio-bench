@@ -1,0 +1,21 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "SCSEQ: A web tool for analyzing single-cell RNA-seq data",
+  "doi": "10.1093/gigascience/giag029",
+  "openalex_id": "https://openalex.org/W7160329841",
+  "pmcid": "PMC13142160",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag029",
+  "authors": [
+    "Shiyu Du",
+    "Pengcheng Sun",
+    "Li Shen",
+    "Jian He"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Single-cell RNA sequencing has emerged as a powerful approach to reveal cellular heterogeneity within biological systems. With the continuous advancement of high-throughput sequencing technologies, studies are generating vast amounts of complex data, posing a significant challenge for researchers in effective data processing and analysis. RESULTS: To address this issue, we developed SCSEQ, an interactive web-based bioinformatics analysis platform. This platform enables even users without programming expertise to conveniently process and analyze sequencing data. SCSEQ provides a comprehensive workflow encompassing data preprocessing, normalization, clustering, dimension reduction, differential expression analysis, cell type identification, and downstream analyses. The downstream analysis tasks include gene enrichment analysis, transcription factor analysis, cell-cell communication analysis, copy number variation detection, trajectory inference, and pan-cancer analysis. SCSEQ facilitates information transfer between different workflows, accepts various input formats, and generates graphical and tabular outputs. As a user-friendly platform, we enhance user experience through detailed parameter settings and dynamic interactions. This enables users to precisely regulate research processes and customize result figures. Additionally, we provide comprehensive user manuals to assist with parameter configuration and workflow execution. CONCLUSIONS: SCSEQ provides an intuitive and convenient solution for single-cell transcriptome sequencing data analysis. Our platform has successfully completed full-process analyses on real-world data with reliable results, demonstrating its applicability in practical scenarios. The platform is available at https://scseq.com.cn/.",
+  "data_availability": "Data Availability StatementThe dataset used to illustrate SCSEQ’s performance consists of 2,700 peripheral blood mononuclear cells sequenced on the Illumina NextSeq 500. Raw data and the processed count matrix are available from the 10x Genomics [38].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13142160?pdf=render"
+}

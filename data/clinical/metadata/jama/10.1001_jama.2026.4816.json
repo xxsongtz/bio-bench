@@ -1,0 +1,20 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Tenecteplase for Acute Non–Large Vessel Occlusion After Ischemic Stroke",
+  "doi": "10.1001/jama.2026.4816",
+  "openalex_id": "https://openalex.org/W7162505259",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.4816",
+  "authors": [
+    "Nicola Morelli",
+    "Caterina Marotti",
+    "Simone Gallerini"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

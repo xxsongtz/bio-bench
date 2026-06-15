@@ -1,0 +1,18 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "Hypertension",
+  "doi": "10.7326/annals-26-01311",
+  "openalex_id": "https://openalex.org/W7163952686",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01311",
+  "authors": [
+    "Sandra J. Taler"
+  ],
+  "published": "2026-06-08",
+  "abstract": "Updated U.S. and international hypertension guidelines reflect new studies and analyses that support changes in hypertension management. The 2025 U.S. guideline for prevention, detection, evaluation, and management of high blood pressure (BP) recommends lower BP targets, greater use of out-of-office BP for diagnosis and medication titration, and a different approach to severe hypertension presenting without acute or evolving cardiovascular disease symptoms or signs. New treatments for resistant hypertension are recommended. Trial evidence supports benefit from tighter BP control to prevent mild cognitive impairment and dementia, further emphasizing the importance of lower BP goals.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

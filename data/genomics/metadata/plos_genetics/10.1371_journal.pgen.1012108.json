@@ -1,0 +1,21 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: An essential gene screening identifies yeast Mot1 as a suppressor of R-loops and genome instability",
+  "doi": "10.1371/journal.pgen.1012108",
+  "openalex_id": "https://openalex.org/W7153161734",
+  "pmcid": "PMC13068210",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012108",
+  "authors": [
+    "María Eugenia Soler-Oliva",
+    "Rocío A. Domínguez-Sierra",
+    "Hélène Gaillard",
+    "Andrés Aguilera"
+  ],
+  "published": "2026-04-10",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1012040.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13068210?pdf=render"
+}

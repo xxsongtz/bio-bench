@@ -1,0 +1,23 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Cutting to the Chase",
+  "doi": "10.1056/nejmimc2514358",
+  "openalex_id": "https://openalex.org/W7162573168",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmimc2514358",
+  "authors": [
+    "J.-M. Kahn",
+    "Anand Vaidya",
+    "David Roach",
+    "Joaquim M. Havens",
+    "Victoria Thomas",
+    "B D Levy"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

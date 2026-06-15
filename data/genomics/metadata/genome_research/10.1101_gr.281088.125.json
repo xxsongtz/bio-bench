@@ -1,0 +1,19 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "R-loops shape the H2A.Z landscape and promote balanced lineage allocation during differentiation",
+  "doi": "10.1101/gr.281088.125",
+  "openalex_id": "https://openalex.org/W7160238539",
+  "pmcid": "PMC13148237",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281088.125",
+  "authors": [
+    "Chun-Hao Chao",
+    "Thomas G. Fazzio"
+  ],
+  "published": "2026-05-01",
+  "abstract": "R-loops, RNA:DNA hybrids that often form cotranscriptionally, are emerging as key regulators of genome function, yet their roles in shaping chromatin architecture and developmental potential remain incompletely defined. Here, we use inducible Rnaseh1 expression in mouse embryonic stem cells (mESCs) to achieve short-term, global R-loop depletion and to systematically interrogate their impact on chromatin structure and lineage specification. We find that R-loop loss has a minimal effect on steady-state gene expression or self-renewal. Instead, it leads to a striking reduction in H2A.Z occupancy at both active and bivalent promoters, accompanied by increased nucleosome density, revealing a previously unrecognized role for R-loops in maintaining promoter architecture. During gastruloid differentiation, R-loop-depleted mESCs exhibit accelerated ectodermal differentiation, along with dysregulation of lineage-specific transcription factors and impaired cell–cell signaling. Consistent with these alterations, R-loop-depleted cells show widespread perturbations in gene regulatory networks across several early cell types. These findings uncover a critical role for R-loops in shaping the H2A.Z chromatin landscape and preserving balanced lineage trajectories during early development, offering new insights into the epigenomic regulation of stem cell fate.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13148237?pdf=render"
+}

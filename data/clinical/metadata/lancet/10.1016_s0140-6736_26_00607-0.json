@@ -1,0 +1,23 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Biological and mechanistic pathways of cardiometabolic multiple long-term conditions",
+  "doi": "10.1016/s0140-6736(26)00607-0",
+  "openalex_id": "https://openalex.org/W7163868177",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00607-0/fulltext",
+  "authors": [
+    "Lee-Ling Lim",
+    "Alicia Jenkins",
+    "Dorairaj Prabhakaran",
+    "Silvia Sookoian",
+    "Raveendhara R. Bannuru",
+    "Kamlesh Khunti"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

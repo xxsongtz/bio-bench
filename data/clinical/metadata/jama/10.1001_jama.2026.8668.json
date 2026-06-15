@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Breaking Up Health Care Conglomerates—The Right Fix Right Now?",
+  "doi": "10.1001/jama.2026.8668",
+  "openalex_id": "https://openalex.org/W7162655450",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.8668",
+  "authors": [
+    "Leemore S. Dafny"
+  ],
+  "published": "2026-05-28",
+  "abstract": "This Viewpoint discusses breaking up health care conglomerates to decrease the cost of health care insurance.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

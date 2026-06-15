@@ -1,0 +1,33 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Genomic, phenomic and geographic associations of leukocyte telomere length in the United States",
+  "doi": "10.1038/s41588-026-02567-1",
+  "openalex_id": "https://openalex.org/W7141415157",
+  "pmcid": "PMC13083252",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02567-1",
+  "authors": [
+    "Tetsushi Nakao",
+    "Satoshi Koyama",
+    "Buu Truong",
+    "Md Mesbah Uddin",
+    "Anika Misra",
+    "Aniruddh P. Patel",
+    "Aarushi Bhatnagar",
+    "Victoria Viscosi",
+    "Caitlyn Vlasschaert",
+    "Alexander G. Bick",
+    "Christopher P. Nelson",
+    "Veryan Codd",
+    "Nilesh J. Samani",
+    "Whitney Hornsby",
+    "Patrick T. Ellinor",
+    "Pradeep Natarajan"
+  ],
+  "published": "2026-03-27",
+  "abstract": "Leukocyte telomere length (LTL) is associated with multiple conditions, including cardiovascular diseases and neoplasms, yet their differential associations across diverse individuals are largely unknown. We estimated LTL from blood-derived whole-genome sequences in the All of Us research program (n = 242,494) with diverse ancestries across the USA. LTL was associated with lifestyle, socioeconomic status, biomarkers, cardiometabolic diseases and neoplasms, with heterogeneity across genetic ancestries and sexes. Geographical analysis revealed that significantly longer LTL clustered in the West Coast and Central Midwest, while significantly shorter LTL clustered in the Southeast in the USA. Genome-wide association studies and meta-analyses with the UK Biobank (n = 679,972) found 234 nonoverlapping loci, of which 37 were novel. We identified six novel loci unique to non-European-like populations and one specific to women. Rare variant analysis uncovered nine novel genes, providing new functional insights. Our study highlighted underappreciated contextual heterogeneities of phenomic and genomic associations with LTL. Analyses of leukocyte telomere length in All of Us identify associations with various lifestyle, socioeconomic and disease traits. Genome-wide analyses combining All of Us with UK Biobank data discover new loci contributing to telomere length variation.",
+  "data_availability": "Supplementary information Supplementary InformationSupplementary Figs. 1–13 and Notes 1–7. Reporting Summary Peer Review File Supplementary Data 1Source data for Supplementary Figs. 4 and 10. Supplementary TablesSupplementary Tables 1–25.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13083252?pdf=render"
+}

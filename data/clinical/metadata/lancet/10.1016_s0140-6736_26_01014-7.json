@@ -1,0 +1,25 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Cruise ship hantavirus outbreak in remote island communities",
+  "doi": "10.1016/s0140-6736(26)01014-7",
+  "openalex_id": "https://openalex.org/W7162327941",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01014-7/fulltext",
+  "authors": [
+    "Matthew Dryden",
+    "Lucille Blumberg",
+    "Jacqueline Weyer",
+    "William Hardy",
+    "Veronique Verhoeven",
+    "Jacob Asplin",
+    "Jannas du Plessis",
+    "Natalie Wright"
+  ],
+  "published": "2026-05-25",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

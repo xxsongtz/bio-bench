@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Female Clinical Resilience Despite Pathologic Risk in Alzheimer Disease",
+  "doi": "10.1001/jama.2026.9351",
+  "openalex_id": "https://openalex.org/W7164205352",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.9351",
+  "authors": [
+    "Kaitlin B. Casaletto",
+    "Dena B. Dubal"
+  ],
+  "published": "2026-06-10",
+  "abstract": "This Perspective discusses female biology and resilience regarding Alzheimer disease despite pathologic risk.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,19 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "CrossFilt: a cross-species filtering tool that eliminates alignment bias in comparative genomics studies of primates",
+  "doi": "10.1186/s13059-026-04082-2",
+  "openalex_id": "https://openalex.org/W7155377937",
+  "pmcid": "PMC13238019",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04082-2",
+  "authors": [
+    "Kenneth Barr",
+    "Yoav Gilad"
+  ],
+  "published": "2026-04-23",
+  "abstract": "Comparative functional genomic studies are often affected by biased read mapping across species due to inter-species differences in genome structure, sequence composition, and annotation quality. We developed CrossFilt, a filtering strategy that retains only sequencing reads that map reciprocally between genomes, ensuring that quantification of read counts is based on directly comparable genomic features. Using both real and simulated RNA-sequencing data from primates, we show that CrossFilt outperforms five alternative approaches that are commonly used, resulting in more accurate inference of gene expression differences. Our results underscore how different preprocessing choices can shape downstream conclusions in cross-species functional genomics analyses.",
+  "data_availability": "Supplementary Information Additional file 1.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13238019?pdf=render"
+}

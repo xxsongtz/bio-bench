@@ -1,0 +1,51 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Bi-allelic variants in the non-protein-coding minor spliceosome components RNU6ATAC and RNU4ATAC cause syndromic monogenic autoimmune diabetes",
+  "doi": "10.1016/j.ajhg.2026.02.017",
+  "openalex_id": "https://openalex.org/W7138853245",
+  "pmcid": "PMC13087456",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.017",
+  "authors": [
+    "Matthew B. Johnson",
+    "James Russ-Silsby",
+    "Paul A. Blair",
+    "Molly Govier",
+    "Georgia Bonfield",
+    "Clara Domingo-Vila",
+    "Matthew N. Wakeling",
+    "Richard A. Oram",
+    "Sarah E. Flanagan",
+    "Timothy I.M. Tree",
+    "Kashyap A. Patel",
+    "Andrew T. Hattersley",
+    "Elisa De Franco"
+  ],
+  "published": "2026-03-20",
+  "abstract": "Non-protein-coding genes are emerging as critical contributors to the etiology of rare diseases, providing key insights into human biology and uncovering novel disease mechanisms. We identified 7 individuals from 4 families with early-onset diabetes (diagnosed aged <5 years) and immune dysregulatory features caused by bi-allelic variants in RNU6ATAC. RNU6ATAC encodes a small nuclear RNA (snRNA) that acts as a catalytic component of the minor spliceosome, a protein-RNA complex that mediates the splicing of ∼700 genes containing U12/minor-type introns. Variant screening of the other 64 minor spliceosome genes in 276 infants with diabetes identified 12 unrelated individuals with bi-allelic disease-causing variants in RNU4ATAC. Bi-allelic pathogenic RNU4ATAC variants are known to cause a variable spectrum of clinical features, which until now did not include diabetes. Clinically, 12/19 RNU6ATAC/RNU4ATAC affected individuals had additional immune dysregulatory features, and 50% of individuals tested were islet-autoantibody positive, strongly supporting an autoimmune etiology for their diabetes. RNA sequencing (RNA-seq) in 3 individuals with bi-allelic RNU6ATAC variants showed a pattern of intron retention in U12-intron-containing genes similar to that seen in RNU4ATAC individuals (n = 3), supporting a shared disease mechanism. Analysis of affected individuals' transcriptomic, methylation, and immune data revealed impaired B cell development and maturation. We conclude that bi-allelic RNU6ATAC variants cause a syndrome of early-onset autoimmune diabetes and immune dysregulation. We further show that infancy-onset diabetes is a feature of RNU4ATAC-opathy. Our work highlights the important role of two snRNAs critical to minor spliceosome function in immune system regulation, providing insights into the pathogenesis of autoimmune diabetes.",
+  "data_availability": "Data and code availabilityAnonymized RNA-seq data are available through application at the European Genome-phenome Archive web portal (https://ega-archive.org). The accession number for the data reported in this paper is EGA Archive: EGAS50000001565. Access to these data will be granted for appropriate use in research and will be governed by the provisions laid out in the terms contained in the data access agreement. All other non-clinical data analyzed during this study are included in this published article and supplemental information. Additional clinical, methylation array, and genotype data can be used to identify individuals and are therefore available through collaboration with experienced teams working on approved studies examining the mechanisms, causes, diagnosis, and treatment of diabetes and other beta cell disorders. Requests for collaboration will be considered by a steering committee following an application to the Genetic Beta Cell Research Bank (https://www.diabetesgenes.org/current-research/genetic-beta-cell-research-bank/). Contact by email should be directed to Prof. Elisa De Franco (e.de-franco@exeter.ac.uk). All requests for access to data will be responded to within 14 days. The code used in the analysis of the data is publicly available on GitHub (https://github.com/JamesR-S/RNU6ATAC_RNU4ATAC_Monogenic_Diabetes).",
+  "datasets": [
+    {
+      "url": "https://ega-archive.org/",
+      "platform": "EGA",
+      "context": "Data and code availabilityAnonymized RNA-seq data are available through application at the European Genome-phenome Archive web portal (https://ega-archive.org). The accession number for the data reported in this paper is EGA Archive: EGAS50000001565. Access to these data will be granted for appropri"
+    },
+    {
+      "url": "https://ega-archive.org/search/EGAS50000001565",
+      "platform": "EGA",
+      "context": "Data and code availabilityAnonymized RNA-seq data are available through application at the European Genome-phenome Archive web portal (https://ega-archive.org). The accession number for the data reported in this paper is EGA Archive: EGAS50000001565. Access to these data will be granted for appropri"
+    },
+    {
+      "url": "https://github.com/JamesR-S/RNU6ATAC_RNU4ATAC_Monogenic_Diabetes",
+      "platform": "GitHub",
+      "context": "Data and code availabilityAnonymized RNA-seq data are available through application at the European Genome-phenome Archive web portal (https://ega-archive.org). The accession number for the data reported in this paper is EGA Archive: EGAS50000001565. Access to these data will be granted for appropri"
+    },
+    {
+      "url": "https://ega-archive.org",
+      "platform": "EGA",
+      "context": "Data and code availabilityAnonymized RNA-seq data are available through application at the European Genome-phenome Archive web portal (https://ega-archive.org). The accession number for the data reported in this paper is EGA Archive: EGAS50000001565. Access to these data will be granted for appropri"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13087456?pdf=render"
+}

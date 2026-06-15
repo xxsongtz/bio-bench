@@ -1,0 +1,30 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Regulatory rewiring drives intraspecies competition in Bacillus subtilis",
+  "doi": "10.1371/journal.pgen.1012128",
+  "openalex_id": "https://openalex.org/W7155077657",
+  "pmcid": "PMC13098898",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012128",
+  "authors": [
+    "Margarita Kalamara",
+    "Alistair Bonsall",
+    "Jonathan Griffin",
+    "Joana Carneiro",
+    "Marek Gierliński",
+    "Lukas Eigentler",
+    "David Stevenson",
+    "Amy Wood",
+    "Michael Porter",
+    "Helge C. Dorfmueller",
+    "Cait E. MacPhee",
+    "James C. Abbott",
+    "Nicola R. Stanley‐Wall"
+  ],
+  "published": "2026-04-21",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1012050.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13098898?pdf=render"
+}

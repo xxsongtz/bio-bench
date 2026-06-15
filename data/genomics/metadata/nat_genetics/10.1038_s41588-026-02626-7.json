@@ -1,0 +1,28 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Genomic analysis of 3,330 accessions provides insights into the evolutionary history and self-incompatibility locus of the Brassica A genome",
+  "doi": "10.1038/s41588-026-02626-7",
+  "openalex_id": "https://openalex.org/W7163890580",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02626-7",
+  "authors": [
+    "Xu Cai",
+    "Z L Zhang",
+    "Lupeng Zhang",
+    "Fengming Li",
+    "YJ Li",
+    "Haixu Chen",
+    "Lichun Chang",
+    "Tingting Zhang",
+    "Jianli Liang",
+    "X Wang",
+    "Jian Wu"
+  ],
+  "published": "2026-06-08",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

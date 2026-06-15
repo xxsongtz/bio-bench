@@ -1,0 +1,32 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Incorporating polygenic risk scores and social determinants of health across populations: Considerations and best practices in research",
+  "doi": "10.1016/j.ajhg.2026.02.007",
+  "openalex_id": "https://openalex.org/W7133491687",
+  "pmcid": "PMC12981347",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.02.007",
+  "authors": [
+    "Sara J. Cromer",
+    "Ewan K. Cobran",
+    "Hari S. Iyer",
+    "Micah R. Hysong",
+    "Luciana Vargas",
+    "Johanna L. Smith",
+    "Iain R. Konigsberg",
+    "David Bogumil",
+    "LáShauntá Glover",
+    "Gillian King",
+    "Leslie A. Lange",
+    "Aniruddh Patel",
+    "Genevieve Wojcik",
+    "Laura Raffield",
+    "David V. Conti"
+  ],
+  "published": "2026-03-04",
+  "abstract": "There is a growing interest in evaluating the intersection of genetic and environmental factors, particularly social determinants of health (SDoH). As both the distributions and associations of genetic and SDoH-related risk vary across populations, a thorough understanding of the interplay of these factors (genetics and SDoH across populations) is necessary for the appropriate design and interpretation of studies examining their combined impact on health outcomes. In this review, we review population descriptors, including self-reported social constructs and genetically defined constructs, highlighting the different concepts they may capture and when it may be appropriate to use them. We discuss the challenges of applying polygenic risk scores (PRSs) to populations distinct in their genetic architecture or social context from the cohort in which they were developed. We provide an overview of conceptual SDoH frameworks and measures at the individual and area levels, discussing how these measures are defined, assessed, utilized, and interpreted in health research. For evaluating SDoH and PRS jointly, we outline analytic considerations, including calculating main-effect estimates, conducting gene-environment interaction studies, testing for mediation, and incorporating these factors into clinical prediction algorithms. When examining across populations, we highlight opportunities and challenges of data harmonization across existing cohorts and biobanks and ethical considerations necessary before embarking on or reporting work in this field. In all cases, we highlight the criticality of basing scientific questions upon well-considered conceptual frameworks arising from prior established relationships between risk factors and disease.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12981347?pdf=render"
+}

@@ -1,0 +1,27 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Alu-mediated RNA duplexes are associated with widespread exon skipping across primate transcriptomes",
+  "doi": "10.1186/s13059-026-04029-7",
+  "openalex_id": "https://openalex.org/W7140305824",
+  "pmcid": "PMC13019944",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04029-7",
+  "authors": [
+    "Hyunbeen Lee",
+    "Xinang Cao",
+    "Guillermo E. Parada",
+    "Jack Daiyang Li",
+    "Ira Alexandra Iosub",
+    "Ulrich Braunschweig",
+    "Kenny Rebelo",
+    "Jernej Ule",
+    "Yue Wan",
+    "Benjamin J. Blencowe"
+  ],
+  "published": "2026-03-25",
+  "abstract": "Alternative splicing patterns have diverged rapidly during vertebrate evolution. By integrating genome-wide predictions of stable RNA duplexes, alternative splicing profiles, and proximity ligation-detection of RNA-RNA interactions, we observe that the majority of long-range intronic RNA duplexes are mediated by inverted Alu-repeat elements, and that these structures are associated with divergent exon skipping patterns in primates. We further observe evidence that the RNA binding proteins HNRNPC, ILF2 and ILF3 directly control Alu duplex-associated alternative splicing levels. Collectively, our results provide evidence that Alu-derived RNA duplexes modulated by RNA binding proteins have contributed to the remarkable divergence in alternative splicing patterns during mammalian evolution.",
+  "data_availability": "Supplementary Information Additional file 1: Supplementary Figures. Contains Fig. S1: Distribution and enrichment analysis of inverted repeat elements. Fig. S2: SPLASH experimental validation of Alu-mediated RNA duplexes. Fig. S3: RBP knockdown and eCLIP analysis, including minigene reporter schematics and HNRNPC depletion experiments. Fig. S4: Evolutionary analysis of repeat elements across species.Additional file 2: Full-length uncropped gel scans for Fig. 1G and Fig. S3G.Additional file 3: Supplementary Tables. An Excel file containing Table S1: eCLIP binding peak enrichment analysis in K562 and HepG2 cells. Table S2: Genome assembly and annotation information for all five analyzed species. Table S3: Contingency tables used to calculate odds ratios.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13019944?pdf=render"
+}

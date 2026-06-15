@@ -1,0 +1,25 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Enhanced semantic classification of microbiome sample origins using large language models (LLMs)",
+  "doi": "10.1093/gigascience/giag015",
+  "openalex_id": "https://openalex.org/W7128739896",
+  "pmcid": "PMC13042274",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag015",
+  "authors": [
+    "Daniela Gaio",
+    "Janko Tackmann",
+    "Eugenio Perez-Molphe-Montoya",
+    "Nicolas Näpflin",
+    "David Patsch",
+    "Lukas Malfertheiner",
+    "Matteo Eustachio Peluso",
+    "Christian von Mering"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Over the past decade, central sequence repositories have expanded significantly in size. This vast accumulation of data holds value and enables further studies, provided that the data entries are well annotated. However, the submitter-provided metadata of sequencing records can be of heterogeneous quality, presenting significant challenges for re-use. Here, we test to what extent large language models (LLMs) can be used to cost-effectively automate the re-annotation of sequencing records against a simplified classification scheme of broad ecological environments with relevance to microbiome studies, without fine-tuning. This effort directly contributes to improving the FAIRness-findability, accessibility, interoperability, and reusability-of microbiome sequencing metadata, thereby enhancing their \"AI readiness\" for downstream computational analyses. RESULTS: We focused on sequencing samples taken from the environment, for which metadata is important. We employed OpenAI Generative Pre-trained Transformer models, and assessed scalability, time- and cost-effectiveness, as well as performance against a diverse, hand-curated benchmark with 1,000 examples that span a wide range of complexity in metadata interpretation. Annotation performance markedly outperformed that of a baseline, manually curated, non-ML keyword-based approach. Changing models (or model parameters) has only minor effects on performance, but prompts need to be carefully designed to match the task. Furthermore, when we compared proprietary OpenAI models with open-weight alternatives (e.g., Qwen, meta-Llama, and Microsoft-Phi-4), we found comparable accuracy for both biome and sub-biome classification, indicating that open-weight architectures can match the performance of proprietary models for large-scale ecological metadata re-annotation. We validated the pipeline with 1,000 hand-curated samples, and we applied the optimized pipeline to 2 million sequencing records from the environment, providing coarse-grained yet standardized sample origin annotations covering the globe. CONCLUSIONS: Our work demonstrates the effective use of LLMs to simplify and standardize annotation from complex biological metadata.",
+  "data_availability": "Data Availability StatementAll data necessary to run the containers can be downloaded from Zenodo [19]. All outputs and results of biome and sub-biome validation and all results from the comparisons performed (biome_subbiome_results*.csv, and biome_subbiome_stats*.csv, respectively) are available under the same Zenodo link. All output from the production run (>2 M samples) is available under the “production” directory, also available under the same Zenodo link. File descriptions are provided. Interactive map figures are downloadable from Zenodo [23, 24].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13042274?pdf=render"
+}

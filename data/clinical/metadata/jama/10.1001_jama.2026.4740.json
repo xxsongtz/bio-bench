@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Hearing Aids for Adults With Mild to Moderate Hearing Loss",
+  "doi": "10.1001/jama.2026.4740",
+  "openalex_id": "https://openalex.org/W7162567055",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.4740",
+  "authors": [
+    "Karina C. De Sousa",
+    "De Wet Swanepoel"
+  ],
+  "published": "2026-05-27",
+  "abstract": "This JAMA Insights discusses hearing aids for adults with mild to moderate hearing loss, including hearing aid function and limitations and prescription vs over-the-counter hearing aid devices.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

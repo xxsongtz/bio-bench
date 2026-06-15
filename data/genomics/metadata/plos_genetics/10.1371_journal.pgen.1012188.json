@@ -1,0 +1,21 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "The stoichiometry of minor-to-major pilins regulates the dynamic activity of the type IVa competence pilus in Vibrio cholerae",
+  "doi": "10.1371/journal.pgen.1012188",
+  "openalex_id": "https://openalex.org/W7163559402",
+  "pmcid": "PMC13249403",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012188",
+  "authors": [
+    "Nicholas D. Christman",
+    "Triana N. Dalia",
+    "Jennifer L. Chlebek",
+    "Ankur B. Dalia"
+  ],
+  "published": "2026-06-04",
+  "abstract": "Type IVa pili (T4aP) are bacterial surface appendages that perform various functions including twitching motility, reversible surface attachment, microcolony formation, surface sensing, and DNA uptake for natural transformation. Pivotal to each of these functions is the ability of T4aP to be dynamically extended and retracted from the cell surface. However, the factors that regulate this dynamic activity remain poorly understood in most systems. To address this question, we employ the competence T4aP from Vibrio cholerae as a model system. T4aP are composed of major and minor pilin subunits, named based on their relative abundance in the pilus filament. Prior work has established that minor pilins form a complex that initiates T4aP assembly. This allows for the subsequent addition of major pilins to the filament, which promotes T4aP extension. Here, we uncover that the stoichiometry of minor-to-major pilins is a crucial determinant of T4aP dynamic activity. Specifically, we show that either 1) overexpressing minor pilins or 2) underexpressing the major pilin results in a dramatic increase in the frequency of T4aP dynamics. These results indicate that the stoichiometry of minor-to-major pilins, not their absolute abundance, is one mechanism that regulates T4aP dynamic activity.",
+  "data_availability": "Data Availability StatementAll relevant data are within the manuscript and its Supporting Information files.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13249403?pdf=render"
+}

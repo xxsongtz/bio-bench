@@ -1,0 +1,20 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In outpatients with COVID-19 during Omicron variant circulation, some antivirals reduce time to recovery",
+  "doi": "10.7326/annals-26-01878-jc",
+  "openalex_id": "https://openalex.org/W7163030539",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01878-jc",
+  "authors": [
+    "Tilemachos Koutouratsas",
+    "Tarek Dammad",
+    "E B Mylonakis"
+  ],
+  "published": "2026-06-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP: [Formula: see text] Infectious Disease: [Formula: see text] Public Health: [Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

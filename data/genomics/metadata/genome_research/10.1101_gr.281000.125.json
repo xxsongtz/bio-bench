@@ -1,0 +1,24 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "A systems view on DNA damage response kinetics in <i>Tetrahymena</i>",
+  "doi": "10.1101/gr.281000.125",
+  "openalex_id": "https://openalex.org/W7125950734",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281000.125",
+  "authors": [
+    "Emily Nischwitz",
+    "Vivien A. C. Schoonenberg",
+    "Rachel Mullner",
+    "Albert Fradera-Sola",
+    "Susanne Zimbelmann",
+    "Joshua J. Smith",
+    "Falk Butter"
+  ],
+  "published": "2026-01-28",
+  "abstract": "A tightly regulated DNA damage response is critical to the overall integrity of the genome. Here, we combine transcriptomics and proteomics to study DNA damage response kinetics across well-established treatments in the ciliate Tetrahymena thermophila . This extensive data set containing six conditions (HU, MMS, IR, HP, cisplatin, and UV) and seven time points (from 0 to 8 h) integrates over 250 paired transcriptome and proteome measurements. We observe upregulation of known DNA repair proteins as well as a global dynamic response of not yet characterized transcripts and proteins. Using artificial neural networks, we classify different expression trends in response to the damaging agents. These networks reveal both a core and specific global dynamic response to the different genotoxic stressors, highlighting unexpected pathway crosstalk. In addition to the comprehensive analysis presented here, the data can be explored via an accessible user interface. Ultimately, our study provides novel insights into the DNA damage response kinetics in Tetrahymena .",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

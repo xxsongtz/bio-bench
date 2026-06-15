@@ -1,0 +1,19 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "In critically ill adults, accuracy of pulse oximeters for detecting hypoxemia varied by skin tone",
+  "doi": "10.7326/annals-26-01044-jc",
+  "openalex_id": "https://openalex.org/W7160327251",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01044-jc",
+  "authors": [
+    "Anthony A. Donato",
+    "Roopika Reddy"
+  ],
+  "published": "2026-05-01",
+  "abstract": "CLINICAL IMPACT RATINGS: GIM/FP/GP:[Formula: see text] Critical Care:[Formula: see text] Pulmonology:[Formula: see text].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

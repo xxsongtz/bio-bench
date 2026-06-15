@@ -1,0 +1,26 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Cagrilintide–semaglutide (CagriSema) as an add-on to basal insulin in adults with type 2 diabetes (REIMAGINE 3): a randomised, double-blind, placebo-controlled, multicentre, phase 3 study",
+  "doi": "10.1016/s0140-6736(26)01022-6",
+  "openalex_id": "https://openalex.org/W7163822046",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)01022-6/fulltext",
+  "authors": [
+    "Julio Rosenstock",
+    "LIANA K. BILLINGS",
+    "Reena Gajria",
+    "FRANCESCO GIORGINO",
+    "Nanna B. Johansen",
+    "Klara R Klein",
+    "Usha K Thamattoor",
+    "John B Buse",
+    "Akshay B Jain"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,33 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Implications of the FDA’s new plausible mechanism framework for the development of a personalized in vivo prime editing platform",
+  "doi": "10.1016/j.ajhg.2026.03.018",
+  "openalex_id": "https://openalex.org/W7147344559",
+  "pmcid": "PMC13058825",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.03.018",
+  "authors": [
+    "Emily Feierman",
+    "Madelynn N. Whittaker",
+    "Aidan Quigley",
+    "Dominique L. Brooks",
+    "P. McVeigh",
+    "Angela X. Nan",
+    "Alvin Hsu",
+    "Hooda Said",
+    "Ousamah Younoss Soliman",
+    "Ryan C Giovenco",
+    "Beverly L. Davidson",
+    "Mohamad‐Gabriel Alameh",
+    "David R. Liu",
+    "Xiao Wang",
+    "Kiran Musunuru",
+    "Rebecca C. Ahrens-Nicklas"
+  ],
+  "published": "2026-03-31",
+  "abstract": "In February 2026, the US Food and Drug Administration (FDA) published a draft guidance on a new plausible mechanism framework for the development and approval of individualized therapies for genetic conditions. Here, we report initial proof-of-concept studies supporting a customizable prime editing platform geared to the treatment of 7 urea cycle disorders (UCDs) and other liver-centered disorders, as well as the outcome of a formal meeting with the FDA to discuss the use of the platform in an \"umbrella-of-umbrellas\" clinical trial including subjects with any of the 7 UCDs. We anticipate our findings will be of interest to academic investigators and industry sponsors who wish to pursue expeditious FDA approvals of therapies for ultra-rare diseases using the plausible mechanism framework.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13058825?pdf=render"
+}

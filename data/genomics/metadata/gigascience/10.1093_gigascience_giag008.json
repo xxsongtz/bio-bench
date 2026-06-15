@@ -1,0 +1,18 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "MBGC2: Boosting compression via efficient encoding of approximate matches in genome collections",
+  "doi": "10.1093/gigascience/giag008",
+  "openalex_id": "https://openalex.org/W7125209175",
+  "pmcid": "PMC12934354",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag008",
+  "authors": [
+    "Tomasz Kowalski"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: FASTA is the primary format for representing DNA, RNA, and protein sequences. While progress has been made, specialized FASTA collection compressors still struggle with practical limitations and inconsistent performance across different datasets, hindering effective storage and transfer of large genomic datasets. RESULTS: We present an enhanced version of the Multiple Bacteria Genome Compressor (MBGC), a high-throughput, in-memory algorithm for compressing genome collections. It relies on information about maximum exact matches in the compressed set to identify possibly long approximate matches. It encodes them even when they partially overlap, boosting the compression ratio by an average of 14% across bacterial datasets, while the reengineered multithreaded decoding speeds up decompression compared to its predecessor by around 40%. The compression ratio improvement is even more pronounced on other collections, reaching 18% for Homo sapiens and up to 55% for Saccharomyces paradoxus. MBGC2 performs consistently across diverse datasets and introduces practical features to ease data management, such as archive appending, repacking, fast content listing, and flexible decompression options. Benchmark tests covering nucleotide-based bacterial, viral, and human genome collections show that MBGC2 combines compression efficiency and processing speed. The tool supports working with single genomes or amino acid collections but does not guarantee such high performance in these cases. CONCLUSIONS: MBGC2 addresses critical limitations in genome collection compression by delivering reliable performance, improved compression ratios, and enhanced usability features. The consistent efficiency across diverse genomic datasets makes it a versatile tool for managing the growing volume of genomic data in research and clinical settings. The balance between compression ratio and speed positions MBGC2 as a practical solution for the storage and transfer of large genomic collections.",
+  "data_availability": "Data AvailabilityAll supporting data are available in the GigaScience repository, GigaDB [65].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12934354?pdf=render"
+}

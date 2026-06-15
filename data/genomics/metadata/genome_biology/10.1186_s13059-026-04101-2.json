@@ -1,0 +1,25 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Genome assemblies of the liverwort Blasia pusilla uncover a well-defined pseudoautosomal region on homomorphic UV sex chromosomes",
+  "doi": "10.1186/s13059-026-04101-2",
+  "openalex_id": "https://openalex.org/W7161536085",
+  "pmcid": "PMC13182070",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04101-2",
+  "authors": [
+    "Yuling Yue",
+    "Gaurav Sablok",
+    "Xiaolan He",
+    "Jaakko Hyvönen",
+    "Shanshan Dong",
+    "Giacomo Potente",
+    "Yang Liu",
+    "Péter Szövényi"
+  ],
+  "published": "2026-05-18",
+  "abstract": "BACKGROUND: Sex chromosomes evolve from autosomes and are expected to be initially homomorphic, though they may become heteromorphic over time. In diploid systems, one sex chromosome often degenerates, whereas homomorphy should persist longer in organisms with haploid UV sex chromosomes. Intriguingly, both homomorphic and heteromorphic UV sex chromosomes are prevalent in liverworts, yet the genomic structure and evolutionary origins of homomorphic sex chromosomes remain unexplored. RESULTS: We investigate the structure and gene content of the homomorphic UV sex chromosomes of the liverwort Blasia pusilla. We uncover a previously undescribed organization comprising a large recombining pseudoautosomal region (PAR) and a terminal, non-recombining sex-determining region (SDR) on both U and V chromosomes. Notably, the SDR of Blasia pusilla is homologous to the compact SDR of the heteromorphic UV chromosomes in Marchantia polymorpha, a liverwort species lacking well-defined PARs. CONCLUSIONS: Our results show that the UV sex chromosomes of Blasia pusilla have a well-defined SDR and a PAR. We hypothesize that this organization is more prevalent in the homomorphic UV sex chromosomes of liverworts than previously expected and could potentially represent an ancestral feature of the Marchantiidae subclass. However, we cannot exclude the possibility of an origin via fusion between an autosome and a micro-sex chromosome, similar to the UV chromosomes of Marchantia polymorpha. Our study has significant implications for understanding sex chromosome evolution in plants possessing a UV sex-determining system.",
+  "data_availability": "Supplementary Information Additional file 1: Table S1. Information on the Blasia pusilla accessions sequenced. Table S2. Raw and filtered read data used to assemble the B. pusilla genomes. Table S3. Genome size estimates and assembly statistics of the B. pusilla assemblies used. Table S4. Genome annotation statistics and BUSCO assessment of the two B. pusilla genomes. Table S5. Repeat annotation of the two B. pusilla strains and that of Marchantia polymorpha. Table S6. Proteomes used for comparative orthogroup analysis of B. pusilla and other liverworts species. Table S7. Homologs of M. polymorpha U- and V-linked genes in the B. pusilla male and female genomes. Table S8. M. polymorpha homologs of B. pusilla SDR genes not homolgous to M. polymorpha gametologs and UV-specific genes. Table S9. EggNOG-mapper annotatiion of B. pusilla genes. Table S10. Pairwise estimates of Ka, Ks, and Ka/Ks for male and female gene pairs in B. pusilla.Additional file 2: Fig. S1. Genome size estimates of the B. pusilla genomes. Fig. S2. Hi-C contact maps for the B. pusilla assemblies. Fig. S3. Comparison of structural variation between the two B. pusilla genomes. Fig. S4. Distribution of telomeric repeats in the two B. pusilla genomes. Fig. S5. Syntenic depth analysis of the B. pusilla, Finland, male and the Marchantia polymorpha genomes. Fig. S6. Structural characteristics of the PAR compared with autosomes, Bp_5, and the SDR in the Blasia pusilla male accession. Fig. S7. The PAR of B. pusilla is enriched for orphan genes. Fig. S8. Abundance of TE classes on the chromosomes of B. pusilla, Finland, male strain. Fig. S9. Phylogenetic trees of the 20 M. polymorpha gametolog pairs, their homologs in B. pusilla, and other liverworts. Fig. S10. Repeat landscapes for the B. pusilla genome.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13182070?pdf=render"
+}

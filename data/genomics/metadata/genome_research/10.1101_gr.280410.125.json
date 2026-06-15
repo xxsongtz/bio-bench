@@ -1,0 +1,23 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "scSHEFT enables multiomics label transfer from scRNA-seq to scATAC-seq through dual alignment",
+  "doi": "10.1101/gr.280410.125",
+  "openalex_id": "https://openalex.org/W7124989719",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280410.125",
+  "authors": [
+    "Zhitao Huang",
+    "Ruiqing Zheng",
+    "Pengzhen Jia",
+    "Xuhua Yan",
+    "Jinmiao Chen",
+    "Min Li"
+  ],
+  "published": "2026-01-20",
+  "abstract": "Currently, with the emergence of abundant single-cell multiomics data, there is a trend where labels are transferred from well-annotated scRNA-seq data to less-annotated omics data, such as scATAC-seq. This approach leverages the gene expression profiles available in scRNA-seq to help annotate common cell types and even novel cell types for other omics data. However, the heterogeneous features between scRNA-seq and scATAC-seq pose challenges for identifying different cell types, which hinders the discovery of novel types. In this study, we propose a new label transfer tool scSHEFT, which simultaneously considers gene expression count data, peak count data, and Gene Activity Scores as inputs to bridge the gap of heterogeneous features. Specifically, we transform scATAC-seq data into Gene Activity Scores based on prior knowledge to harmonize heterogeneous features. As the feature transformation would result in information loss, we introduce the raw ATAC-seq embeddings to preserve the original information. To achieve a balance between interomics alignment and intraomics heterogeneity, we propose a dual alignment strategy. Specifically, scSHEFT employs an anchor-based approach to align interomics anchor pairs and a contrastive-based strategy to preserve cellular heterogeneity within each omics layer. Benchmarking scSHEFT against 11 state-of-the-art methods across seven data sets demonstrates its superiority in handling data sets of varying scales and technical noises.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,23 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Dynamic body size evolution during speciation of predatory cichlid fishes in the Lake Malawi superradiation",
+  "doi": "10.1101/gr.281193.125",
+  "openalex_id": "https://openalex.org/W7160304494",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281193.125",
+  "authors": [
+    "Liandong Yang",
+    "Holly Scott",
+    "Benjamin P. Ngatunga",
+    "Asilatu Shechonge",
+    "George F. Turner",
+    "Martin J. Genner"
+  ],
+  "published": "2026-05-01",
+  "abstract": "Evolutionary divergence in body size is common in animal adaptive radiations and is often associated with differences in key ecological traits, including habitat use and prey consumption. Here we characterize a notable case of body size–associated adaptive radiation in a group of predatory open water cichlid fish species from the Lake Malawi catchment. Using whole-genome sequences, we show that body size differences have evolved multiple times in the focal genus, Rhamphochromis , and that the group possesses well-defined signals of ancient interspecific hybridization. We identify genetic variants strongly associated with body size and show that these variants are connected to genes enriched for functions in vertebrate skeletal and nervous system development. We focus our analyses on two species of Rhamphochromis endemic to Lake Kingiri, a small (600 m diameter) crater lake geographically isolated from the main body of Lake Malawi but within the catchment. We show that these two ecomorphologically divergent sympatric species—one small-bodied, the other larger-bodied—share a unique common ancestor and diverged from one another ∼2000 years ago. We demonstrate strong directional selection focused on the larger-bodied Kingiri species, specifically on genetic variants connected to genes with anatomical development and nervous system function. Collectively, these results are supportive of body size–associated speciation taking place rapidly in the Lake Malawi cichlid fish superradiation. We conclude that body size–associated genetic variants have been important targets of selection during large-scale cichlid fish diversification, including in a crater lake sympatric speciation context.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

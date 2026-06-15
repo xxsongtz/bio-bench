@@ -1,0 +1,29 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "The relationship between psychological stress and SARS-CoV-2 nucleocapsid-antibody response following natural infection: longitudinal findings from the Aegis study",
+  "doi": "10.1093/aje/kwag048",
+  "openalex_id": "https://openalex.org/W7134071593",
+  "pmcid": "PMC13231864",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag048",
+  "authors": [
+    "Erika T. Beidelman",
+    "Ashley Judge",
+    "David B. Allison",
+    "Stephanie Dickinson",
+    "Lilian Golzarri Arroyo",
+    "Anna L. M. Macagno",
+    "Michael J. Ricciardi",
+    "Jon Macy",
+    "Stanley Perlman",
+    "Christina Ludema",
+    "Kevin C Maki",
+    "Molly Rosenberg"
+  ],
+  "published": "2026-03-04",
+  "abstract": "Psychological stress can cause diminished immune response to infectious challenges. The extent this holds true during severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection and the modifying effect of vaccination status is untested. We explored these relationships in a non-random sample standardized to the US adult population. Across 2178 participants in the Aegis study (2021-2022), we identified 507 eligible laboratory-confirmed SARS-CoV-2 infections. We estimated the natural log of nucleocapsid-binding antibody absorbance (N-antibody) at study visits up to 225 days following a positive SARS-CoV-2 test. Linear mixed effects models were fit to estimate the association of baseline perceived stress and, separately, allostatic load with N-antibody trajectories. Standardization was performed using iterative post-stratification weighting. Consistently, lower stress groups had higher N-antibody response. Low perceived stress was associated with greater antibody response up to 26 days post-positive test (P = .047) while low allostatic load was associated with greater antibody response up to 24 days (P = .049). Pre-infection vaccination modified the relationship between stress and N-antibody trajectories, where the observed relationships attenuated to the null for vaccinated individuals (P = .031). Overall, we found consistent evidence that high stress was associated with reduced N-antibody response following SARS-CoV-2 infection and that vaccination may narrow the antibody response across high versus low stress groups.",
+  "data_availability": "Data Availability StatementAnonymized data are available upon request.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231864?pdf=render"
+}

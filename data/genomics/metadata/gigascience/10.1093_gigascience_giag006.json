@@ -1,0 +1,30 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "SpaceBF: spatial coexpression analysis using Bayesian fused approaches in spatial omics datasets",
+  "doi": "10.1093/gigascience/giag006",
+  "openalex_id": "https://openalex.org/W7124995059",
+  "pmcid": "PMC12954175",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag006",
+  "authors": [
+    "Souvik Seal",
+    "Brian Neelon"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Advances in spatial omics enable measurement of genes (spatial transcriptomics) and peptides, lipids, or N-glycans (mass spectrometry imaging) across thousands of locations within a tissue. While detecting spatially variable molecules is a well-studied problem, robust methods for identifying spatially varying co-expression between molecule pairs remain limited. We introduce SpaceBF, a Bayesian fused modeling framework that estimates co-expression at both local (location-specific) and global (tissue-wide) levels. SpaceBF enforces spatial smoothness via a fused horseshoe prior on the edges of a predefined spatial adjacency graph, allowing large, edge-specific differences to escape shrinkage while preserving overall structure. In extensive simulations, SpaceBF achieves higher specificity and power than commonly used methods that leverage geospatial metrics, including bivariate Moran's I and Lee's L. We also benchmark the proposed prior against standard alternatives, such as intrinsic conditional autoregressive and Matérn priors. Applied to spatial transcriptomics and proteomics datasets, SpaceBF reveals cancer-relevant molecular interactions and patterns of cell-cell communication (e.g., ligand-receptor signaling), demonstrating its utility for principled, uncertainty-aware co-expression analysis of spatial omics data.",
+  "data_availability": "Data Availability StatementThe melanoma and cSCC datasets are publicly available: (1) cutaneous melanoma [39, 230] with sample ID “ST_mel1_rep2” and (2) cSCC [163, 231] with sample ID “GSM4284236 P6_cSCC_scRNA”. The spatial proteomics dataset is available on Zenodo [232]. The datasets are also provided in.rda format within the GitHub package.",
+  "datasets": [
+    {
+      "url": "https://zenodo.org/records/8215682",
+      "platform": "Zenodo",
+      "context": "230. Melanoma dataset, Zenodo. https://zenodo.org/records/8215682. Accessed 5 January 2026. 10.3390/cancers17152476."
+    },
+    {
+      "url": "https://zenodo.org/records/15866928",
+      "platform": "Zenodo",
+      "context": "232. Spatial proteomics dataset, Zenodo. https://zenodo.org/records/15866928. Accessed 5 January 2026. 10.1038/s41592-024-02546-6."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12954175?pdf=render"
+}

@@ -1,0 +1,25 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Unveiling heat vulnerability of older adults: an assessment of emergency hospital admissions in Switzerland",
+  "doi": "10.1093/ije/dyag044",
+  "openalex_id": "https://openalex.org/W7152598933",
+  "pmcid": "PMC13064978",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag044",
+  "authors": [
+    "Sujung Lee",
+    "Ana Maria Vicedo-Cabrera"
+  ],
+  "published": "2026-02-18",
+  "abstract": "BACKGROUND: Older adults are highly vulnerable to heat, yet how individual characteristics modulate its effects remains unclear. We assessed heat-related emergency hospital admission (EHA) risk across subpopulations of older adults receiving home care services in Switzerland (2019-2022). METHODS: We analysed patient-level EHA data linked to daily maximum temperature by MedStat regions of residence. We employed a case time series design with quasi-Poisson regression and distributed lag non-linear models to examine heat-related EHA risk, stratifying by individual characteristics, including sociodemographic factors, pre-existing health conditions, primary diagnosis, and levels of dependency and social interaction. RESULTS: The overall heat-related EHA risk was 1.12 (95% confidence interval (CI): 1.04-1.20) (at 99th percentile vs minimum temperature percentile risk). Males (1.16; 1.04-1.29) generally showed higher heat-related EHA risk than females (1.09; 0.98-1.20), except among those aged ≥85 years (females 1.16; 1.00-1.34 vs males 1.06; 0.90-1.26). Regarding functional capacity, females requiring assistance with daily tasks had an increased heat-related EHA risk, whereas males showed the opposite trend, with higher risk among those who were independent. Sex-specific analyses revealed that anxiety and dementia/Alzheimer's disease were risk factors for females, whereas cancer, chronic obstructive pulmonary disease, and coronary heart disease were risk factors for males. Joint stratification by pre-existing health conditions and primary diagnosis showed that individuals with pre-existing cancer had higher risks of admission for circulatory, genitourinary, infectious, and endocrine/metabolic causes during heat exposure. CONCLUSION: Our results show that older individuals are not equally vulnerable to heat, underscoring the need for targeted public health interventions to protect high-risk older adults.",
+  "data_availability": "Data Availability StatementThe data were analysed under a user agreement with the Federal Statistical Office of Switzerland and cannot be made publicly available. However, a sample of the R code to reproduce the main analysis is provided in the GitHub repository of the corresponding author (https://github.com/anavica).",
+  "datasets": [
+    {
+      "url": "https://github.com/anavica",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe data were analysed under a user agreement with the Federal Statistical Office of Switzerland and cannot be made publicly available. However, a sample of the R code to reproduce the main analysis is provided in the GitHub repository of the corresponding author (https://"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13064978?pdf=render"
+}

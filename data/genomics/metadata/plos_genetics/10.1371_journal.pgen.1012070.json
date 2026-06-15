@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Alanine-scanning mutagenesis library of MreB reveals distinct roles for regulating cell shape and viability",
+  "doi": "10.1371/journal.pgen.1012070",
+  "openalex_id": "https://openalex.org/W7134241035",
+  "pmcid": "PMC12991368",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012070",
+  "authors": [
+    "Suman Maharjan",
+    "Ryan Sloan",
+    "Jada Lusk",
+    "Rose Bevienguevarr",
+    "Jacob Surber",
+    "Randy M. Morgenstein"
+  ],
+  "published": "2026-03-09",
+  "abstract": "The bacterial actin-homolog MreB is a crucial component of the Rod-system (elongasome) that maintains rod shape in many bacteria. It is localized beneath the cytoplasmic membrane, where it organizes the elongasome complex. Depletion or deletion of mreB results in loss of rod shape and cell death; however, the mechanism of how MreB operates is not known. Past studies have reported that mutations in mreB cause varying degrees of cell shape and size alterations based on the type and position of the substitution. To better understand the role of MreB in rod shape formation we have taken the first truly systematic approach by replacing the native copy of mreB with an alanine-scanning mutagenesis library. Surprisingly, we observed stably growing spherical mutants that have lost MreB's function(s) for shape regulation without losing viability. Hence, MreB has vital functions related to growth in addition to shape maintenance that can be separated. In support of this, rod shape suppressor analysis of these spherical mutants only revealed reversions or intragenic mreB mutations, suggesting that MreB is indispensable for rod shape. Additionally, our results imply the elongasome is no longer active in these strains, suggesting a novel way for rod shaped bacteria to synthesize cell wall.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12991368?pdf=render"
+}

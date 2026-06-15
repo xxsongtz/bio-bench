@@ -1,0 +1,24 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Beyond Black and White: relationships between segregation, environmental burden, and birth outcomes among Black and Latino populations",
+  "doi": "10.1093/aje/kwag051",
+  "openalex_id": "https://openalex.org/W7134237214",
+  "pmcid": "PMC13231846",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag051",
+  "authors": [
+    "Melissa Fiffer",
+    "Aaron Lilienfeld",
+    "Dominique Zephyr",
+    "Joshua Tootoo",
+    "Abdul‐Nasah Soale",
+    "Mercedes A. Bravo",
+    "Marie Lynn Miranda"
+  ],
+  "published": "2026-03-06",
+  "abstract": "Segregation measures over time likely mask the movement of Latinos into predominantly non-Hispanic Black (NHB) areas. Due to systematic disinvestment, the co-location of NHB and Latinos may correlate with environmental and social stressors. We construct a combined racial isolation (RI) measure for Blacks and Latinos for the 72 246 contiguous US census tracts. We compare trends (1990-2015) in RI of NHB individuals and RI of NHB and Hispanic individuals (RI-NHB + H). We estimate correlations between RI-NHB + H and Centers for Disease Control and Prevention Environmental Justice Index (EJI) components. We assess associations between EJI, RI-NHB + H, and birthweight percentiles using North Carolina detailed birth records (n = 504 363; 2015-2019). Between 1990 and 2015, RI-NHB + H and RI-NHB increased in most (88.7%) and the majority (69.1%) of US census tracts, respectively. The largest local, spatial correlations between RI-NHB + H and EJI occurred in the southeast, southwest, and parts of the west coast, where both are high. For NHB and non-Hispanic White mothers, the association between EJI and birthweight percentiles was increasingly negative at higher levels of RI-NHB + H. Among Hispanic mothers, the association was negative at mid RI levels, but not at high RI levels. Our results underscore the changing nature of segregation in the US and illuminate cumulative impacts experienced by NHB and Latino populations on reproductive health. This article is part of a Special Collection on Latino Health.",
+  "data_availability": "Data Availability StatementThe authors do not have permission to share birth record data. CDC EJI data are available from https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html. Racial isolation (RI) measures are available upon request from the authors.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13231846?pdf=render"
+}

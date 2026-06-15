@@ -1,0 +1,25 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "RNA Polymerase III subunit Polr3a is required for craniofacial cartilage and bone development in zebrafish",
+  "doi": "10.1371/journal.pgen.1012164",
+  "openalex_id": "https://openalex.org/W7163886982",
+  "pmcid": "",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012164",
+  "authors": [
+    "Bailey T. Lubash",
+    "Roxana Gutierrez",
+    "Nicole Hansen",
+    "Kade Fink",
+    "Colette A. Hopkins",
+    "Lauren B. Sands",
+    "Jessica C. Nelson",
+    "Kristin E.N. Watt"
+  ],
+  "published": "2026-06-08",
+  "abstract": "Transcription by RNA Polymerase III (Pol III) is essential for ribosome biogenesis and translation in all cells, but pathogenic variants in genes encoding subunits of Pol III lead to tissue-specific phenotypes including craniofacial differences. To understand the function of Pol III in craniofacial development, we examined polr3a mutant zebrafish. These mutants display hypoplasia of the neural crest cell-derived craniofacial cartilage and bone but, surprisingly, no significant changes were observed in neural crest cell proliferation or survival during embryogenesis. At larval stages, increased cell death was observed throughout the head, including in the craniofacial cartilage. These changes coincide with reduced transcription of transfer RNAs and reduced ribosome biogenesis in polr3a mutant zebrafish. To determine tissue-specific transcriptional changes, we performed single-cell RNA-sequencing. Analysis revealed both global and cartilage-specific changes, including upregulation of tp53. However, Tp53 inhibition alone was not sufficient to rescue craniofacial cartilage and bone, indicating that additional factors are important to support cartilage and bone growth in polr3a mutants. Altogether, our study provides new mechanistic insights into the functions of Pol III in craniofacial development.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,33 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "A preregistered, open pipeline for early cerebral palsy risk assessment from infant videos",
+  "doi": "10.1093/gigascience/giag003",
+  "openalex_id": "https://openalex.org/W7125178640",
+  "pmcid": "PMC13152017",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag003",
+  "authors": [
+    "Melanie Segado",
+    "Laura A. Prosser",
+    "Andrea F. Duncan",
+    "Michelle J Johnson",
+    "Konrad P. Körding"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Cerebral palsy (CP), affecting approximately 1 in 500 children due to abnormal brain development, impacts movement control. Early risk assessment via the general movements assessment (GMA) at 3-4 months is highly predictive for CP but relies on trained clinicians. Machine-learning-based approaches for predicting GMA score from video have shown considerable promise, but typically rely on dataset-specific preprocessing, custom feature sets, and manually designed model pipelines, which make external benchmarking more difficult. This, combined with strict privacy constraints on sharing data, makes it challenging to train and evaluate models across datasets, which is important for assessing clinical utility. There is therefore a need to develop approaches that will work across different datasets to enable multi-site dataset aggregation and model training. To address this gap, we developed an end-to-end pipeline that uses off-the-shelf pose estimation, general-purpose feature extraction, and automated machine learning-none of which are tuned to a specific dataset. We applied this approach to a newly generated large dataset of 1053 infants (with approximately 10-12% positive class for adverse GMA outcome, drawn from a high-risk clinical cohort) within a preregistered study design. Model performance was evaluated on a strict \"lock-box\" test set, which remained untouched during any phase of model development or preprocessing optimization, and only used for evaluation once the final model and pipeline had been preregistered. The developed model achieved moderate predictive accuracy for clinician-assessed GMA scores (area under the receiver operating characteristic curve, ROC-AUC = 0.77; area under the precision-recall curve, PR-AUC = 0.41). The moderate accuracy is noteworthy given the 10-12% positive class prevalence, and power-law scaling of ROC-AUC as a function of increasing dataset size. By releasing de-identified feature data and open-source code, and simplifying the training pipeline using AutoML, our work establishes essential groundwork for future robust, globally relevant CP screening tools suitable for low-resource settings.",
+  "data_availability": "Data availabilityThe dataset supporting the results of this article is available on the OSF repository and contains participant IDs, data splits, movement features, and clinical scores [33]. In accordance with ethics guidelines and institutional review board (IRB) approvals from the University of Pennsylvania (Penn) and the Children’s Hospital of Philadelphia, study data containing identifiable information are subject to strict handling protocols. Raw videos can only be processed on-site at CHOP and are not shareable externally. Similarly, raw pose-estimates are classified as protected health information (PHI) by the Penn and CHOP IRBs and are therefore not publicly available. Researchers interested in accessing the raw pose estimate time-series data can request to be added to the IRB protocol by contacting the corresponding author (prosserl@chop.edu). This process requires completion of mandatory training in HIPAA regulations and relevant clinical research practices. Additional screening by the Penn or CHOP may also be required. The computed movement features from this study, along with a dataset containing features computed over a 2-s sliding window to preserve temporal information, are available on the project’s OSF preregistration site [33]. For methodological transparency, the pose estimate data from the YouTube-8M subset (94 infants), which was used in selecting our pose estimation algorithm are also available on Figshare [48].",
+  "datasets": [
+    {
+      "url": "https://doi.org/10.17605/OSF.IO/SD6FA",
+      "platform": "OSF",
+      "context": "33. Segado M . Update: predicting clinical assessments of infants’ risk of neuromotor disease from 2-dimensional videos. 2023. 10.17605/OSF.IO/SD6FA."
+    },
+    {
+      "url": "https://github.com/KordingLab/Infant_movement_assessment",
+      "platform": "GitHub",
+      "context": "48. Segado M, Chambers C, Seethapathi N, et al. Infant movement assessment: update. 2024. https://github.com/KordingLab/Infant_movement_assessment."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13152017?pdf=render"
+}

@@ -1,0 +1,24 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Response to: Incidence of stroke in Switzerland",
+  "doi": "10.1093/ije/dyag003",
+  "openalex_id": "https://openalex.org/W7128177010",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag003",
+  "authors": [
+    "Martin Hänsel",
+    "Emanuel Mauch",
+    "Charlotte Micheloud",
+    "Andreas R. Luft",
+    "K. Nedeltchev",
+    "Marcel Arnold",
+    "Susanne Wegener"
+  ],
+  "published": "2026-01-02",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

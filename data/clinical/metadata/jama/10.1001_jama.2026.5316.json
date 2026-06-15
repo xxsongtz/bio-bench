@@ -1,0 +1,20 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Coffee, Tea, and Cognitive Function",
+  "doi": "10.1001/jama.2026.5316",
+  "openalex_id": "https://openalex.org/W7163418444",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.5316",
+  "authors": [
+    "Luis Schiappacasse",
+    "Olivier Rouaud",
+    "Andreas F. Hottinger"
+  ],
+  "published": "2026-06-03",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

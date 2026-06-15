@@ -1,0 +1,34 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Benchmarking of sequencing technologies defines optimal strategies for genetic variants detection in a human genome",
+  "doi": "10.1186/s13059-026-04048-4",
+  "openalex_id": "https://openalex.org/W7151868336",
+  "pmcid": "PMC13072666",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04048-4",
+  "authors": [
+    "Robert Eveleigh",
+    "Sarah J. Reiling",
+    "José Héctor Gálvez",
+    "Mathieu Bourgey",
+    "Jiannis Ragoussis",
+    "Guillaume Bourque"
+  ],
+  "published": "2026-04-08",
+  "abstract": "BACKGROUND: Advances in sequencing technologies continue to improve the resolution and completeness with which human genetic variation can be characterized. Short-read sequencing remains widely used due to its high base accuracy, throughput, and cost efficiency; however, its limited ability to resolve repetitive and structurally complex regions has accelerated adoption of long-read sequencing platforms, including those from Pacific Biosciences (PacBio) and Oxford Nanopore Technologies (ONT). RESULTS: We systematically compared sequencing technologies and variant calling pipelines for small variants and structural variants across diverse genomic contexts and sequencing depths. Short-read sequencing combined with DRAGEN achieved high accuracy for single-nucleotide variants (SNVs) and indels in well-mapped and moderately complex regions but showed reduced sensitivity and completeness for structural variant detection. In contrast, long-read sequencing platforms demonstrated clear advantages in detecting structural variants and resolving small variants in difficult genomic regions, although challenges remain in specific indel-prone sequence contexts. Among long-read pipelines, PacBio Revio with DeepVariant achieved the highest SNV and indel accuracy genome-wide, while ONT R10 with DeepVariant performed particularly well in clinically relevant loci. Structural variant detection was dominated by long-read optimized callers, with SVIM and Sawfish performing best for PacBio, and Sniffles2 and CuteSV2 for ONT, consistently outperforming short-read-based methods across variant classes and sizes. Coverage analyses indicated that long-read sequencing reached accuracy saturation between 20 × and 45 × , whereas short-read sequencing required more than 60 × coverage to approach maximal genome completeness. CONCLUSIONS: These results provide practical guidance for platform and pipeline selection. Long-read sequencing enables more comprehensive detection and resolution of structural variants and variation in complex genomic regions, while short-read sequencing remains a cost-effective and scalable solution for high-throughput genotyping and clinically focused applications.",
+  "data_availability": "Data Availability StatementAll raw alignment files generated in this study are available through European Nucleotide Archive (ENA) under project accession PRJEB109257 [62]. SNV/indel and structural variant (SV) VCF files, along with their corresponding benchmarking outputs generated using hap.py and truvari, are available on Zenodo at: https://zenodo.org/records/18868532 under the MIT license [63].In addition, the processed small variant benchmarking results are publicly accessible through an interactive dashboard at: https://varbench-dashboard.c3g-app.sd4h.ca. This resource will be periodically updated as new software versions and additional variant callers become available, with future development planned to incorporate structural variant (SV) benchmarking results.All raw alignment files generated in this study are available through European Nucleotide Archive (ENA) under project accession PRJEB109257 [62]. SNV/indel and structural variant (SV) VCF files, along with their corresponding benchmarking outputs generated using hap.py and truvari, are available on Zenodo at: (https://zenodo.org/records/18868532) under the MIT license [63]. In addition, the processed small variant benchmarking results are publicly accessible through an interactive dashboard at: (https://varbench-dashboard.c3g-app.sd4h.ca). This resource will be periodically updated as new software versions and additional variant callers become available, with future development planned to incorporate structural variant (SV) benchmarking results.",
+  "datasets": [
+    {
+      "url": "https://zenodo.org/records/18868532",
+      "platform": "Zenodo",
+      "context": "Data Availability StatementAll raw alignment files generated in this study are available through European Nucleotide Archive (ENA) under project accession PRJEB109257 [62]. SNV/indel and structural variant (SV) VCF files, along with their corresponding benchmarking outputs generated using hap.py and"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/ena/browser/view/PRJEB109257",
+      "platform": "ENA",
+      "context": "62.Robert JM, Eveleigh Sarah J, Reiling J, Hector Galvez, Mathieu Bourgey, Jiannis Ragoussis, Guillaume Bourque. Benchmarking of sequencing technologies defines optimal strategies for genetic variants detection in a human genome. European Nucleotide Archive (ENA). 2026. https://www.ebi.ac.uk/ena/bro"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13072666?pdf=render"
+}

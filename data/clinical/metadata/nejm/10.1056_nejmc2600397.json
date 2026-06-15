@@ -1,0 +1,24 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Dulaglutide-Associated Choroidal Lymphoid Hyperplasia",
+  "doi": "10.1056/nejmc2600397",
+  "openalex_id": "https://openalex.org/W7160982793",
+  "pmcid": "PMC13215208",
+  "url": "https://www.nejm.org/doi/10.1056/nejmc2600397",
+  "authors": [
+    "Jasmine H. Francis",
+    "Robin B. Mendelsohn",
+    "Julia Canestraro",
+    "Lisa R. Koenig",
+    "Peter E. Weseley",
+    "David H. Abramson",
+    "Lorenzo Falchi"
+  ],
+  "published": "2026-05-13",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13215208?pdf=render"
+}

@@ -1,0 +1,22 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Estimates of vaccine effectiveness against measles and mumps: 14 years follow-up of a large cohort in Wales, UK",
+  "doi": "10.1093/ije/dyag083",
+  "openalex_id": "https://openalex.org/W7163753598",
+  "pmcid": "PMC13242217",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag083",
+  "authors": [
+    "Malorie Perry",
+    "Mike B. Gravenor",
+    "Simon Cottrell",
+    "Catherine Moore",
+    "Lucy Griffiths"
+  ],
+  "published": "2026-04-17",
+  "abstract": "BACKGROUND: Uptake of the measles-mumps-rubella vaccine in Wales is high. However, sporadic measles cases still occur and there are large mumps outbreaks every few years. In this study, the long-term vaccine effectiveness (VE) of vaccines containing measles and mumps is assessed. METHODS: A retrospective cohort of 822 116 individuals aged 1-30 years were followed up between 1 January 2007 and 31 December 2020. Welsh Demographic Service data were linked to vaccination status from the national vaccination register and primary care records. Outcomes were identified by linking to laboratory confirmations (measles and mumps) and notifications (mumps) data. Complications were sourced from hospital admissions and primary care data. Extended Cox regression was used to calculate hazard ratios. RESULTS: The adjusted VE (aVE) against confirmed measles after two doses remained high after 15 years 99.7% [95% confidence interval (CI) 99.2-99.9]. The aVE for confirmed mumps was lower, with decline over time: 93.6% (95% CI 90.2-95.8) in the first 5 years after vaccination with dose two and 49.9% (95% CI 34.4-61.8) after ≥15 years. A third dose of mumps vaccine temporarily increases protection (87.6%, 95% CI 71.7-94.6). The aVE estimates for mumps were lower when based on clinical suspicion. The VE was high against complications for both infections. CONCLUSION: The high, sustained VE for measles strengthens evidence that elimination remains possible and the high VE against mumps complications is encouraging. Evidence for the waning of mumps immunity may be important when deciding to implement a third dose in outbreak settings. With the increased use of data linkage, studies should be conducted to corroborate these findings.",
+  "data_availability": "Data availabilityThe data used in this study are available from the SAIL Databank at Swansea University, Swansea, UK, which is part of the national e-health records research infrastructure for Wales. All proposals to use SAIL data are subject to review by an independent IGRP. Before any data can be accessed, approval must be given by the IGRP. The IGRP gives careful consideration to each project to ensure the proper and appropriate use of SAIL data. When access has been approved, it is gained through a privacy-protecting safe haven and remote-access system referred to as the SAIL Gateway. SAIL has established an application process to be followed by anyone who would like to access data via SAIL at www.saildatabank.com/application-process. Model code has been made available online at https://doi.org/10.5281/zenodo.17716573.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13242217?pdf=render"
+}

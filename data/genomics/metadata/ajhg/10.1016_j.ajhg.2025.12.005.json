@@ -1,0 +1,29 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "LiMA: Robust inference of molecular mediation from summary statistics",
+  "doi": "10.1016/j.ajhg.2025.12.005",
+  "openalex_id": "https://openalex.org/W7119533436",
+  "pmcid": "PMC12824626",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.12.005",
+  "authors": [
+    "Kaido Lepik",
+    "Chiara Auwerx",
+    "Marie C. Sadler",
+    "Adriaan van der Graaf",
+    "Sven Erik Ojavee",
+    "Zoltán Kutalik"
+  ],
+  "published": "2026-01-01",
+  "abstract": "Understanding the molecular mechanisms mediating the causal effects of epidemiological risk factors on complex traits can advance targeted disease interventions. Statistical mediation analysis facilitates this by disentangling direct and indirect causal effects. Current approaches to causal mediation leverage Mendelian randomization, using summary statistics from the exposure, mediator, and outcome studies that estimate the genetic effects of instruments. However, differences in study sample sizes (measurement errors) lead to substantial biases and poorly controlled type I error rates for these methods, which become especially pronounced when simultaneously estimating the mediation proportion of numerous mediators. To address these limitations, we introduce Likelihood-based Mediation Analysis (LiMA), which estimates molecular mediation more accurately and robustly by jointly modeling the variability in all estimates involved. Through extensive simulation studies and benchmarking, we demonstrate that our approach achieves several-fold lower bias and improved control for type I error than state-of-the-art methods. Applying our method to real data highlighted several plausible metabolites-such as glutamate and carnitine-as well as proteins mediating the causal effects of obesity-related risk factors on cardiometabolic outcomes. These findings underscore the potential of our framework to reveal promising molecular pathways underlying complex diseases. By accommodating the variability inherent to summary statistics of varying precision, LiMA enables robust mediation analyses across large sets of mediators.",
+  "data_availability": "Data Availability StatementThe software to run the analyses includes Nextflow workflows and R scripts that have been released under the GPLv3 license, available on GitHub: https://github.com/kaidolepik/LiMA.",
+  "datasets": [
+    {
+      "url": "https://github.com/kaidolepik/LiMA",
+      "platform": "GitHub",
+      "context": "Data Availability StatementThe software to run the analyses includes Nextflow workflows and R scripts that have been released under the GPLv3 license, available on GitHub: https://github.com/kaidolepik/LiMA."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12824626?pdf=render"
+}

@@ -1,0 +1,29 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Single-cell epigenetic and transcriptomic states across the continuum of monoclonal B cell lymphocytosis to chronic lymphocytic leukemia",
+  "doi": "10.1186/s13059-026-04072-4",
+  "openalex_id": "https://openalex.org/W7154454972",
+  "pmcid": "PMC13192028",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04072-4",
+  "authors": [
+    "Anja C. Rathgeber",
+    "Stacey M. Fernandes",
+    "Adi Nagler",
+    "S Li",
+    "D M Dorfman",
+    "Lars Bullinger",
+    "Matthew S. Davids",
+    "Jennifer R. Brown",
+    "Kenneth J. Livak",
+    "Leif S. Ludwig",
+    "Catherine A. Wu",
+    "Livius Penter"
+  ],
+  "published": "2026-04-15",
+  "abstract": "BACKGROUND: Chronic lymphocytic leukemia (CLL) develops from physiologic B cells through low- and high-count monoclonal B cell lymphocytosis (LC-/HC-MBL). The timing and nature of early B cell expansion and molecular evolution remain unclear, limiting prediction of progression. RESULTS: Using multi-omics single-cell sequencing integrating chromatin accessibility, transcriptional, proteomic, and mitochondrial DNA (mtDNA) profiles across normal B cells, LC-/HC-MBL, and CLL, we delineate clonal relationships and evolutionary trajectories. Our data reveals subclonal, epigenetic, and transcriptomic stability during the transition from HC-MBL to CLL, suggesting a continuous disease spectrum rather than distinct evolutionary phases. CLL-like molecular states already exist in LC-MBL and, along with individual-specific heterogeneity across HC-MBL/CLL, are linked with disease progression. Finally, we find genetic evidence for a shared progenitor between physiologic and monoclonal B cells. CONCLUSIONS: These results position LC-MBL as a key inflection point in early CLL pathogenesis and a potential target for progression risk prediction or preventive strategies.",
+  "data_availability": "Supplementary Information Additional file 1: Fig. S1. Clinical information and mitochondrial DNA mutation characteristics. Fig. S2. Single cell ATAC-seq-based cell type annotation and IGHV mutational status. Fig. S3. Single cell RNA-seq-based cell type annotation and IGHV mutational status. Fig. S4. Chromatin tracks of CLL markers. Fig. S5. Phenotypes and frequencies of physiologic B cell subsets. Fig. S6. T cell populations across the MBL/CLL continuum. Fig. S7. Comparison of physiologic B cells and LC-MBL. Fig. S8. Identification of chromosomal aberrations in LC-MBL at single cell resolution. Fig. S9. Stable distribution of mitochondrial heteroplasmy during MBL/CLL progression. Fig. S10. Differential transcription factormotif enrichment across the MBL/CLL continuum. Fig. S11. Comparison of differential transcription factoractivity across B cells and MBL/CLL. Fig. S12. Associations of public gene expression data with CLL clinical metadata. Fig. S13. Gene set enrichments across the MBL/CLL continuum. Fig. S14. Identification and tracking of MBL/CLL subclones. Fig. S15. Mitochondrial DNA mutation heteroplasmy abundance in physiologic B and LC-MBL cells. Fig. S16. Mitochondrial DNAmutation-based clones align with BCR clonotypes. Fig. S17. Quantification of MBL/CLL subclonal dynamics. Fig. S18. Mitochondrial DNAmutation-based clone calling with mtscATAC-seq data. Fig. S19. Mitochondrial DNA mutation-based clones in stable and progressive HC-MBL.Additional file 2: Table S1. Extended clinical information of study cohort. Table S2. Information on the 20 most frequently recurrent mitochondrial DNA mutations. Table S3. Mean heteroplasmy of 20 most frequently recurrent mitochondrial DNA mutations. Table S4. Total-seq A antibodies utilized for staining of LC-MBL cells. Table S5. Primers used for identification of somatic mutations with the GoT-ChA protocol. Table S6. Primers used for amplification of mitochondrial transcripts with nanoranger protocol.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13192028?pdf=render"
+}

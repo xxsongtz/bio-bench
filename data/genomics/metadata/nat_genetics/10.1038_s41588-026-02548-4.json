@@ -1,0 +1,19 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Strand-seq and the future of personalized genomics",
+  "doi": "10.1038/s41588-026-02548-4",
+  "openalex_id": "https://openalex.org/W7140275769",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02548-4",
+  "authors": [
+    "Vincent C. T. Hanlon",
+    "Peter M. Lansdorp"
+  ],
+  "published": "2026-03-25",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

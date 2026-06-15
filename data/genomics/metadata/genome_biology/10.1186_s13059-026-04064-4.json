@@ -1,0 +1,21 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Cis-regulatory architecture downstream of FLOWERING LOCUS T underlies quantitative control of flowering in Arabidopsis thaliana",
+  "doi": "10.1186/s13059-026-04064-4",
+  "openalex_id": "https://openalex.org/W7149927854",
+  "pmcid": "PMC13067676",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04064-4",
+  "authors": [
+    "Hao-Ran Zhou",
+    "Duong Doan",
+    "Thomas Hartwig",
+    "Franziska Turck"
+  ],
+  "published": "2026-04-06",
+  "abstract": "BACKGROUND: The FLOWERING LOCUS T (FT) gene is a central integrator of floral induction in Arabidopsis thaliana, with its precise expression controlled by complex transcriptional networks. While upstream regulatory regions are well-studied, the role of downstream cis-regulatory elements in modulating FT expression remains poorly characterized. RESULTS: Systematic dissection of the FT downstream region in its native chromosomal context using CRISPR/Cas9-mediated genome editing provides genetic evidence that a 2.3-kb sequence, encompassing the Block E enhancer immediately adjacent to the FT coding sequence, is essential for proper FT expression and timely flowering. Fine-scale deletions within Block E reveal that a 63-bp sequence containing one CCAAT-box and one G-box, both closely spaced, forms a core functional module, whereas other conserved motifs contribute modestly in a context-dependent manner. Strikingly, a cryptic CCAAT-box module downstream of Block E that becomes active when repositioned. This coincides with increased transcription factor occupancy and local chromatin accessibility. CONCLUSIONS: Our work reveals that quantitative FT expression and flowering time are governed by the spatial organization and chromatin context of downstream cis-regulatory elements. The positional sensitivity and modular logic of these elements provide framework for understanding and engineering quantitative gene regulation through targeted cis-regulatory design, a concept broadly applicable across diverse developmental systems.",
+  "data_availability": "Supplementary Information Additional file 1: Supplemental Figures. Fig S1. Spatiotemporal expression pattern of the non-coding gene AT1G08757. Fig. S2. Full complementation of the late-flowering ft-10 phenotype by FT with upstream and downstream regulatory elements. Fig. S3. Conservation of cis-regulatory DNA motifs within Block E across Brassicaceae species. Fig. S4. Neither the upstream G-box nor the Block E G-box alone restores FT expression without the CCAAT-box. Fig. S5. MOA-seq reveals selective CCAAT-box occupancy changes around Block E in deletion mutants.Additional file 2: Table S1. Matrix from differential count analysis.Additional file 3: Table S2. Merged peaks from two MOA-seq libraries.Additional file 4: Table S3. Oligonucleotide sequences used in this study.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13067676?pdf=render"
+}

@@ -1,0 +1,19 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Bringing spatial confounding into the causal inferential fold",
+  "doi": "10.1093/aje/kwag062",
+  "openalex_id": "https://openalex.org/W7138896156",
+  "pmcid": "PMC13064441",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag062",
+  "authors": [
+    "Alexander P. Keil",
+    "Maria Kamenetsky"
+  ],
+  "published": "2026-03-18",
+  "abstract": "Spatial patterning of environmental hazards often leads to concerns about spatial confounding: that the exposures we study share similar spatial distributions with other causes of disease. Recent efforts to address spatial confounding have approached it using clever specification of spatial models, or models that adjust for aspects of spatial location itself. In the article by Li et al. (Am J Epidemiol. 2025; kwaf248), the authors describe and demonstrate several models for addressing spatial confounding for binary exposures. These important results demonstrate an aspect of environmental exposures that should concern all environmental epidemiologists: inadequate adjustment for spatial confounding can increase, rather than decrease, bias from spatial confounding. In this commentary, we disagree with some terminology and enthusiastically agree with the importance of the problem and the utility of the approaches described by these authors. Causal inference in environmental epidemiology is fraught with many challenges, and Li et al. give hope for progress on one of the lesser understood, yet potentially ubiquitous, problems: spatial confounding.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13064441?pdf=render"
+}

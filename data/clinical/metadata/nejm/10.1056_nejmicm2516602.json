@@ -1,0 +1,19 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Bronchial Anthracosis",
+  "doi": "10.1056/nejmicm2516602",
+  "openalex_id": "https://openalex.org/W7162576818",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmicm2516602",
+  "authors": [
+    "Fredrik Eika",
+    "Torpiki Abdul Abdulhaq"
+  ],
+  "published": "2026-05-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

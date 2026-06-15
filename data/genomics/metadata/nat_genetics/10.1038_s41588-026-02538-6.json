@@ -1,0 +1,21 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Population-level structural variant characterization using pangenome graphs",
+  "doi": "10.1038/s41588-026-02538-6",
+  "openalex_id": "https://openalex.org/W7134957048",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02538-6",
+  "authors": [
+    "Songbo Wang",
+    "Tun Xu",
+    "Pengyu Zhang",
+    "Kai Ye"
+  ],
+  "published": "2026-03-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,24 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "The role of community-based blood pressure screening in improving hypertension care",
+  "doi": "10.1016/s0140-6736(26)00379-x",
+  "openalex_id": "https://openalex.org/W7160434943",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00379-x/fulltext",
+  "authors": [
+    "Neil R Poulter",
+    "Thomas Beaney",
+    "Gabriele Kerr",
+    "Gaia Kiru",
+    "Markus Schlaich",
+    "Aletta E Schutte",
+    "George S Stergiou"
+  ],
+  "published": "2026-05-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

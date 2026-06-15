@@ -1,0 +1,21 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Label-free selection of marker genes in single-cell and spatial transcriptomics with geneCover",
+  "doi": "10.1101/gr.280539.125",
+  "openalex_id": "https://openalex.org/W4416149780",
+  "pmcid": "PMC12667715",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280539.125",
+  "authors": [
+    "Ao Wang",
+    "Stephanie C. Hicks",
+    "Donald Geman",
+    "Laurent Younès"
+  ],
+  "published": "2025-11-12",
+  "abstract": "The selection of marker gene panels is critical for capturing the cellular and spatial heterogeneity in the expanding atlases of single-cell RNA sequencing (scRNA-seq) and spatial transcriptomics data. Most current approaches to marker gene selection operate in a label-based framework, which is inherently limited by its dependency on predefined cell type labels or clustering results. In contrast, existing label-free methods often struggle to identify genes that characterize rare cell types or subtle spatial patterns, and they frequently fail to scale efficiently with large data sets. Here, we introduce geneCover, a label-free combinatorial method that selects an optimal panel of minimally redundant marker genes based on gene-gene correlations. Our method demonstrates excellent scalability to large data sets and identifies marker gene panels that capture distinct correlation structures across the transcriptome. This allows geneCover to distinguish cell states in various tissues of living organisms effectively, including those associated with rare or otherwise difficult-to-identify cell types. We evaluate the performance of geneCover across various scRNA-seq and spatial transcriptomics data sets, comparing it to other label-free algorithms to highlight its utility and potential in diverse biological contexts.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12667715?pdf=render"
+}

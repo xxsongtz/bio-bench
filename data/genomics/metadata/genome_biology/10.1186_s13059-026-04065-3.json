@@ -1,0 +1,26 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Author Correction: Spatiotemporal transcriptomics reveals key gene regulation for grain yield and quality in wheat",
+  "doi": "10.1186/s13059-026-04065-3",
+  "openalex_id": "https://openalex.org/W7155379734",
+  "pmcid": "PMC13107725",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04065-3",
+  "authors": [
+    "X C Li",
+    "Yiman Wan",
+    "Dongzhi Wang",
+    "Xingguo Li",
+    "Jiajie Wu",
+    "J N Xiao",
+    "Kunming Chen",
+    "Xue Han",
+    "Yuan Chen"
+  ],
+  "published": "2026-04-23",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13107725?pdf=render"
+}

@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: Alanine-scanning mutagenesis library of MreB reveals distinct roles for regulating cell shape and viability",
+  "doi": "10.1371/journal.pgen.1012154",
+  "openalex_id": "https://openalex.org/W7161784230",
+  "pmcid": "PMC13189297",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012154",
+  "authors": [
+    "Suman Maharjan",
+    "Ryan Sloan",
+    "Jada Lusk",
+    "Rose Bevienguevarr",
+    "Jacob Surber",
+    "Randy M. Morgenstein"
+  ],
+  "published": "2026-05-20",
+  "abstract": "[This corrects the article DOI: 10.1371/journal.pgen.1012070.].",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13189297?pdf=render"
+}

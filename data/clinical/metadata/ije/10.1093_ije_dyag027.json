@@ -1,0 +1,24 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Data Resource Profile: Linking nationwide health and social registries in Estonia (BIG-HEART)",
+  "doi": "10.1093/ije/dyag027",
+  "openalex_id": "https://openalex.org/W7134850952",
+  "pmcid": "PMC13016937",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag027",
+  "authors": [
+    "Laura Loo",
+    "Nikita Umov",
+    "Marek Oja",
+    "Sulev Reisberg",
+    "Anneli Uusküla",
+    "Raivo Kolde",
+    "Taavi Tillmann"
+  ],
+  "published": "2026-02-17",
+  "abstract": "",
+  "data_availability": "Data Availability StatementSee ‘Data resource access’ above.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13016937?pdf=render"
+}

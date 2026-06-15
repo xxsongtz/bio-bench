@@ -1,0 +1,54 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Phase separation of β-catenin assembles active loop hubs in colorectal cancer",
+  "doi": "10.1186/s13059-026-04030-0",
+  "openalex_id": "https://openalex.org/W7138920916",
+  "pmcid": "PMC13123121",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04030-0",
+  "authors": [
+    "Jie Yang",
+    "Jun Sun",
+    "Hanyi Zhang",
+    "Yangyinhui Yu",
+    "Feng Chen",
+    "Jingyun Mo",
+    "Susu Luo",
+    "Yan Xu",
+    "Linfeng Zhong",
+    "Delin Tan",
+    "Yingnan Lin",
+    "Yujia Liao",
+    "Yu Zhang",
+    "Jiaxiu Zhang",
+    "Wanting Chen",
+    "Xiaoyin Huang",
+    "Yang Peng",
+    "Huabin Gao",
+    "Huaiming Wang",
+    "Qing Gong",
+    "Jia Wang"
+  ],
+  "published": "2026-03-19",
+  "abstract": "BACKGROUND: Aberrant three-dimensional genome organization is a hallmark of cancer. However, the underlying regulatory mechanisms remain elusive. RESULTS: Here, we identify β-catenin associated loop hubs in colorectal cancer HCT116 cells using HiChIP profiling. These hubs exhibit an active transcriptional environment marked by elevated gene expression and H3K4me3 enrichment. Disruption of loop hub formation by artificial DNA methylation suppresses hub gene expression and inhibits colorectal cancer growth, indicating its functional importance in cancer. Mechanistically, β-catenin forms phase-separated condensates that are closely associated with loop hubs. By proximity labeling and genomic analyses, we identify and validate the components within β-catenin condensates at loop hubs. We further characterize FUS as a structural scaffold for β-catenin condensate assembly, whereas PARP1 maintains active transcription via H3K4me3. Depletion of either component attenuates condensate function through distinct regulatory mechanisms. CONCLUSIONS: Our findings reveal that β-catenin condensates orchestrate gene regulatory networks by assembling higher-order chromatin architecture, providing new insights into a mechanistic link between phase separation, genome organization and cancer progression.",
+  "data_availability": "Data Availability StatementThe HiChIP, ChIP-seq, CUT&Tag, RNA-seq data generated in this study have been deposited in the Genome Sequence Archive [58] in National Genomics Data Center [59], China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences under accession number HRA009167. The data is available at https://ngdc.cncb.ac.cn/gsa-human/browse/HRA009167 [60]. DEGs between HCT116 and NCM460 cells by RNA-seq, loop hubs identified by HiChIP, the components of β-catenin condensate by dCas9-APEX2-MS, genome binding peaks by FUS, DHX9, and β-catenin ChIP-seq, H3K27ac peaks by CUT&Tag, and RNA-seq data of FUS-deleted, PARP1-deleted, and control HCT116 cells reported in this paper are listed in the Additional file 2: Table S1, Additional file 3: Table S2, Additional file 4: Table S3, Additional file 5: Table S4, Additional file 6: Table S5, and Additional file 7: Table S6, respectively. Hi-C data in normal colon and CRC tissues from Johnstone et al. [22] are accessible in GEO under accession number GSE133928. RNA-seq date of human CRC cell line HCT116 with CTNNB1 WT or knockout genes from Fröhlich et al. [23] are accessible in GEO under accession number GSE199835. RNA-seq date of HCT116 cells treated with CHIR99021 or not from Riley et al. [24] are accessible in GEO under accession number GSE251665. Fluorescence data have been deposited on Figshare with https://doi.org/10.6084/m9.figshare.31028833 [61].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE133928",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe HiChIP, ChIP-seq, CUT&Tag, RNA-seq data generated in this study have been deposited in the Genome Sequence Archive [58] in National Genomics Data Center [59], China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences under acce"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199835",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe HiChIP, ChIP-seq, CUT&Tag, RNA-seq data generated in this study have been deposited in the Genome Sequence Archive [58] in National Genomics Data Center [59], China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences under acce"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE251665",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe HiChIP, ChIP-seq, CUT&Tag, RNA-seq data generated in this study have been deposited in the Genome Sequence Archive [58] in National Genomics Data Center [59], China National Center for Bioinformation/Beijing Institute of Genomics, Chinese Academy of Sciences under acce"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13123121?pdf=render"
+}

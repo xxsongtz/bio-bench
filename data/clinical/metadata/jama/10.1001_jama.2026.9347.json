@@ -1,0 +1,19 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Resurgence of Tetanus—Reasons Why the Vaccine Remains Instrumental",
+  "doi": "10.1001/jama.2026.9347",
+  "openalex_id": "https://openalex.org/W7163888635",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.9347",
+  "authors": [
+    "Kathryn M. Edwards",
+    "Mobeen H. Rathore"
+  ],
+  "published": "2026-06-08",
+  "abstract": "This Viewpoint discusses the reasons why it is important for individuals to continue to receive the tetanus vaccine.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

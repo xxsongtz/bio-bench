@@ -1,0 +1,20 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Identifying condition-related cell-cell communication events using supervised tensor analysis",
+  "doi": "10.1016/j.ajhg.2026.05.005",
+  "openalex_id": "https://openalex.org/W7163508489",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.05.005",
+  "authors": [
+    "Qile Dai",
+    "Jingjing Yang",
+    "Michael P. Epstein"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

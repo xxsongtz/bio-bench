@@ -1,0 +1,69 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "The SMARCA4 subunit of the SWI/SNF complex prevents genome instability at G quadruplexes",
+  "doi": "10.1186/s13059-026-04080-4",
+  "openalex_id": "https://openalex.org/W7154902371",
+  "pmcid": "PMC13224610",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04080-4",
+  "authors": [
+    "Alison Harrod",
+    "Hugang Feng",
+    "Nagham Ghaddar",
+    "Federica Schiavoni",
+    "Karen A. Lane",
+    "Lillian Wu",
+    "Pedro Zuazua‐Villar",
+    "Zuza Kozik",
+    "Felix Dobbs",
+    "Patrick van Eijk",
+    "Gene Ching Chiek Koh",
+    "Navita Somaiah",
+    "Jyoti Choudhary",
+    "Serena Nik-Zainal",
+    "Simon H. Reed",
+    "Jessica A. Downs"
+  ],
+  "published": "2026-04-20",
+  "abstract": "BACKGROUND: G-quadruplex (G4) structures are secondary structures that can form in guanine-rich single stranded DNA sequences. These play important roles in biological processes such as regulation of gene expression but can also pose challenges to DNA replication and lead to genome instability. The SMARCA4 (BRG1) subunit of the SWI/SNF chromatin remodelling complexes has been identified as a G4 binding protein, and evidence suggests that this interaction can promote SWI/SNF-dependent gene expression. SMARCA4 is frequently misregulated in cancer, where genome instability is common, but whether there is an impact of SMARCA4 on G4 stability was not known. RESULTS: Here, we show that SMARCA4 prevents genome instability at G4s. Mapping unrepaired DNA breaks reveals that these preferentially co-localise with G4 forming structures in SMARCA4-deficient cells. Moreover, using whole genome sequencing approaches, we find that misrepair events in SMARCA4-deficient cells are more likely to map to G4 forming sequences. Consistent with this, SMARCA4-deficient cells show sensitivity to the G4 ligand pyridostatin and defective pyridostatin-induced DNA damage responses. Notably, analysis of cancer patient data shows that SMARCA4-deficient samples have an increased proportion of G4-associated mutations when compared with SMARCA4-proficient samples. CONCLUSIONS: These findings suggest that SMARCA4 plays a crucial role in maintaining stability at G4 motifs. This insight provides valuable information about the functional significance of G4 structures and their interaction with SMARCA4, particularly in the context of cancer.",
+  "data_availability": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chromatin bound mass spectrometry dataset is available in PRIDE under accession code PXD065273 [78]. The scripts and packages used are described in the methods and source code is available at Github (https://github.com/Downs-Lab/SMARCA4_G4) [79] and Zenodo (10.5281/zenodo.19471554) [80]. Previously deposited datasets used in this study include SMARCA4 CUT& RUN (GSE235294) [81] as described in [54], G4 mapping data (GSE178668) [82] as described in [32], and histone mark ChIP-seq data (GSE175752) [83] from [67]. Cancer patient data was obtained from PCAWG [46] and TCGA SKCM [47] and accessed via cBioportal [74].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308091",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chrom"
+    },
+    {
+      "url": "https://github.com/Downs-Lab/SMARCA4_G4",
+      "platform": "GitHub",
+      "context": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chrom"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235294",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chrom"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178668",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chrom"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE175752",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementATAC-seq datasets generated in this work are available in the NCBI gene expression omnibus (GEO) under accession code GSE308091 [76]. INDUCE-seq and WGS datasets have been deposited in the NCBI sequence read archive (SRA) under accession number PRJNA1331556 [77]. The chrom"
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1331556",
+      "platform": "NCBI SRA",
+      "context": "77.Harrod A, Feng H, Ghaddar N, Schiavoni F, Lane KA, Wu L, Zuazua-Villar P, Kozik Z, Dobbs FM, van Eijk P, Koh GCC, Somaiah N, Choudhary N, Nik-Zainal S, Reed SH, Downs JA. The SMARCA4 subunit of the SWI/SNF complex prevents genome instability at G quadruplexes. PRJNA1331556. NCBI sequence read arc"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD065273",
+      "platform": "PRIDE",
+      "context": "78.Harrod A, Feng H Ghaddar N, Schiavoni F, Lane KA, Wu L, Zuazua-Villar P, Kozik Z, Dobbs FM, van Eijk P, Koh GCC, Somaiah N, Choudhary N, Nik-Zainal S, Reed SH, Downs JA. The SMARCA4 subunit of the SWI/SNF complex prevents genome instability at G quadruplexes. PXD065273. Proteomics identifications"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13224610?pdf=render"
+}

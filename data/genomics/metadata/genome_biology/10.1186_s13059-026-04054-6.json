@@ -1,0 +1,19 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "The genetic heist: how transposable elements capture and repurpose genes in plants",
+  "doi": "10.1186/s13059-026-04054-6",
+  "openalex_id": "https://openalex.org/W7160388609",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04054-6",
+  "authors": [
+    "Navei Cerda-Hernández",
+    "Thomas Bureau"
+  ],
+  "published": "2026-05-07",
+  "abstract": "Transposable elements are pervasive components of plant genomes, and their role as dynamic architects of genome evolution is increasingly recognized. Beyond their ability to mobilize within genomes, transposable elements facilitate the capture and propagation of host-derived sequences, profoundly influencing genome plasticity. In this review, we provide a comprehensive synthesis of mechanisms of gene capture. These processes can contribute to novel gene formation, gene duplication, and the modification of gene expression regulation, ultimately driving transcriptomic and phenotypic diversity. This review lays the groundwork for crucial future research exploring the evolutionary and functional significance of transposable element-mediated gene capture in plants.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

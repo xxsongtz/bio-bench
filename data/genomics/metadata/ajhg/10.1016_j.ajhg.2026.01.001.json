@@ -1,0 +1,19 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "AncientProxy: A catalog of ancient proxies for modern genetic variants",
+  "doi": "10.1016/j.ajhg.2026.01.001",
+  "openalex_id": "https://openalex.org/W7125788415",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.001",
+  "authors": [
+    "Colin M. Brand",
+    "John A. Capra"
+  ],
+  "published": "2026-01-27",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

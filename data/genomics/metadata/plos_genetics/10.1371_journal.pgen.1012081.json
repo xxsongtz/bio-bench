@@ -1,0 +1,23 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "ADNP regulates chromatin architecture and lineage fidelity during neural differentiation",
+  "doi": "10.1371/journal.pgen.1012081",
+  "openalex_id": "https://openalex.org/W7147440649",
+  "pmcid": "PMC13061322",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012081",
+  "authors": [
+    "Phillip Wulfridge",
+    "Nathaniel Rell",
+    "John Doherty",
+    "Kuo-Chen Fang",
+    "Michelle Lee Lynskey",
+    "Kavitha Sarma"
+  ],
+  "published": "2026-04-01",
+  "abstract": "Transition from a pluripotent to a differentiated cell state is accompanied by significant changes in genome organization. Activity dependent neuroprotective protein (ADNP) is a chromatin regulator with critical roles in neurodevelopment and limits the genomic occupancy of CTCF, a master architectural protein in genome organization, in embryonic stem cells. However, ADNP localization, function, and relationship with CTCF in differentiated neural lineages are not well studied. Here we develop a dual degron model which allows us to acutely deplete ADNP in neural progenitor cells (NPCs). We find that ADNP depletion does not impact NPC survival in the short term, but results in a genome organization switch, which favors the formation of short-range chromatin looping interactions coinciding with CTCF accumulation. Furthermore, ADNP localizes to active gene promoters in NPCs that are unoccupied by CTCF, where it prevents over-expression of genes that are activated upon neurodifferentiation and represses those involved in commitment to other lineages. Our findings uncover CTCF-dependent as well as CTCF-independent regulatory mechanisms of ADNP in NPC-specific chromatin organization and gene expression programs that may underlie its essential function in neurodevelopment.",
+  "data_availability": "Data Availability StatementSequencing data have been deposited at GEO and are publicly available as of the date of publication under accession number GSE303981. All other relevant data are in the manuscript and its supporting information files.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13061322?pdf=render"
+}

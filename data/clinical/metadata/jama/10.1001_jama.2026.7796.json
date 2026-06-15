@@ -1,0 +1,26 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Trends in National Institutes of Health Investigators by Sex, Race, Ethnicity, and Disability Status",
+  "doi": "10.1001/jama.2026.7796",
+  "openalex_id": "https://openalex.org/W7163888627",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.7796",
+  "authors": [
+    "Mytien Nguyen",
+    "Sarwat I. Chaudhry",
+    "Alexandra M. Hajduk",
+    "Jeph Herrin",
+    "Gbenga Ogedegbe",
+    "David Henderson",
+    "Soo-Min Shin",
+    "Adeola Ayedun",
+    "Dowin H. Boatright"
+  ],
+  "published": "2026-06-08",
+  "abstract": "This cross-sectional study assesses National Institutes of Health (NIH) data from fiscal years 2016-2025 comprising annual counts of principal investigators funded through research grants and fellowship grant recipients, stratified by self-reported sex, race, ethnicity, and disability status.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,19 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "The effect of long-range linkage disequilibrium on allele-frequency dynamics under stabilizing selection",
+  "doi": "10.1371/journal.pgen.1012035",
+  "openalex_id": "https://openalex.org/W7134260586",
+  "pmcid": "PMC12991805",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012035",
+  "authors": [
+    "Sherif Negm",
+    "Carl Veller"
+  ],
+  "published": "2026-03-09",
+  "abstract": "Stabilizing selection on a polygenic trait reduces the trait's genetic variance by (i) generating correlations (linkage disequilibria) between opposite-effect alleles throughout the genome, and (ii) selecting against rare alleles at loci that affect the trait, eroding heterozygosity at these loci. Here, we show that the linkage disequilibria, which stabilizing selection generates on a rapid timescale, slow down the subsequent allele-frequency dynamics at individual loci, which proceed on a much longer timescale. Exploiting this separation of timescales, we obtain expressions for the expected per-generation change in minor-allele frequency at individual loci, as functions of the effect sizes at these loci, the strength of selection on the trait, its variance and heritability, and the linkage relations among loci. Using whole-genome simulations, we show that our expressions predict allele-frequency dynamics under stabilizing selection more accurately than the formulae that have previously been used for this purpose. Our results have implications for understanding the genetic architecture of complex traits.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12991805?pdf=render"
+}

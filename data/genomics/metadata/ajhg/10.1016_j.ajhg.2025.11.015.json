@@ -1,0 +1,27 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "Low population penetrance of variants associated with inherited retinal degenerations",
+  "doi": "10.1016/j.ajhg.2025.11.015",
+  "openalex_id": "https://openalex.org/W7116771723",
+  "pmcid": "PMC12782285",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.11.015",
+  "authors": [
+    "Kirill Zaslavsky",
+    "Liyin Chen",
+    "C. Y. Park",
+    "Emily Place",
+    "Daniel Navarro-Gomez",
+    "Seyedeh M. Zekavat",
+    "Christopher F Barile",
+    "Kinga M. Bujakowska",
+    "Elizabeth J. Rossin",
+    "Eric A. Pierce"
+  ],
+  "published": "2025-12-22",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12782285?pdf=render"
+}

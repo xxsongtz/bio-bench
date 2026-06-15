@@ -1,0 +1,23 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Trajectories of reproductive events from menarche to menopause: identifying patterns and differences by childhood maltreatment and socioeconomic position",
+  "doi": "10.1093/aje/kwag113",
+  "openalex_id": "https://openalex.org/W7162310092",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag113",
+  "authors": [
+    "Kaitlyn K. Stanhope",
+    "Audrey J Gaskins",
+    "Catherine Kim",
+    "Cora E. Lewis",
+    "Shakira F. Suglia",
+    "Erica P. Gunderson"
+  ],
+  "published": "2026-05-23",
+  "abstract": "To identify unique trajectories of reproductive events across the life course and determine if childhood socioeconomic position (SEP) or childhood maltreatment, independently or jointly, are associated with trajectory membership. We used data from the Coronary Artery Risk Development in Young Adults (CARDIA) study (n=2,787). We fit group-based trajectory models for self-reported reproductive events (complicated/uncomplicated pregnancies, irregular menses, contraceptive use) to assign individuals to a reproductive events trajectory. We determined associations with self-reported childhood maltreatment and childhood SEP and their interactions using Poisson regression with robust standard errors controlling for baseline age and self-reported race (Black or White). We identified three trajectories (n1 = 1,039; n2=778; n3 = 970). Group 3 had the youngest age at first pregnancy (mean 20.3 years vs. 28.3 and 31.7 for Groups 2 and 1 respectively), highest parity, and lowest risk of complications. Individuals reporting childhood maltreatment and low SEP had 1.48 times the risk of belonging to Group 3 versus Group 2 (1.48 (1.28, 1.71) compared to those reporting neither. Childhood maltreatment and low childhood SEP were both associated with belonging to an earlier childbearing group.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,31 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Correction: DNAJB1-PRKACA fusion protein-regulated LINC00473 promotes tumor growth and alters mitochondrial fitness in fibrolamellar carcinoma",
+  "doi": "10.1371/journal.pgen.1012054",
+  "openalex_id": "https://openalex.org/W7131623639",
+  "pmcid": "PMC12944757",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012054",
+  "authors": [
+    "K. Rosanna",
+    "Pei-Yin Tsai",
+    "Alaa R. Farghli",
+    "Alexandria Shumway",
+    "Matt Kanke",
+    "John D. Gordan",
+    "Taranjit S. Gujral",
+    "Khashayar Vakili",
+    "Manabu Nukaya",
+    "Leila Noetzli",
+    "Sean M. Ronnekleiv‐Kelly",
+    "Wendy Broom",
+    "Joeva J. Barrow",
+    "Praveen Sethupathy"
+  ],
+  "published": "2026-02-26",
+  "abstract": "Following publication of this article [1], the following errors were noted in Fig 4, S3 Fig, and in the Materials and methods: In Fig 4H, the LeGO-Ctl TUNEL panel is incorrect and is a duplicate of the sh473 TUNEL panel; additionally, the sh473 TUNEL and LeGO-473ox TUNEL panels are mistakenly switched.The first and corresponding authors confirmed this was due to accidental copy and paste errors in the creation of the full figure which do not affect any calculations or conclusions related to this figure. In the bar chart of Fig 4H (Knockdown), the standard deviation for the RQV of % TUNEL+ sh473 cells is miscalculated and the resulting error bar for sh473 cells is incorrect.The correct standard deviation is 3.614.The authors confirm the p-value and means reported on this graph are correct.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12944757?pdf=render"
+}

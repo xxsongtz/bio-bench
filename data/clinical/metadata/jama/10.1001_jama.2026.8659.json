@@ -1,0 +1,20 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Slow Life Support for Imminently Dying Patients",
+  "doi": "10.1001/jama.2026.8659",
+  "openalex_id": "https://openalex.org/W7164135011",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.8659",
+  "authors": [
+    "H Vollbrecht",
+    "Theodore J. Iwashyna",
+    "William F. Parker"
+  ],
+  "published": "2026-06-10",
+  "abstract": "This Viewpoint discusses slow life support, a care strategy used when clinicians believe patient recovery is impossible but cannot negotiate full withdrawal of therapies, and provides ethical analysis and practical recommendations for such practices.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

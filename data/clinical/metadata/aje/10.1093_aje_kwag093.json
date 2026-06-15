@@ -1,0 +1,19 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Negatives about positivity and consistency as conditions for causal inference",
+  "doi": "10.1093/aje/kwag093",
+  "openalex_id": "https://openalex.org/W7157129774",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag093",
+  "authors": [
+    "Sander Greenland",
+    "Stephen R Cole"
+  ],
+  "published": "2026-04-25",
+  "abstract": "Positivity and causal consistency are sometimes presented as general validity requirements. Positivity is not however a general requirement for causal inference, and does not address more demanding practical needs for adequate numbers of observations. Common statistical methods in health and medical research depend on large-sample approximations; yet approximation accuracy is rarely discussed in research reports, even in cases where it has clearly failed. Prioritization by generality and practical importance shifts emphasis to approximation accuracy over positivity, with the latter better cast as a technical requirement for specific types of methods. Meanwhile, consistency mixes requirements for operationally clear definitions of treatments with more general needs for accurate measurement. All statistical methods depend on conceptual precision and measurement accuracy; hence those conditions belong among fundamental requirements for valid inferences, alongside control of selection bias and confounding. When measurement problems are addressed in the basic assumptions of formalizations, consistency can be seen as a definition of the targeted outcome variable in a causal model, rather than a central assumption that mixes separate concerns about construct ambiguity and coarsening.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

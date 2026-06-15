@@ -1,0 +1,31 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Haplotype-resolved telomere-to-telomere genome of <i>Aphelenchus avenae</i> implicates <i>P5CS</i> in nematode desiccation stress response",
+  "doi": "10.1101/gr.281016.125",
+  "openalex_id": "https://openalex.org/W7140092384",
+  "pmcid": "PMC13138009",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281016.125",
+  "authors": [
+    "Yali Zhang",
+    "Yayi Zhou",
+    "Yangyang Chen",
+    "Xueyu Wang",
+    "Boyan Hu",
+    "Shahid Siddique",
+    "Romnick A. Latina",
+    "Veronica I. Casey",
+    "Dexin Bo",
+    "Yucheng Liao",
+    "Min Zhang",
+    "Ming Sun",
+    "Fengjuan Zhang",
+    "Dadong Dai"
+  ],
+  "published": "2026-03-23",
+  "abstract": "The remarkable ability to survive desiccation and persist in a dry state is among nature's most fascinating adaptations, enabling certain organisms to withstand extreme dehydration without damage. This phenomenon has been widespread across diverse life forms, including plants, fungi, and nematodes. However, our understanding of its molecular basis, particularly in animals, remains limited. Aphelenchus avenae nematodes are notable for their exceptional tolerance to dehydration, and multiple genes related to this trait have been identified. However, the absence of a chromosome-scale, high-contiguity genome for A. avenae has been a limitation in the genome-wide identification of gene families potentially involved in desiccation tolerance. In this study, we assemble a high-quality, telomere-to-telomere haplotype genome of A. avenae . Transcriptomic analyses reveal distinct sets of genes involved in responses to desiccation and freezing stress. Notably, under desiccation stress, several desiccation-tolerance genes exhibit allelic imbalance expression. Among these, we identify the stress response gene P5CS in A. avenae nematodes. Aap5cs RNAi experiments demonstrate that knockdown of Aap5cs results in increased accumulation of reactive oxygen species under desiccation stress and reduced desiccation survival time, suggesting that Aap5cs plays a role in the stress response of A. avenae . This finding also raises the possibility of functional parallels between plant and nematode responses to dehydration. This study enhances our understanding of nematode resistance to desiccation stress and provides valuable genetic resources for investigating the intricate regulatory pathway that organisms use for dehydration stress adaptation.",
+  "data_availability": "Data accessThe PacBio, ONT, Hi-C, and Illumina sequence data generated in this study have been submitted to the NCBI BioProject database (https://www.ncbi.nlm.nih.gov/bioproject/) under accession number PRJNA1191536. The stage-specific RNA-seq data and mixed-stage Iso-Seq data generated in this study have been submitted to the NCBI BioProject database under accession number PRJNA1182914. The genome assembly and annotation files have been submitted to Genome Warehouse of the China National Center for Bioinformation (https://ngdc.cncb.ac.cn/gwh/) under accession number GWHHAIJ00000000.1, and are also available on our laboratory website (https://bmb.hzau.edu.cn/info/1031/1543.htm).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13138009?pdf=render"
+}

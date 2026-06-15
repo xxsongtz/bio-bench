@@ -1,0 +1,26 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "EEG-based dataset explicitly targets the transitions between sitting and standing for exploring neural activation patterns in Motor Imagery and execution",
+  "doi": "10.1093/gigascience/giag065",
+  "openalex_id": "https://openalex.org/W7162756692",
+  "pmcid": "",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag065",
+  "authors": [
+    "Benjakarn Uengsawapak",
+    "Supavit Kongwudhikunakorn",
+    "Suktipol Kiatthaveephong",
+    "Wipamas Polpakdee",
+    "Rattanaphon Chaisaen",
+    "Chanitsada Chuenchit",
+    "Poramate Manoonpong",
+    "Gun Bhakdisongkhram",
+    "Theerawit Wilaiprasitporn"
+  ],
+  "published": "2026-05-28",
+  "abstract": "This study presents the first publicly accessible electroencephalography (EEG) dataset explicitly targeting sit-to-stand and stand-to-sit transitions during both motor execution (ME) and motor imagery (MI) tasks. Twenty-two healthy participants performed sitting and standing transitions under well-controlled experimental conditions while 60-channel EEG, electrooculography (EOG), and electromyography (EMG) signals were synchronously recorded. The dataset enables the exploration of neural activation patterns associated with lower-limb movements and supports the development of EEG-based brain-computer interface (BCI) algorithms for mobility assistance and rehabilitation. To validate the dataset, benchmark classification was conducted on three baseline deep learning methods-CTNet, EEGNet, and TCANet. Given the high inter-subject variability inherent to EEG, leave-one-subject-out cross-validation (LOSOCV) is used to ensure no subject bias during evaluation. Results demonstrated consistent decoding performance with mean accuracies of approximately 81% for ME and 73% for MI, indicating the reliability and usability of the dataset. Additionally, analyses of movement-related cortical potentials (MRCPs) and event-related desynchronization/synchronization (ERD/ERS) patterns revealed distinct neural signatures across the transition phases. This dataset provides a comprehensive foundation for studying lower-limb motor control, neural dynamics, and the advancement of MI-based BCIs for rehabilitation and assistive technologies.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

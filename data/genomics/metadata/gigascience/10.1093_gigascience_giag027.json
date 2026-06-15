@@ -1,0 +1,27 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Multiplatform comparisons and annotation of structural variants highlight the utility of the T2T reference genome in human diagnostics",
+  "doi": "10.1093/gigascience/giag027",
+  "openalex_id": "https://openalex.org/W7134823547",
+  "pmcid": "PMC13137335",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag027",
+  "authors": [
+    "Jakub Savara",
+    "Tomáš Novosad",
+    "Petr Gajdoš",
+    "Anna Petráčková",
+    "Marek Běhálek",
+    "Jirina Manakova",
+    "Filip Čtvrtlík",
+    "Jiri Minarik",
+    "Tomáš Papajík",
+    "Eva Kriegová"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Structural variants (SVs) are increasingly recognized as key contributors to human diseases. However, our understanding of SVs in health and disease is limited, mainly due to their structural complexity and variable length in individuals, as well as limitations inherent to the available genomic technologies and reference genome used. RESULTS: To systematically evaluate SVs across human whole-genome samples using hg38/GRCh38 and gapless T2T-CHM13 references, we introduced an innovative multiplatform approach, LongReadChecker (LoReC), which advances SV comparison and annotation based on distance variance, intersection, gene overlap, and the closest SV in the clinical database. Comparison of the performance in detecting SVs from public and our own whole-genome datasets from short-read sequencing (SRS), available long-read sequencing (LRS) platforms, and optical genome mapping (OGM) revealed that most SVs detected by SRS were confirmed by LRS, but LRS can identify twice as many SVs (25,000 SVs/genome) with greater read mapping accuracy. Our LongReadChecker (LoReC) analysis further highlights the utility of the T2T-CHM13 reference in SV detection, as 20% more deletions and 20% less insertions were detected compared with hg38/GRCh38, which was particularly evident in long-read datasets. Since 80% of the SVs detected by LRS/SRS are smaller than 0.5 kbp, OGM did not detect them. CONCLUSIONS: Our study revealed that introducing distance variance, intersection, gene overlap, and the closest SV in the clinical database may help compare and annotate SVs in diagnostics. Our data showed that LRS, together with T2T-CHM13 gapless sequences, can improve the diagnostics of patients with human diseases when SRS fails to identify the cause.",
+  "data_availability": "Data Availability StatementAll additional supporting data are available in the GigaScience repository, GigaDB [31]",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13137335?pdf=render"
+}

@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Hash functions in nucleotide sequence analysis",
+  "doi": "10.1101/gr.281453.125",
+  "openalex_id": "https://openalex.org/W7160103684",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281453.125",
+  "authors": [
+    "Ke Chen",
+    "Xiang Li",
+    "Qian Shi",
+    "Mingfu Shao",
+    "Paul Medvedev"
+  ],
+  "published": "2026-05-01",
+  "abstract": "Randomness is a powerful tool in the design and analysis of algorithms and data structures for nucleotide sequence data. Nucleotide sequences are not themselves random but are often randomized using hash functions. Despite their widespread use in genomics, there is no comprehensive review of the types of hash functions used and their various applications. In this survey intended for bioinformatic methods developers, we divide hash functions into four categories: scattering hash functions, permutations, minimum perfect hash functions, and locality-sensitive hash functions. For each category, we provide examples of both general-use hash functions that have been applied in nucleotide sequence analysis and hash functions that have been designed specifically for nucleotide sequence analysis. We highlight their salient properties, commonalities, differences, and application areas.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

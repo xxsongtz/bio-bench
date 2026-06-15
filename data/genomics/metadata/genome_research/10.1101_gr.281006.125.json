@@ -1,0 +1,24 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Automated interpretable artificial intelligence genomic prediction with AlGP",
+  "doi": "10.1101/gr.281006.125",
+  "openalex_id": "https://openalex.org/W7133898473",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281006.125",
+  "authors": [
+    "Wei Lei",
+    "Ziqin Jiang",
+    "Baoliang Fan",
+    "Yidan Yan",
+    "Zhenqiang Xu",
+    "Xiaoxiang Hu",
+    "Yuzhe Wang"
+  ],
+  "published": "2026-03-05",
+  "abstract": "Predicting phenotypes from genomic mutations remains a major genetic challenge. Traditional statistical methods (such as GBLUP and BayesR) have limitations, including reliance on artificial prior assumptions, and hard to capture epistatic effects. Machine learning (ML) has emerged as a powerful alternative for genomic prediction; however, it often struggles with interpretability because of its black-box nature. Here, we evaluate 12 ML models alongside GBLUP and BayesR to identify key factors influencing genomic prediction performance across traits with different genetic architectures in multiple agricultural species, including pigs, chickens, horses, and maize, and we use a series of simulated data sets to assess the impacts of various parameters. Trait genetic architecture and feature selection are the primary determinants of predictive performance. Boosting algorithms outperform the other ML methods and can be further improved by refining biological feature engineering and optimizing the hyperparameters. We demonstrate how gene-related biometrics influence target traits and how accounting for interaction effects enhances prediction accuracy. In addition, we apply Shapley additive explanations (SHAP) to quantify the SNP additive and epistatic effects. To bridge the gap between algorithmic advancements and biological interpretability, we have developed artificial intelligence genomic prediction (AIGP), an open-source end-to-end toolkit for genomic prediction research. Our findings highlight the potential of ML for genomic prediction and emphasize the importance of explainable ML approaches, integration of prior information, and parameter optimization. The AIGP toolkit enables automated model optimization and interpretability, making ML-driven genomic selection more accessible and providing new tools to support genomic research.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

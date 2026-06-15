@@ -1,0 +1,69 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "MSH3 is a genetic modifier of somatic repeat instability in X-linked dystonia parkinsonism",
+  "doi": "10.1016/j.ajhg.2025.12.002",
+  "openalex_id": "https://openalex.org/W7116924128",
+  "pmcid": "PMC12824618",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.12.002",
+  "authors": [
+    "Alan Mejia Maza",
+    "Madison Hincher",
+    "Kevin Correia",
+    "Tammy Gillis",
+    "A Nishiyama",
+    "Ellen B. Penney",
+    "Aloysius Domingo",
+    "Rachita Yadav",
+    "Micaela G. Murcar",
+    "Patrick D. Villafria Mercado",
+    "Justin S. Han",
+    "Ean P. Norenberg",
+    "Cara Fernandez-Cerado",
+    "G. Paul Legarda",
+    "Michelle Sy",
+    "Edwin L. Muñoz",
+    "Mark Christian Ang",
+    "Cid Czarina E. Diesta",
+    "Criscely L. Go",
+    "Nutan Sharma",
+    "D. Cristopher Bragg",
+    "Michael E. Talkowski",
+    "Marcy E. MacDonald",
+    "Jong-Min Lee",
+    "Laurie J. Ozelius",
+    "Vanessa C. Wheeler"
+  ],
+  "published": "2025-12-23",
+  "abstract": "",
+  "data_availability": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited at the NCBI Sequence Read Archive (accession number: SUB15770210, https://submit.ncbi.nlm.nih.gov/subs/sra/SUB15770210/files), genetic association summary statistics based on exome sequencing data are deposited at DRYAD (accession number: 408382, https://datadryad.org/submission/408382), and the raw RNA-seq data are deposited at the database of Genotypes and Phenotypes (dbGaP) (accession number: phs001525.v2.p1, https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001525.v2.p1/#study). ABI sequencer scan data can be shared upon reasonable request. Requests for tissue specimens may be directed to xdp@partners.org.",
+  "datasets": [
+    {
+      "url": "https://github.com/alanmejiamaza/Counting-Repeats",
+      "platform": "GitHub",
+      "context": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited a"
+    },
+    {
+      "url": "https://github.com/alanmejiamaza/RNA-seq-analyses",
+      "platform": "GitHub",
+      "context": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited a"
+    },
+    {
+      "url": "https://datadryad.org/submission/408382",
+      "platform": "Dryad",
+      "context": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited a"
+    },
+    {
+      "url": "https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001525.v2.p1/",
+      "platform": "dbGaP",
+      "context": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited a"
+    },
+    {
+      "url": "https://dbgap.ncbi.nlm.nih.gov/beta/study/phs001525.v2.p1/#study",
+      "platform": "dbGaP",
+      "context": "Data Availability StatementScripts used to analyze PacBio amplicon sequencing data can be found at https://github.com/alanmejiamaza/Counting-Repeats, and scripts used for analyses of RNA-seq data can be found at: https://github.com/alanmejiamaza/RNA-seq-analyses. PacBio amplicon data are deposited a"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12824618?pdf=render"
+}

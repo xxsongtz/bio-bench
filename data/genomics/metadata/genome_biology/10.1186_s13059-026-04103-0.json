@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "TestNet: a method for inferring microbial networks with false discovery rate control for clustered and unclustered samples",
+  "doi": "10.1186/s13059-026-04103-0",
+  "openalex_id": "https://openalex.org/W7163582088",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04103-0",
+  "authors": [
+    "Chang Su (170990)",
+    "Yicong Mao",
+    "Mengyu He",
+    "Vanessa E. Van Doren",
+    "Colleen F. Kelley",
+    "Yi‐Juan Hu"
+  ],
+  "published": "2026-06-04",
+  "abstract": "Most existing methods for inferring microbial networks generate only point estimates of Pearson's correlations without assessing their significance, and none accounts for clustering. We introduce TestNet, a novel method that delivers well-calibrated results by controlling the false discovery rate (FDR). TestNet uses a permutation-based procedure to generate valid null replicates that account for compositional effects, excess zeros in microbiome data, and clustering within samples when present. Our results demonstrate that TestNet is the only evaluated method that effectively controls the FDR while maintaining high power across a wide range of scenarios.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

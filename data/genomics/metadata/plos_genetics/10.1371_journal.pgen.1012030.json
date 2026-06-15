@@ -1,0 +1,33 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Unraveling the genetic links between stature and disease in East Asians: A multi-biobank genetic correlation and risk prediction study",
+  "doi": "10.1371/journal.pgen.1012030",
+  "openalex_id": "https://openalex.org/W7135195308",
+  "pmcid": "PMC13001983",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012030",
+  "authors": [
+    "Ying-Ju Lin",
+    "Ting-Yuan Liu",
+    "Jai‐Sing Yang",
+    "Ju‐Pi Li",
+    "Jian‐Shiun Chiou",
+    "Hsing-Fang Lu",
+    "Kuyuri Ariyoshi",
+    "Keiko Hikino",
+    "Chikashi Terao",
+    "Chen-Hsing Chou",
+    "Wen-Miin Liang",
+    "I‐Ching Chou",
+    "Ting-Hsu Lin",
+    "Chiu-Chu Liao",
+    "Shao-Mei Huang",
+    "Fuu-Jen Tsai"
+  ],
+  "published": "2026-03-13",
+  "abstract": "Both genetic and environmental factors affect human stature, including overall height and familial short stature (FSS), and it is associated with various health outcomes. However, the study of genetic connections between stature and health conditions remains lacking in East Asian populations. Hence, we conducted parallel genome-wide association studies (GWAS) of body height and FSS in the Han Taiwanese population, aiming to elucidate the genetic influences of stature on health and facilitate the formulation of precision-health strategies. We analyzed large-scale GWAS data on adult height (120,301 Han Taiwanese) and FSS (FSS; 2,050 cases, 27,966 controls) to examine cross-trait genetic correlations across five East Asian biobanks, and applied phenome-wide association studies (PheWAS) and polygenic risk score (PRS) analyses to assess clinical outcomes using Cox proportional hazard models and Kaplan-Meier analyses. We identified 293 loci for height and five for FSS, with cross-biobank genetic correlations linking stature to body size, lung function, and cardiovascular/reproductive traits (atrial flutter/fibrillation [AF], menarche, and endometriosis). PheWAS showed that height PRS increased risks of AF and endometriosis, while FSS PRS had a protective effect against endometriosis. MR analyses showed that taller stature increased AF risk independently and endometriosis risk through menarche/weight, while shorter stature had a weak protective effect against endometriosis. Survival analyses showed the association of higher height PRS with greater AF risk and an earlier divergence of cumulative incidence curves. These time-to-event patterns were consistently replicated using meta-analysis-derived PRSs. The findings highlight stature-related genetic determinants, associated health outcomes, and polygenic risk scores as effective tools for early risk prediction and precision health strategies in East Asian populations.",
+  "data_availability": "Data Availability StatementWe conducted genome-wide association study (GWAS) analyses to obtain body height summary statistics from the Taiwan Biobank and FSS summary statistics from the China Medical University Hospital (CMUH) Biobank. Additional GWAS summary statistics of East Asian ancestry were sourced from TWB (https://pheweb.twbiobank.org.tw:5038/about), BioBank Japan (BBJ) (https://pheweb.jp/), Korean Genome and Epidemiology Study (KoGES) (https://koges.leelabsg.org/), China Kadoorie Biobank (CKB) (https://pheweb.ckbiobank.org/), and CMUH Biobank (http://cmuh-biobank.eastasia.cloudapp.azure.com/). TWB, BBJ, KoGES, CKB, and CMUH data are available online.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13001983?pdf=render"
+}

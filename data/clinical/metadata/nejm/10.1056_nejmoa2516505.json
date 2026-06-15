@@ -1,0 +1,31 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Azithromycin for Preschoolers with Wheezing in the Emergency Department",
+  "doi": "10.1056/nejmoa2516505",
+  "openalex_id": "https://openalex.org/W7161591802",
+  "pmcid": "PMC13186117",
+  "url": "https://www.nejm.org/doi/10.1056/nejmoa2516505",
+  "authors": [
+    "Kurt R. Denninghoff",
+    "T Charles Casper",
+    "Joseph J. Zorc",
+    "Richard M. Ruddy",
+    "S Satola",
+    "Wendi-Jo Wendt",
+    "Claudia R. Morris",
+    "Melissa M. Tavarez",
+    "Matthew J. Lipshaw",
+    "Maria Y. Kwok",
+    "Jo-Ann Nesiama",
+    "Kyle A. Nelson",
+    "Michael Webb",
+    "Fernando D. Martínez"
+  ],
+  "published": "2026-05-18",
+  "abstract": "BACKGROUND: ) from nasopharyngeal samples from children with recurrent episodes of wheezing than from those without such illnesses. METHODS: In this multicenter trial, we randomly assigned patients 18 to 59 months of age who presented to an emergency department with a moderate-to-severe episode of wheezing to receive azithromycin once daily at a dose of 12 mg per kilogram of body weight or matching placebo for 5 days. The primary outcome was the sum of scores on the Asthma Flare-up Diary for Young Children (ADYC) over 5 days. Primary-outcome scores could range from 5 to 35, with higher scores indicating more severe wheezing-related symptoms. Efficacy was assessed separately in patients who tested positive for pathogenic bacteria (the positive cohort) and in those who tested negative (the negative cohort). Secondary outcomes were length of stay in the emergency department, length of hospital stay, and return emergency department visits or hospitalizations within 72 hours. Bacterial clearance and antimicrobial resistance were measured at follow-up visits 1 to 3 weeks after randomization. RESULTS: Among 840 patients who underwent randomization, 521 tested positive for pathogenic bacteria. The trial was stopped for futility by the data and safety monitoring board after a planned interim analysis. ADYC scores did not differ significantly between the azithromycin and placebo groups in either the positive cohort (median, 9.59 [interquartile range, 7.29 to 12.60] vs. 9.72 [interquartile range, 7.66 to 12.17]; P = 0.70) or the negative cohort (median, 9.30 [interquartile range, 6.97 to 11.62] vs. 9.10 [interquartile range, 7.19 to 11.45]; P = 0.69). In the positive cohort, bacterial clearance was 58.7% in the azithromycin group and 11.4% in the placebo group. Secondary outcomes appeared to be similar in the two groups for both cohorts, as did the development of bacterial resistance and the incidence of adverse events. CONCLUSIONS: Azithromycin did not lead to a greater reduction in the severity of wheezing-related symptoms than placebo in preschool-age children who presented to the emergency department with moderate-to-severe acute wheezing. (Funded by the National Heart, Lung, and Blood Institute and others; AZ-SWED ClinicalTrials.gov number, NCT04669288.).",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13186117?pdf=render"
+}

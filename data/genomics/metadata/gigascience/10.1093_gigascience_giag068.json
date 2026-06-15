@@ -1,0 +1,22 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Improved discovery of <i>de novo</i> mutations using TrioDNM and VRFS",
+  "doi": "10.1093/gigascience/giag068",
+  "openalex_id": "https://openalex.org/W7164206334",
+  "pmcid": "",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag068",
+  "authors": [
+    "Petr Danecek",
+    "Eugene J. Gardner",
+    "Joanna Kaplanis",
+    "Matthew E. Hurles",
+    "Sarah Lindsay"
+  ],
+  "published": "2026-06-08",
+  "abstract": "BACKGROUND: Identifying de novo mutations (DNM) is an important component of both genetic research studies and clinical diagnostic workflows, but is complicated by distinguishing true mutations from sequencing errors. Likelihood-based error models are more accurate than inferring mutations from genotypes alone but the resulting callsets still have high false positive rates. RESULTS: We identify that the main source of false positive DNMs comes from the use of genotype likelihoods in an otherwise robust mutational model. To address this issue, we propose two alternative methods which build on an existing DNM calling approach DeNovoGear, but with higher accuracy and no decrease in sensitivity. Furthermore, we developed a method which collects allele specific frequency profiles in the sequenced cohort from across many unrelated samples and identifies sites that either demonstrate high rates of sequencing and mapping errors, or are unlikely to be clinically significant due to their high recurrence rate.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

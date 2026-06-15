@@ -1,0 +1,25 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Advances in the diagnosis and detection of chronic kidney disease",
+  "doi": "10.1016/s0140-6736(26)00702-6",
+  "openalex_id": "https://openalex.org/W7163424608",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00702-6/fulltext",
+  "authors": [
+    "Jennifer S. Lees",
+    "L Zhang",
+    "Urmila Anandh",
+    "Andreas Kronbichler",
+    "Lori-Ann Fisher",
+    "Matthew Borg",
+    "Angela Y Wang",
+    "Adeera Levin"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

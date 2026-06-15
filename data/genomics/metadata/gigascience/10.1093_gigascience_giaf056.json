@@ -1,0 +1,28 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Chromosome-level genome assembly of <i>Pinus massoniana</i> provides insights into conifer adaptive evolution",
+  "doi": "10.1093/gigascience/giaf056",
+  "openalex_id": "https://openalex.org/W4410861850",
+  "pmcid": "PMC12122422",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf056",
+  "authors": [
+    "Hu Chen",
+    "Xinghu Qin",
+    "Yinghao Chen",
+    "Haoyu Zhang",
+    "Yuanheng Feng",
+    "Jianhui Tan",
+    "Xinhua Chen",
+    "La Hu",
+    "Junkang Xie",
+    "Jianbo Xie",
+    "Zhangqi Yang"
+  ],
+  "published": "2025-01-01",
+  "abstract": "Pinus massoniana, a conifer of significant economic and ecological value in China, is renowned for its wide adaptability and oleoresin production. We sequenced and assembled the chromosomal-level P. massoniana genome, revealing 80,366 protein-coding genes and significant gene family expansions associated with stress response and plant-pathogen interactions. Long-intron genes, which are predominantly presented in low-copy gene families, are strongly linked to the recent long terminal repeat burst in the Pinus genome. By reanalyzing population transcriptomic data, we identified genetic markers linked to oleoresin synthesis, including those within the CYP450 and TPS gene families. The results suggest that the genes of the resin terpene biosynthesis pathway can be activated in several cell types, and the oleoresin yield may depend on the rate-limiting enzymes. Using a multiomics algorithm, we identified several regulatory factors, including PmMYB4 and PmbZIP2, that interact with TPS and CYP450 genes, potentially playing a role in oleoresin production. This was further validated through molecular genetics analyses. We observed signatures of adaptive evolution in dispersed duplicates and horizontal gene transfer events that have contributed to the species adaptation. This study provides insights for further research into the evolutionary biology of conifers and lays the groundwork for genomic-assisted breeding and sustainable management of Masson pine.",
+  "data_availability": "Data Availability StatementThe genomic and transcriptomic sequence data generated in this study are available under NCBI BioProject accession PRJNA1240911. The genomic and transcriptomic sequence data reused in this study are available under the NCBI BioProject accessions: PRJNA561037, PRJNA576798, PRJNA595650, PRJNA637602, PRJNA636599, PRJNA647052, PRJNA648715, PRJNA655997, PRJNA656380, PRJNA693351, PRJNA707606, PRJNA743934, PRJNA744619, PRJNA748221, PRJNA749363, PRJNA781761, PRJNA863936, and PRJNA667166. All additional supporting data are available in the GigaScience repository, GigaDB [85].",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12122422?pdf=render"
+}

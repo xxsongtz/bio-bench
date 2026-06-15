@@ -1,0 +1,21 @@
+{
+  "journal": "annals",
+  "bench": "clinical",
+  "title": "How Would You Manage This Patient With Iron Deficiency Anemia? Grand Rounds Discussion From Beth Israel Deaconess Medical Center",
+  "doi": "10.7326/annals-26-01369",
+  "openalex_id": "https://openalex.org/W7163897109",
+  "pmcid": "",
+  "url": "https://www.acpjournals.org/doi/10.7326/annals-26-01369",
+  "authors": [
+    "Joséphine A. Cool",
+    "Kylee L. Martens",
+    "Jason A. Freed",
+    "Zahir Kanjee"
+  ],
+  "published": "2026-06-08",
+  "abstract": "Iron deficiency anemia (IDA) is the most common cause of anemia worldwide and a major cause of disability, manifesting with symptoms including fatigue, weakness, exercise intolerance, worsening heart failure, impaired concentration, irritability, and depression. Women of reproductive age are disproportionately affected due to menstrual blood loss and gynecologic disorders. Iron deficiency anemia is diagnosed in patients who have both iron deficiency (ID), noted by low ferritin level and/or transferrin saturation, and anemia. Notably, iron deficiency (ID) can also occur in the absence of anemia, and overreliance on hemoglobin thresholds may risk missing the diagnosis in menstruating women due to flawed sex-specific reference ranges. Work-up for ID and IDA should focus on identifying the underlying cause of anemia, and may include a gynecologic work-up, bidirectional endoscopy, testing for Helicobacter pylori infection and celiac disease, as well as administering a trial of iron. Iron deficiency can be treated with either oral or intravenous iron. Although several guidelines address the diagnosis or management of ID and IDA, they differ in their recommendations based on the population studied, the clinical context, and the quality of the underlying evidence. Here, 2 hematologists and coauthors of the 2025 Iron Consortium Guideline published in Lancet Haematology discuss areas of guideline uncertainty relating to the diagnosis, evaluation, and treatment of patients with IDA and for Ms. B, a young woman diagnosed with ID.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

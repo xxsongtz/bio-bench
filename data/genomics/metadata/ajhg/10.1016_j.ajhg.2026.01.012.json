@@ -1,0 +1,32 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "SMN1 variants identified by false-positive SMA newborn screening tests: Therapeutic hurdles and functional and epidemiological solutions",
+  "doi": "10.1016/j.ajhg.2026.01.012",
+  "openalex_id": "https://openalex.org/W7128724830",
+  "pmcid": "PMC13087420",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.01.012",
+  "authors": [
+    "Brunhilde Wirth",
+    "Joyosmita Das",
+    "Heike Kölbel",
+    "Shuxiang Goh",
+    "Michelle A. Farrar",
+    "Valentina Piano",
+    "Sebastian Zetzsche",
+    "Nico Fuhrmann",
+    "Jutta Becker",
+    "Mert Karakaya",
+    "Yougang Zhang",
+    "Yuqing Cao",
+    "Afsaneh Taghipour-Sheshdeh",
+    "Brett W. Stringer",
+    "Jean Giacomotto"
+  ],
+  "published": "2026-02-12",
+  "abstract": "Newborn screening (NBS) for spinal muscular atrophy (SMA) enables rapid diagnosis and pre-symptomatic treatment of infants with bi-allelic SMN1 deletions. Standard PCR-based assays detect ∼95% of cases by identifying the absence of SMN1 exon 7; however, rare sequence variants can escape detection. We describe two newborns (in Germany and Australia) identified by NBS as lacking SMN1 but subsequently shown to carry a single SMN1 copy-with no SMN2 in P1 and one SMN2 copy in P2. Gene-specific long-range PCR and Sanger sequencing revealed two distinct 4-bp deletions in SMN1 exon 7 (c.855_858delAGAA [p.Arg288AlafsTer5] in P1 and c.861_864delAAGG [p.Arg288AlafsTer5] in P2). Both variants disrupt the reverse primer-binding site used in NBS assays and cause the same frameshift p.Arg288AlafsTer5, predicted to be deleterious. A plethora of assays demonstrated preserved exon 7 splicing, markedly reduced SMN protein abundance, and wild-type-like protein thermostability. In vivo, expression of the p.Arg288AlafsTer5 protein in zebrafish fully rescued the progressive motor and survival defects of smn1-deficient mutants. These findings raise the possibility that this novel SMN isoform has enhanced functional efficiency relative to the wild type. Population data (gnomAD) suggest that ∼800 individuals of European ancestry may carry these variants in trans with an SMN1 deletion, yet none have been reported with SMA. Based on our data, no therapy was initiated. Both children remain healthy at 24 months of age, avoiding >US$4 million in potential treatment costs. These findings challenge the assumption that complete loss of full-length SMN invariably causes SMA and suggest that very low levels of this novel SMN isoform can sustain normal motor development.",
+  "data_availability": "Data and code availabilityData generated or analyzed during this study are included in the published article and the corresponding supplemental information. Zebrafish resources used in this study include the previously described smn1Y262stop mutant line and a newly generated transgenic line, Tg(UBI-mKate2-SMN1-861VUS). These lines are not deposited in public repositories but are available from Dr. J. Giacomotto upon reasonable request, in accordance with institutional and ethical regulations.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13087420?pdf=render"
+}

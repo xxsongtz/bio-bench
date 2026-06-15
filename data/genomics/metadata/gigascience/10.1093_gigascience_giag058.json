@@ -1,0 +1,29 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Leveraging machine learning and network biology approaches to predict brain gene expression from blood transcriptomes",
+  "doi": "10.1093/gigascience/giag058",
+  "openalex_id": "https://openalex.org/W7161566910",
+  "pmcid": "PMC13201078",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag058",
+  "authors": [
+    "Çiğdem Sevim Bayrak",
+    "Qi Zeng",
+    "Marjan Ilkov",
+    "Scott J. Russo",
+    "Minghui Wang",
+    "Bin Zhang"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Blood-based biomarkers offer a promising non-invasive strategy for detecting disease-related changes and monitoring tissue and organ health, including brain function. While recent studies have leveraged blood transcriptomic data to predict gene expression in the brain, existing models generally suffer from poor accuracy, limiting their translational utility. FINDINGS: We present an integrative prediction system (IPS) that combines machine learning with network biology to predict region-specific brain gene expression from blood transcriptomic data. Our framework integrates global blood transcriptomic signals, co-expression network features, and inter-tissue gene-gene interaction data linking blood genes to their target genes in the brain. Applied to the Genotype-Tissue Expression cohort, IPS substantially outperforms existing approaches in both the number and accuracy of brain genes that can be reliably predicted from blood. Notably, immune-related blood genes emerged as key contributors to model performance, underscoring the systematic interplay between peripheral immune signaling and central nervous system. CONCLUSIONS: These findings highlight the potential of blood-based transcriptomic models as scalable, non-invasive tools for studying brain function and developing diagnostic and prognostic biomarkers for neurological and psychiatric disorders.",
+  "data_availability": "Data availabilityThe gene expression data and the associated sample information are publicly available through the GTEx Consortium portal. Specifically, we used GTEx Analysis V8 bulk tissue RNA-seq gene read count data and the corresponding meta files [16]. The code and input files for an illustrative example are available on GitLab (https://gitlab.com/csbayrak/ips), and a snapshot of the project has been archived on Zenodo under doi:10.5281/zenodo.17477449 [31]. The IPS workflow is registered in WorkflowHub doi:10.48546/workflowhub.workflow.2139.1 [32]. ROSMAP gene expression data were obtained from the Religious Orders Study and Memory and Aging Project cohort and are available through the AMP-AD Knowledge Portal, under controlled access (Synapse accession: syn2580853). DOME-ML annotations can be accessed via the DOME registry (accession xrf3z08hoe) [33].",
+  "datasets": [
+    {
+      "url": "https://gitlab.com/csbayrak/ips",
+      "platform": "GitLab",
+      "context": "Data availabilityThe gene expression data and the associated sample information are publicly available through the GTEx Consortium portal. Specifically, we used GTEx Analysis V8 bulk tissue RNA-seq gene read count data and the corresponding meta files [16]. The code and input files for an illustrati"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13201078?pdf=render"
+}

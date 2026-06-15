@@ -1,0 +1,20 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Romiplostim versus Placebo for Chemotherapy-Induced Thrombocytopenia",
+  "doi": "10.1056/nejmc2604757",
+  "openalex_id": "https://openalex.org/W7163358546",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmc2604757",
+  "authors": [
+    "Hanny Al-Samkari",
+    "Kejia Wang",
+    "Gerald A Soff"
+  ],
+  "published": "2026-06-03",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

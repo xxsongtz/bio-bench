@@ -1,0 +1,23 @@
+{
+  "journal": "aje",
+  "bench": "clinical",
+  "title": "Network analysis of pairwise relative tuberculosis transmission probabilities in Lima, Peru",
+  "doi": "10.1093/aje/kwag067",
+  "openalex_id": "https://openalex.org/W7140083234",
+  "pmcid": "",
+  "url": "https://academic.oup.com/aje/article-lookup/doi/10.1093/aje/kwag067",
+  "authors": [
+    "Anne N. Shapiro",
+    "Meredith B. Brooks",
+    "Chuan Huang",
+    "Megan B Murray",
+    "Laura White",
+    "Helen E Jenkins"
+  ],
+  "published": "2026-03-20",
+  "abstract": "Identifying transmission events is important in understanding infectious disease dynamics. Such events are typically unobservable, particularly in respiratory diseases such as tuberculosis (TB). We apply network techniques to identify transmission clusters and features shared within clusters. We estimate directed pairwise transmission probabilities via an existing iterative algorithm that employs a modified Naïve Bayes classifier and use these probabilities to create a network. We explore noise reduction techniques to trim low-probability edges. We group individuals with TB based on edges informed by transmission probabilities via network clustering algorithms. We apply our framework to simulated data and assess clustering algorithm performance. We then apply this approach to data from a cohort study in Lima, Peru, and examine homogeneity of the clusters using a binary entropy measure. We find cluster performance to be consistent across all edge-trimming scenarios and clustering methods. We find high levels of entropy, implying heterogeneity for age, sex, socioeconomic status, individuals who work outside the home, and people using public transit. We analyze estimated directed pairwise transmission probabilities with network techniques. The approach is consistent across network construction and clustering methods and can be applied to any disease outbreak to understand its dynamics. This article is part of a Special Collection on Latino Health.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

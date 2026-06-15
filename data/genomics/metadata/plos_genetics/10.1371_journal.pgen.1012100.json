@@ -1,0 +1,41 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Lactate and histone H3K18 lactylation are associated with metabolic control of gene expression in the retina",
+  "doi": "10.1371/journal.pgen.1012100",
+  "openalex_id": "https://openalex.org/W7151755469",
+  "pmcid": "PMC13095125",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012100",
+  "authors": [
+    "Mohita Gaur",
+    "Matthew J. Brooks",
+    "Xulong Liang",
+    "Ke Jiang",
+    "Anjani Kumari",
+    "Milton A. English",
+    "Paolo Cifani",
+    "Maria C. Panepinto",
+    "Jacob Nellissery",
+    "Robert N. Fariss",
+    "Laura Dardot Campello",
+    "Claire Marchal",
+    "Anand Swaroop"
+  ],
+  "published": "2026-04-08",
+  "abstract": "High aerobic glycolysis in retinal photoreceptors, as in cancer cells, is implicated in mitigating energy and metabolic demands. Lactate, a product of glycolysis, can exert epigenetic regulation through histone lactylation in cancer. Here, we show that enhanced ATP production during mouse retinal development is achieved primarily through increase in glycolysis. Histone lactylation, especially H3K18La, parallels increased glycolysis and lactate levels in the developing retina. Multi-omics analyses, combined with confocal imaging, reveal the localization of H3K18La near H3K27Ac in the euchromatin at promoters of active retinal genes. In mouse retinal explants, glucose metabolism is associated with lactate levels as well as H3K18La and consequently gene expression. However, inhibition of glycolysis with 2-deoxyglucose (2-DG) reduces global H3K18La and H3K27Ac marks with somewhat distinct transcriptional changes. Evaluation of accessible chromatin at H3K18La-marked promoters uncovers an enrichment of GC-rich motifs for transcription factors of SP, KMT and KLF families, among others, indicating the specificity of H3K18La-mediated gene regulation. Our results indicate glycolysis/lactate/H3K18La as a potential axis for transcriptional response to changing metabolic conditions in the retina, especially photoreceptors.",
+  "data_availability": "Data Availability StatementData and code availability • The next generation sequencing data generated in this study are available at the Gene Expression Omnibus (GEO; accession number GSE291677). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291677 • Custom code used for data analysis is available in GitHub (https://github.com/NEI-NNRL/2026_Mouse_Retina_H3K18La) Materials availability All unique/stable reagents generated in this study are available with a completed Materials Transfer Agreement per NIH policy. Further information and requests for resources and materials should be directed to and will be fulfilled by the corresponding author, Anand Swaroop (swaroopa@nei.nih.gov).",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291677",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementData and code availability • The next generation sequencing data generated in this study are available at the Gene Expression Omnibus (GEO; accession number GSE291677). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291677 • Custom code used for data analysis is ava"
+    },
+    {
+      "url": "https://github.com/NEI-NNRL/2026_Mouse_Retina_H3K18La",
+      "platform": "GitHub",
+      "context": "Data Availability StatementData and code availability • The next generation sequencing data generated in this study are available at the Gene Expression Omnibus (GEO; accession number GSE291677). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291677 • Custom code used for data analysis is ava"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13095125?pdf=render"
+}

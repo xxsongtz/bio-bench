@@ -1,0 +1,20 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Read-level genotyping of short tandem repeats using long reads and single-nucleotide variation with STRkit",
+  "doi": "10.1101/gr.280766.125",
+  "openalex_id": "https://openalex.org/W7124430364",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280766.125",
+  "authors": [
+    "David R Lougheed",
+    "Tomi Pastinen",
+    "Guillaume Bourque"
+  ],
+  "published": "2026-01-15",
+  "abstract": "Variation in short tandem repeats (STRs) is implicated in Mendelian disease and complex traits but can be difficult to resolve with short-read genome sequencing. We present STRkit, a software package for genotyping STRs using long-read sequencing (LRS) that uses proximate single-nucleotide variants to improve genotyping accuracy without a priori haplotype information. We show that STRkit has unique strengths versus other methods: It can use data from both major LRS technologies (Pacific Biosciences HiFi [PacBio] and Oxford Nanopore Technologies [ONT]) to output both allele- and read-level copy number and sequence; it performs best in benchmarking with F1 scores of 0.9631 and 0.9544 with PacBio and ONT data, respectively; it achieves higher rates of Mendelian consistency than other genotyping tools; and it is open source software. STRkit's features open up new possibilities for association testing, assessing patterns of STR inheritance and better understanding the functional effects of these notable repeat elements.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

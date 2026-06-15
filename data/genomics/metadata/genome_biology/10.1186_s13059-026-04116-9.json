@@ -1,0 +1,24 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Hybrid untargeted short-read and targeted long-read RNA sequencing facilitates genotype-phenotype associations at single-cell resolution",
+  "doi": "10.1186/s13059-026-04116-9",
+  "openalex_id": "https://openalex.org/W7162942376",
+  "pmcid": "",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04116-9",
+  "authors": [
+    "Jiayi Wang",
+    "María C. Maldifassi",
+    "Anna Bratus-Neuenschwander",
+    "Qin Zhang",
+    "Felix Beuschlein",
+    "David Pentón",
+    "Mark D. Robinson"
+  ],
+  "published": "2026-06-01",
+  "abstract": "Long-read single-cell RNA sequencing enables simultaneous and unbiased detection of transcriptomic variants and gene expression, but its application is limited by low read coverage, restricting genotype-phenotype analyses at single-cell resolution. We systematically evaluate short-read whole-transcriptome amplification (SR-WTA), long-read whole-transcriptome amplification (LR-WTA), and long-read targeted sequencing (LR-Twist). Based on these comparisons, we develop a hybrid strategy combining SR-WTA and LR-Twist within a Snakemake pipeline to leverage the strengths of both approaches. SR-WTA provides broad transcriptome coverage, while LR-Twist enriches a 50-gene panel for deeper variant detection. This approach improves the power to link mutational profiles with transcriptional programs at single-cell resolution.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

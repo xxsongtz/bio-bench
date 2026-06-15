@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Head and Neck Cancer",
+  "doi": "10.1001/jama.2026.4962",
+  "openalex_id": "https://openalex.org/W7162646892",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.4962",
+  "authors": [
+    "Kristin Walter"
+  ],
+  "published": "2026-05-28",
+  "abstract": "This JAMA Patient Page describes the risk factors and symptoms for head and neck cancer and the diagnosis and treatment of the disease.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

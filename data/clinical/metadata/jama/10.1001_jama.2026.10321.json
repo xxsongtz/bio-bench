@@ -1,0 +1,20 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "The <i>MV Hondius</i> Hantavirus Outbreak—Lessons for Pandemic Preparedness",
+  "doi": "10.1001/jama.2026.10321",
+  "openalex_id": "https://openalex.org/W7162441210",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.10321",
+  "authors": [
+    "Attila J. Hertelendy",
+    "Lawrence O. Gostin",
+    "Gregory R. Ciottone"
+  ],
+  "published": "2026-05-26",
+  "abstract": "This Perspective explores the hantavirus outbreak aboard the MV Hondius , examining how it revealed vulnerabilities in global health preparedness and outlining reforms to improve operational authority and coordination across jurisdictions.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

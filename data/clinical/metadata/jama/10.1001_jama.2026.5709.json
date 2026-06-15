@@ -1,0 +1,18 @@
+{
+  "journal": "jama",
+  "bench": "clinical",
+  "title": "Chatting With AI and the Electronic Health Record",
+  "doi": "10.1001/jama.2026.5709",
+  "openalex_id": "https://openalex.org/W7163521577",
+  "pmcid": "",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/10.1001/jama.2026.5709",
+  "authors": [
+    "Yulin Hswen"
+  ],
+  "published": "2026-06-04",
+  "abstract": "JAMA+ AI Associate Editor Yulin Hswen, ScD, MPH, spoke with Nigam Shah, MBBS, PhD, a professor of medicine at Stanford University and chief data scientist at Stanford Health Care, about the integration of AI into electronic health records for JAMA+ AI Conversations.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

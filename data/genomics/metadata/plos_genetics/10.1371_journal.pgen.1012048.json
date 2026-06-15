@@ -1,0 +1,24 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Cholinergic signaling modulates intestinal pathophysiology in a Drosophila model of cystic fibrosis",
+  "doi": "10.1371/journal.pgen.1012048",
+  "openalex_id": "https://openalex.org/W7130053514",
+  "pmcid": "PMC12923121",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012048",
+  "authors": [
+    "Elizabeth A. Lane",
+    "Afroditi Petsakou",
+    "Ying Liu",
+    "Weihang Chen",
+    "Mujeeb Qadiri",
+    "Yanhui Hu",
+    "Norbert Perrimon"
+  ],
+  "published": "2026-02-17",
+  "abstract": "Cystic fibrosis (CF) is a monogenic genetic disease caused by mutations in the Cystic Fibrosis Transmembrane conductance Regulator (CFTR) chloride/bicarbonate channel, which is expressed in certain epithelial cells. Current therapies focus on restoring CFTR function, but many gut-related pathologies persist, highlighting the need for complementary treatments to improve the quality of life of people with CF. In this study, we use Drosophila melanogaster as a model to investigate the gut-specific effects of Cftr loss. We demonstrate that enterocyte specific knockdown of Cftr in flies recapitulates several CF pathologies, including reduced intestinal motility, nutrient malabsorption, and decreased energy stores. Using single-nuclei RNA sequencing (snRNA-seq), we identify significant transcriptional changes in the CF model gut, including the upregulation of acetylcholine esterase (Ace, human AChE), which leads to reduced cholinergic signaling. Cholinergic signaling has been shown to affect CFTR function but this is the first time CFTR loss of function has been shown to alter cholinergic signaling. Functional assays confirm that cholinergic sensitivity is diminished in CF guts. Furthermore, restoring cholinergic signaling via Ace knockdown rescues multiple CF-associated phenotypes. Additionally, we identify the transcription factor Fork head (Fkh), the Drosophila homolog of human FOXA1/FOXA2, which is known to be a positive regulator of Cftr transcription in the intestine, as a positive regulator of Ace expression in CF guts. This study establishes the Drosophila gut as a powerful model to investigate CF pathogenesis, genetic modifiers, and identifies Ace and fkh as genetic modifiers. This work also suggests that enhancing cholinergic signaling may represent a viable therapeutic strategy for gastrointestinal manifestations of CF.",
+  "data_availability": "Data Availability StatementThe scRNA-seq portal for data mining is available at https://www.flyrnai.org/scRNA/. Raw RNA-seq reads and processed data files have been deposited in the NCBI Gene Expression Omnibus (GEO) database under accession code: GSE300597.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12923121?pdf=render"
+}

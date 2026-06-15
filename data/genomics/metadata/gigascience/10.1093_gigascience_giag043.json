@@ -1,0 +1,32 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Comparative analysis of 163 ant genomes reveals recurrent horizontal gene transfer from bacteria to ants",
+  "doi": "10.1093/gigascience/giag043",
+  "openalex_id": "https://openalex.org/W7151894637",
+  "pmcid": "",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag043",
+  "authors": [
+    "Janina Rinke",
+    "Lukas Franke",
+    "Ding He",
+    "Maike L. Fischer",
+    "Joel Vizueta",
+    "Lars A. Eicholt",
+    "Rasmus Stenbak Larsen",
+    "Zijun Xiong",
+    "Phoebe Cunningham",
+    "Lee M. Henry",
+    "Martin Kaltenpoth",
+    "Jürgen Gadau",
+    "Guojie Zhang",
+    "Jacobus J Boomsma",
+    "Lukas Schrader"
+  ],
+  "published": "2026-04-04",
+  "abstract": "BACKGROUND: Horizontal gene transfer (HGT) from bacteria can drive phenotypic innovation and adaptation in eukaryotes. Ants are likely carriers of HGT-derived genes, as they have repeatedly established mutualistic associations with vertically transmitted bacterial symbionts with direct access to the germline. However, the prevalence of HGT across ants and most other insects remains virtually unexplored. RESULTS: Here, we systematically investigated the genomes of over 160 species of ants and uncovered 497 protein-coding HGT events in 85 species, predominantly derived from intracellular symbionts. Among these, we identified several HGTs likely underpinning functional innovations, primarily by mediating immune-system adaptations or facilitating nutritional niche expansions. Several of these HGTs were conserved in sequence and synteny across multiple species, consistent with strong signatures of purifying selection over up to 40 million years. Functional and structural analysis of a horizontally acquired Xanthine-guanine phosphoribosyltransferase gene of Cardiocondyla ants reveals deep entrenchment of this protein in basic energy metabolism of the host, facilitated by the enzyme's substrate promiscuity. CONCLUSIONS: This study provides insights into the abundance and diversity of HGT from bacteria in the evolutionary history of ants. Furthermore, our comparative and functional analyses suggest that many of the horizontally acquired genes serve adaptive functions in ants, most prominently by expanding metabolic pathways or modulating immune responses.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

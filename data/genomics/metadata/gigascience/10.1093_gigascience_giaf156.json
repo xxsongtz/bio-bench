@@ -1,0 +1,27 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Generalizable machine learning models for rapid antimicrobial resistance prediction in unseen health care settings",
+  "doi": "10.1093/gigascience/giaf156",
+  "openalex_id": "https://openalex.org/W7124727626",
+  "pmcid": "PMC12908719",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf156",
+  "authors": [
+    "Diane Duroux",
+    "Paul P. Meyer",
+    "Giovanni Visonà",
+    "Niko Beerenwinkel"
+  ],
+  "published": "2025-12-19",
+  "abstract": "BACKGROUND: The deployment of machine learning in clinical settings is often hindered by the limited generalizability of the models. Models that perform well during development tend to underperform in new environments, limiting their clinical utility. This issue affects models designed for the rapid identification of antimicrobial resistance, which is essential to guide treatment decisions. Traditional susceptibility tests can take up to 3 days, whereas integrating matrix-assisted laser desorption/ionization time-of-flight (MALDI-TOF) mass spectrometry with machine learning has the potential to reduce this to 1 day. However, model performance declines drastically in hospitals or time frames outside the training data. RESULTS: To improve robustness, we develop advanced feature representations using masked autoencoders (MAEs) for MALDI-TOF spectra and chemical language models and SELF-referencing embedded strings (SELFIES) for antimicrobials. Cross-validated on data from 4 medical institutions, our models demonstrate improved performance and stability. The MAE and SELFIES encodings increase the area under the precision-recall curve by 4% when evaluated on unseen time periods, while the MAE and Molformer language model encodings improve it by 10% when applied across different hospitals. CONCLUSIONS: These results underscore the value of combining deep learning with chemical and spectral information to build generalizable, high-impact clinical artificial intelligence.",
+  "data_availability": "Data AvailabilityThe MALDI-TOF spectra used in this project can be obtained by downloading the DRIAMS dataset [17]. The code, data, and results presented in this article are available in the GigaScience repository, GigaDB [33]. The repository includes metadata, binned and MAE-preprocessed spectra, and drug encodings required to reproduce the analyses, along with a ZIP archive of the associated GitHub repository, the trained model weight files, and all data necessary to regenerate the figures.",
+  "datasets": [
+    {
+      "url": "https://doi.org/10.5061/dryad.bzkh1899q",
+      "platform": "Dryad",
+      "context": "17. Weis C, CuénodC, Rieck B, et al. DRIAMS: database of resistance information on antimicrobials and MALDI-TOF mass spectra. Dryad. 2022. 10.5061/dryad.bzkh1899q"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12908719?pdf=render"
+}

@@ -1,0 +1,30 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "Tissue-specific mRNA m <sup>6</sup> A reprogramming unveils vitamin-driven post-transcriptional regulation in mice",
+  "doi": "10.1101/gr.280968.125",
+  "openalex_id": "https://openalex.org/W7160856350",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280968.125",
+  "authors": [
+    "Jia Li",
+    "Anrui Liu",
+    "Runzhou Liu",
+    "Zihe Xu",
+    "Meng Yang",
+    "Xiaoqi Zheng",
+    "Y Tian",
+    "Shengjun Wen",
+    "Kaixin Cao",
+    "Daoqiang Lu",
+    "Chen Huang",
+    "Tong‐Meng Yan",
+    "Xiaoyun Wang"
+  ],
+  "published": "2026-05-11",
+  "abstract": "Vitamins are essential metabolic cofactors, yet their roles in epitranscriptomic regulation, particularly N 6 -methyladenosine (m 6 A) modification, remain unclear. Here, we investigate the effects of various vitamins (VB2, VB6, and VB12) on the mRNA m 6 A epitranscriptome in multiple mouse tissues (brain, liver, and testis). Clustering analyses reveal closer similarity between the brain and testis m 6 A profiles, whereas the liver exhibits a unique pattern, reflecting tissue-specific regulatory dynamics. More than 90% of m 6 A sites are independent of mRNA abundance, highlighting the post-transcriptional role of m 6 A modification. Additionally, alternative splicing (AS) variations reveal complex interactions between vitamins, m 6 A modification, and AS, with tissue- and vitamin-specific effects on biological pathways. We identify 22 comethylation modules, associated with pathways such as neurodegenerative diseases and immune regulation. Key vitamin-responsive genes are found as central regulators of m 6 A dynamics, aligning with known roles of vitamins in metabolism, neural plasticity, and gene expression. Together, our findings provide the first comprehensive atlas of vitamin-driven, tissue-specific m 6 A modifications, offering new insights into the post-transcriptional regulatory mechanisms underlying vitamin-mediated cellular functions and their implications for nutritional or pharmacological modulation of the epitranscriptome in health and disease.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

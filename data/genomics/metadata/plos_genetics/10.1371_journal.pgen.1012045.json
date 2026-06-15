@@ -1,0 +1,20 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Octopamine signaling from clock neurons plays dual roles in Drosophila long-term memory",
+  "doi": "10.1371/journal.pgen.1012045",
+  "openalex_id": "https://openalex.org/W7129699367",
+  "pmcid": "PMC12923120",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012045",
+  "authors": [
+    "Yuto Kurata",
+    "Taishi Yoshii",
+    "Takaomi Sakai"
+  ],
+  "published": "2026-02-17",
+  "abstract": "Circadian clock genes are best known for regulating circadian rhythms, but they also play crucial roles in memory processes. This suggests that memory is modulated by neural networks containing clock neurons, although the underlying mechanisms remain unclear. In Drosophila melanogaster, approximately 240 clock neurons are grouped into at least eight distinct clusters. Among them, the dorsal-lateral neurons (LNds) are required for maintaining long-term memory (LTM). In contrast, the neuropeptide Pigment-dispersing factor (Pdf), expressed in both small and large ventral-lateral neurons (s-LNvs and l-LNvs, respectively), functions as a circadian output signal and is also essential for maintaining LTM. In addition, Pdf-expressing neurons (hereafter, Pdf neurons) release neurotransmitters other than Pdf, which are involved in LTM consolidation. However, the specific transmitters used by LNds and Pdf neurons in LTM processing have remained unknown. Here, we show that octopamine signaling from LNds is essential for LTM maintenance, whereas octopamine in Pdf neurons is essential for LTM consolidation. Temporally restricted knockdown of Tyramine β hydroxylase (Tbh), the gene encoding the enzyme required for octopamine synthesis, disrupted LTM maintenance when targeted in LNds, whereas it impaired LTM consolidation when targeted in Pdf neurons. Notably, Tbh knockdown in LNds or Pdf neurons had minimal effects on circadian behavioral rhythms or sleep. These findings reveal that octopamine released from specific subtypes of clock neurons independently regulates distinct phases of LTM in Drosophila.",
+  "data_availability": "Data Availability StatementAll data are in the manuscript and/or supporting information files.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC12923120?pdf=render"
+}

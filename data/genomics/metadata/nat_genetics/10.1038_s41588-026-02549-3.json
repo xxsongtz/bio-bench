@@ -1,0 +1,34 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "Genome-wide fine-mapping improves identification of causal variants",
+  "doi": "10.1038/s41588-026-02549-3",
+  "openalex_id": "https://openalex.org/W7143397731",
+  "pmcid": "PMC13083259",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02549-3",
+  "authors": [
+    "Yang Wu",
+    "Zhili Zheng",
+    "Loic Thibaut",
+    "Tian Lin",
+    "Qian Feng",
+    "Hao Cheng",
+    "Loic Yengo",
+    "Michael E. Goddard",
+    "Naomi R. Wray",
+    "Peter M. Visscher",
+    "Jian Zeng"
+  ],
+  "published": "2026-03-30",
+  "abstract": "Fine-mapping refines genotype–phenotype association signals to identify causal variants underlying complex traits. However, current methods typically focus on individual genomic loci and do not account for the global genetic architecture. Here we demonstrate the advantages of performing genome-wide fine-mapping (GWFM) with functional annotations and develop methods to facilitate GWFM. In simulations and real data analyses, GWFM outperforms current methods across several metrics, including error control, mapping power, resolution, precision, replication rate and trans-ancestry phenotype prediction. Across 48 complex traits, we identify credible sets that collectively explain 18% of the SNP-based heritability $$({h}_{\\mathrm{SNP}}^{2})$$ on average, with 30% credible sets located outside genome-wide significant loci. Leveraging the genetic architecture estimated from GWFM, we predict that fine-mapping over 50% of $${h}_{\\mathrm{SNP}}^{2}$$ would require an average of 2 million samples. Finally, as proof-of-principle, we highlight a known causal variant at FTO influencing body mass index and identify new missense causal variants influencing schizophrenia and Crohn’s disease risk. A new method for performing genome-wide fine-mapping with functional annotations outperforms current methods across several metrics, including error control, mapping power, resolution, precision, replication rate and cross-ancestry phenotype prediction.",
+  "data_availability": "Data Availability StatementOur SBayesRC-enabled genome-wide fine-mapping results for 599 complex traits are available at https://sbayes.pctgplots.cloud.edu.au/data/SBayesRC/share/Finemap/v1.1/ and via Zenodo at 10.5281/zenodo.15293207 (ref. 65). The UKB data are available through formal application to the UKB (http://www.ukbiobank.ac.uk). The GWAS summary data for 597 complex traits in UKB are from http://www.nealelab.is/uk-biobank/. The LD data used in this study are available at https://cnsgenomics.com/software/gctb/#Download. All the other datasets used in this study are available in the public domain.Summary-data-based genome-wide BMMs are implemented in a public available software GCTB at https://cnsgenomics.com/software/gctb/#Download and are available via Zenodo at 10.5281/zenodo.18478994 (ref. 66). Methods to compute LCS and GCS have also been implemented in GCTB (https://cnsgenomics.com/software/gctb/#Genome-wideFine-mappinganalysis). Online tool for predicting fine-mapping power: https://gctbhub.cloud.edu.au/shiny/power/.",
+  "datasets": [
+    {
+      "url": "http://www.ukbiobank.ac.uk",
+      "platform": "UK Biobank",
+      "context": "Data Availability StatementOur SBayesRC-enabled genome-wide fine-mapping results for 599 complex traits are available at https://sbayes.pctgplots.cloud.edu.au/data/SBayesRC/share/Finemap/v1.1/ and via Zenodo at 10.5281/zenodo.15293207 (ref. 65). The UKB data are available through formal application "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13083259?pdf=render"
+}

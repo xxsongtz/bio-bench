@@ -1,0 +1,29 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "spRefine denoises and imputes spatial transcriptomic data with a reference-free framework powered by genomic language model",
+  "doi": "10.1101/gr.281001.125",
+  "openalex_id": "https://openalex.org/W7127285979",
+  "pmcid": "PMC13138011",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.281001.125",
+  "authors": [
+    "Tianyu Liu",
+    "Tinglin Huang",
+    "Wengong Jin",
+    "Tinyi Chu",
+    "Rex Ying",
+    "Hongyu Zhao"
+  ],
+  "published": "2026-02-03",
+  "abstract": "The analysis of spatial transcriptomic data is hindered by high noise levels and missing gene measurements, challenges that are further compounded by the higher cost of spatial data compared to traditional single-cell data. To overcome this challenge, we introduce spRefine, a deep learning framework that leverages genomic language models to jointly denoise and impute spatial transcriptomic data. Our results demonstrate that spRefine yields more robust cell- and spot-level representations after denoising and imputation, substantially improving data integration. In addition, spRefine serves as a strong framework for model pretraining and the discovery of novel biological signals, as highlighted by multiple downstream applications across data sets of varying scales. Notably, spRefine enhances the accuracy of spatial aging clock estimations and uncovers new aging-related relationships associated with key biological processes, such as neuronal function loss, which offers new insights for analyzing aging effect with spatial transcriptomics.",
+  "data_availability": "Code availabilityOur computation resources are based on Yale High-performance Computing Center (YCRC). For data preprocessing, we reply on one CPU with up to 800 GB. For model training, we utilize one NVIDIA A100 (H100) GPU with up to 100 GB RAM. Details of running statistics and hyperparameter settings can be found in Supplemental Table 2. The codes of this project can be found at GitHub (https://github.com/HelloWorldLTY/sprefine) and as Supplemental Code. The license is MIT license.",
+  "datasets": [
+    {
+      "url": "https://github.com/HelloWorldLTY/sprefine",
+      "platform": "GitHub",
+      "context": "Code availabilityOur computation resources are based on Yale High-performance Computing Center (YCRC). For data preprocessing, we reply on one CPU with up to 800 GB. For model training, we utilize one NVIDIA A100 (H100) GPU with up to 100 GB RAM. Details of running statistics and hyperparameter sett"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13138011?pdf=render"
+}

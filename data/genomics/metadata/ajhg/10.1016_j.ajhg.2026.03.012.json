@@ -1,0 +1,23 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "PACells identifies phenotype-associated cell states from single-cell chromatin accessibility profiles",
+  "doi": "10.1016/j.ajhg.2026.03.012",
+  "openalex_id": "https://openalex.org/W7153176526",
+  "pmcid": "",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2026.03.012",
+  "authors": [
+    "Jiao Hua",
+    "Qiongyu Sheng",
+    "Shutong Xiao",
+    "Yang Zhou",
+    "Jing Qi",
+    "Shuilin Jin"
+  ],
+  "published": "2026-04-10",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

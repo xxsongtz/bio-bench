@@ -1,0 +1,21 @@
+{
+  "journal": "plos_genetics",
+  "bench": "genomics",
+  "title": "Canalization of neural dynamics by δ-protocadherins in the developing zebrafish optic tectum",
+  "doi": "10.1371/journal.pgen.1012171",
+  "openalex_id": "https://openalex.org/W7163025282",
+  "pmcid": "PMC13241009",
+  "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012171",
+  "authors": [
+    "Sayantanee Biswas",
+    "Michelle R. Emond",
+    "G. Stevenson Philip",
+    "James D. Jontes"
+  ],
+  "published": "2026-06-01",
+  "abstract": "Brain dynamics are constrained by the underlying topology of neuronal networks. How genes collaborate to organize these neural networks during development remains an enduring mystery. In humans, large numbers of genes have been implicated in neurodevelopmental disorders that are characterized by variable and overlapping phenotypes. The complexity of the brain and the heterogeneity of the disorders makes understanding the relationships between genes, development and neural function challenging. Beginning in the 1940s, Waddington suggested the concept of canalization to describe the role of genes as buffering developmental trajectories against genetic and environmental variation, leading to precise outcomes. Here, we show that members of the δ-protocadherin family of homophilic cell adhesion molecules, Protocadherin-19 and Protocadherin-17, contribute to developmental canalization of neural dynamics in the visual system of larval zebrafish. We provided oriented visual stimuli to zebrafish larvae and performed in vivo 2-photon calcium imaging in the optic tectum. The latent dynamics resulting from the population activity were remarkably conserved among different wild type larvae, allowing quantitative comparisons within and among genotypes. In both Protocadherin-19 and Protocadherin-17 mutants, the latent dynamics diverged stochastically from wild type, suggesting that the loss of these adhesion molecules leads to stochastic phenotypic variability and introduced disruptions of circuit organization that varied among individual mutants. These results are consistent with the developmental canalization of a vertebrate neural circuit, and suggest a framework for understanding the observed variability in complex brain disorders.",
+  "data_availability": "Data Availability StatementThe data used for this manuscript are available at: https://doi.org/10.5281/zenodo.18616323.",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13241009?pdf=render"
+}

@@ -1,0 +1,31 @@
+{
+  "journal": "ajhg",
+  "bench": "genomics",
+  "title": "A gene-specific variance-control approach corrects polygenicity-driven inflation observed in transcriptome-wide association studies",
+  "doi": "10.1016/j.ajhg.2025.12.014",
+  "openalex_id": "https://openalex.org/W7124847439",
+  "pmcid": "PMC13087401",
+  "url": "https://www.cell.com/ajhg/fulltext/10.1016/j.ajhg.2025.12.014",
+  "authors": [
+    "Yanyu Liang",
+    "Festus M. Nyasimi",
+    "Hae Kyung Im"
+  ],
+  "published": "2026-01-20",
+  "abstract": "Transcriptome-wide association studies (TWASs) and related methods (xWASs) have been widely adopted in genetic studies to understand molecular traits as mediators between genetic variation and disease. However, the effect of polygenicity on the validity of these mediator-trait association tests has largely been overlooked. Given the widespread polygenicity of complex traits, it is necessary to assess the accuracy of these mediator-trait association tests. We found that, for highly polygenic target traits, the standard test based on linear regression is inflated, leading to dramatically increased false-positive rates that grow linearly with sample size and heritability. To address this inflation, we propose an effective variance-control method-similar to genomic control but allowing for a different correction factor for each gene. Using simulated and real data, as well as theoretical derivations, we show that our method yields calibrated false-positive rates, outperforming existing approaches. We further demonstrate that methods analogous to TWASs, namely those that associate genetic predictors of mediating traits with target traits, suffer from similar inflation issues. We advise developers of genetic predictors for molecular traits (including polygenic risk scores, PRSs) to compute and provide the necessary inflation parameters to ensure proper false-positive control. Finally, we have updated our PrediXcan software package and resources to facilitate this correction for end users.",
+  "data_availability": "Data and code availability •The code used to perform our inflation analysis is available in GitHub: https://github.com/hakyimlab/twas-inflation.•We provide a shinyapp at https://imlab.shinyapps.io/twas-inflation/, which can be used to replicate these results and perform visualization using different parameters.•We provide updated prediction models with Phi at www.predictdb.org.",
+  "datasets": [
+    {
+      "url": "https://github.com/hakyimlab/twas-inflation",
+      "platform": "GitHub",
+      "context": "Data and code availability •The code used to perform our inflation analysis is available in GitHub: https://github.com/hakyimlab/twas-inflation.•We provide a shinyapp at https://imlab.shinyapps.io/twas-inflation/, which can be used to replicate these results and perform visualization using different"
+    },
+    {
+      "url": "https://github.com/hakyimlab/twas-inflation.•We",
+      "platform": "GitHub",
+      "context": "Data and code availability •The code used to perform our inflation analysis is available in GitHub: https://github.com/hakyimlab/twas-inflation.•We provide a shinyapp at https://imlab.shinyapps.io/twas-inflation/, which can be used to replicate these results and perform visualization using different"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13087401?pdf=render"
+}

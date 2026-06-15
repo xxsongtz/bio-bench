@@ -1,0 +1,30 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Elecoglipron, an oral small molecule GLP-1 receptor agonist in adults with type 2 diabetes (SOLSTICE): a multicentre, phase 2b, randomised, placebo-controlled trial",
+  "doi": "10.1016/s0140-6736(26)00802-0",
+  "openalex_id": "https://openalex.org/W7163917252",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00802-0/fulltext",
+  "authors": [
+    "Vanita R Aroda",
+    "Melanie J Davies",
+    "Jill Maaske",
+    "Marcus Millegård",
+    "Víctor López Juan",
+    "Jens Aberle",
+    "Andreea Ciudin",
+    "Rory J McCrimmon",
+    "Olof Eklund",
+    "Judy L. Shih",
+    "Mikaela Sjöstrand",
+    "Donna Zarzuela",
+    "Julio Rosenstock"
+  ],
+  "published": "2026-06-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

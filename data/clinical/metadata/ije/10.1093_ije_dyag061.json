@@ -1,0 +1,28 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Age-specific mortality patterns across influenza pandemics: evidence from all-cause mortality data across multiple populations",
+  "doi": "10.1093/ije/dyag061",
+  "openalex_id": "https://openalex.org/W7161250291",
+  "pmcid": "PMC13178679",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag061",
+  "authors": [
+    "Lauren E. Steele",
+    "Andrea M. Tilstra",
+    "Kirsty R. Short",
+    "Svenn‐Erik Mamelund",
+    "Elizabeth Wrigley-Field"
+  ],
+  "published": "2026-04-13",
+  "abstract": "BACKGROUND: Understanding age-specific mortality patterns across historic influenza pandemics is crucial for future pandemic preparedness. Prior research shows that, while the 1918 pandemic caused unprecedented mortality in younger adults, subsequent pandemics in 1957, 1968, and 2009 displayed varying mortality patterns, with elevated risks in some younger populations and elderly populations. However, cross-national comparative analyses of these patterns using harmonized all-cause mortality data remain lacking but are critical for informing public health strategies. METHODS: We analysed age-specific all-cause absolute and percentage excess mortality patterns across 48 populations during the 1918, 1957, 1968, and 2009 influenza pandemics by using data from the Human Mortality Database. RESULTS: While the 1918 pandemic consistently showed a peak in positive absolute excess mortality at younger ages (5-39 years), age-specific mortality patterns in 1918 also varied substantially across the populations, particularly at older and early-childhood ages; subsequent pandemics lacked this peak and revealed varied mortality patterns across the age groups, including inconsistent excess mortality rates among the elderly. The percentage of excess mortality also differed by country and pandemic, highlighting the complexity of age-based mortality risks. CONCLUSION: This work demonstrates that reports of increased severity among young people as a universal feature of all historical influenza pandemics may have been exaggerated, influenced by the exceptional mortality among the young during the 1918 pandemic.",
+  "data_availability": "Data availabilityData from the HMD are freely accessible from https://www.mortality.org/. All data presented here are fully reproducible and the link to our Open Science Framework (OSF) repository is available at https://osf.io/3jzxy/?view_only=a472559852c448739f6d53fa2419d6f8.",
+  "datasets": [
+    {
+      "url": "https://osf.io/3jzxy/?view_only=a472559852c448739f6d53fa2419d6f8",
+      "platform": "OSF",
+      "context": "Data availabilityData from the HMD are freely accessible from https://www.mortality.org/. All data presented here are fully reproducible and the link to our Open Science Framework (OSF) repository is available at https://osf.io/3jzxy/?view_only=a472559852c448739f6d53fa2419d6f8."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13178679?pdf=render"
+}

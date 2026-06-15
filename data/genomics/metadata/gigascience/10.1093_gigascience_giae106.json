@@ -1,0 +1,35 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "Data reuse in agricultural genomics research: challenges and recommendations",
+  "doi": "10.1093/gigascience/giae106",
+  "openalex_id": "https://openalex.org/W4406324497",
+  "pmcid": "PMC11727710",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giae106",
+  "authors": [
+    "Alenka Hafner",
+    "Victoria L. DeLeo",
+    "Cecilia Deng",
+    "Christine G. Elsik",
+    "Damarius S. Fleming",
+    "Peter W. Harrison",
+    "Ted Kalbfleisch",
+    "Bruna Petry",
+    "Boas Pucker",
+    "Elsa H Quezada-Rodríguez",
+    "Christopher K. Tuggle",
+    "James E. Koltes"
+  ],
+  "published": "2025-01-01",
+  "abstract": "The scientific community has long benefited from the opportunities provided by data reuse. Recognizing the need to identify the challenges and bottlenecks to reuse in the agricultural research community and propose solutions for them, the data reuse working group was started within the AgBioData consortium framework. Here, we identify the limitations of data standards, metadata deficiencies, data interoperability, data ownership, data availability, user skill level, resource availability, and equity issues, with a specific focus on agricultural genomics research. We propose possible solutions stakeholders could implement to mitigate and overcome these challenges and provide an optimistic perspective on the future of genomics and transcriptomics data reuse.",
+  "data_availability": "Data AvailabilityNo additional analysis was conducted for this white paper. The recommendations resulting from analysis can be found online [127].",
+  "datasets": [
+    {
+      "url": "https://github.com/AgBioData/Data-Reuse",
+      "platform": "GitHub",
+      "context": "127. AgBioData Data Reuse Working Group's Recommendations. https://github.com/AgBioData/Data-Reuse. Accessed 2024 April 1."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC11727710?pdf=render"
+}

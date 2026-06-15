@@ -1,0 +1,36 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Using reciprocally retained gene families to detect whole-genome multiplications in plants",
+  "doi": "10.1186/s13059-026-04032-y",
+  "openalex_id": "https://openalex.org/W7138302956",
+  "pmcid": "PMC13141510",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04032-y",
+  "authors": [
+    "Setareh Tasdighian",
+    "Cecilia Sensalari",
+    "Steven Maere"
+  ],
+  "published": "2026-03-17",
+  "abstract": "Traces of ancient whole-genome multiplications (WGMs) have been observed all over the plant kingdom and have been associated with various evolutionary processes, such as increased evolvability, speciation, adaptation to changing environments, domestication and the origin of evolutionary novelties. However, understanding the impact of WGMs on plant evolution requires accurate detection of WGM events, which is challenging because of rapid signal erosion due to genome rearrangements, sequence divergence and the occurrence of additional large- and small-scale duplications. Here, we investigate whether reciprocally retained gene families, i.e. gene families that preferentially expand through WGM and rarely exhibit small-scale duplications, can be used as WGM markers in angiosperms. Using stochastic birth-death modeling of gene families’ gene count profiles across species to test for WGM presence or absence, we demonstrate that strongly reciprocally retained gene families have higher power to detect true WGMs and to reject false WGMs than non-reciprocally retained gene families. Although none of the reciprocally retained gene families is a perfect WGM marker on its own, we show that using an extended set of such families as input for birth-death and $${K}_{\\text {S}}$$ distribution modeling approaches leads to better WGM detection performance than using entire genomes. A pipeline to use reciprocally retained gene families for $${K}_{\\text {S}}$$ distribution-based WGM inference in angiosperms has been implemented in ksrates v2.0.",
+  "data_availability": "Data Availability StatementCode for the birth-death model and cLRTs is available at https://github.com/VIB-PSB/BirthDeathModel [92]. ksrates v2.0 software and code is available at https://github.com/VIB-PSB/ksrates [78]. OrthoMCLight is available at https://github.com/VIB-PSB/OrthoMCLight [93]. All code is released under the GPL-3.0 license. All input and output files for the cLRT and WGDgc analyses can be found in the following zenodo archive [67]: https://www.doi.org/10.5281/zenodo.15225339.",
+  "datasets": [
+    {
+      "url": "https://github.com/VIB-PSB/BirthDeathModel",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode for the birth-death model and cLRTs is available at https://github.com/VIB-PSB/BirthDeathModel [92]. ksrates v2.0 software and code is available at https://github.com/VIB-PSB/ksrates [78]. OrthoMCLight is available at https://github.com/VIB-PSB/OrthoMCLight [93]. All "
+    },
+    {
+      "url": "https://github.com/VIB-PSB/ksrates",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode for the birth-death model and cLRTs is available at https://github.com/VIB-PSB/BirthDeathModel [92]. ksrates v2.0 software and code is available at https://github.com/VIB-PSB/ksrates [78]. OrthoMCLight is available at https://github.com/VIB-PSB/OrthoMCLight [93]. All "
+    },
+    {
+      "url": "https://github.com/VIB-PSB/OrthoMCLight",
+      "platform": "GitHub",
+      "context": "Data Availability StatementCode for the birth-death model and cLRTs is available at https://github.com/VIB-PSB/BirthDeathModel [92]. ksrates v2.0 software and code is available at https://github.com/VIB-PSB/ksrates [78]. OrthoMCLight is available at https://github.com/VIB-PSB/OrthoMCLight [93]. All "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13141510?pdf=render"
+}

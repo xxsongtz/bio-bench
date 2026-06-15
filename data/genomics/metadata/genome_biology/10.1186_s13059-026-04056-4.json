@@ -1,0 +1,23 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Predicting extinction risk of gibbons from genomes of extinct Yunnan lar gibbon",
+  "doi": "10.1186/s13059-026-04056-4",
+  "openalex_id": "https://openalex.org/W7143440175",
+  "pmcid": "PMC13159376",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04056-4",
+  "authors": [
+    "Ao Luo",
+    "Hang-Yu Tian",
+    "Song Li",
+    "Christian Roos",
+    "Sheng Wang",
+    "Dong-Dong Wu"
+  ],
+  "published": "2026-03-30",
+  "abstract": "BACKGROUND: All species of gibbons are endangered, with the Yunnan lar gibbons (Hylobates lar yunnanensis) officially declared extinct in the wild in 2022. While human activities are frequently cited as major factor, the population structure, evolutionary history, and patterns of genomic erosion of endangered or extinct species remain poorly understood. RESULTS: We obtain genomic data from museum specimens of the extinct Yunnan lar gibbon, as well as from extant gibbon populations, and conduct a comprehensive assessment of population history and the genomic consequences of recent declines. Our findings indicate that Pleistocene climate change greatly impacted the available habitats of the lar gibbon. In addition to climatic factors, we observe a bimodal distribution of heterozygosity in the Yunnan lar gibbon, likely resulting from a severe recent inbreeding event following a population bottleneck, which pushed the population to the brink of collapse. By integrating genomic data from other gibbon species, we propose that the heterozygosity distribution serves as a better indicator for assessing the conservation status of gibbon species. CONCLUSIONS: The interaction between genomic features and external factors, such as environmental conditions, likely contributed to the extinction of the Yunnan lar gibbon. The insights and resources generated from this study will boost the research in gibbon conservation genomics and assist in determining conservation priorities, evaluating, and improving conservation measures.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13159376?pdf=render"
+}

@@ -1,0 +1,25 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "scArchon: a scalable benchmarking framework for assessing single-cell perturbation models",
+  "doi": "10.1186/s13059-026-04104-z",
+  "openalex_id": "https://openalex.org/W7160933972",
+  "pmcid": "PMC13162514",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04104-z",
+  "authors": [
+    "Jean Radig",
+    "Robin Droit",
+    "Daria Doncevic",
+    "Albert Li",
+    "Duc Bui",
+    "Luis Herfurth",
+    "Thaddeus Kühn",
+    "Carl Herrmann"
+  ],
+  "published": "2026-05-12",
+  "abstract": "BACKGROUND: The accurate prediction of cellular responses to perturbations, such as drug treatments, remains a pivotal challenge in single-cell transcriptomics. While numerous deep learning tools have been developed for this task, their systematic benchmarking across diverse datasets and performance metrics has been limited. RESULTS: Here, we present scArchon, a reproducible, modular benchmarking platform built on Snakemake. It is designed to evaluate perturbation response prediction tools in an unbiased and extensible manner. Employing six representative single-cell RNA-seq datasets, we compare leading methods such as scGen, CPA, trVAE, scPRAM, scVIDR, scDisInFact, SCREEN, scPreGAN, and CellOT against baselines. We assess model performance using a composite of statistical and biological metrics. Our analysis reveals heterogeneous performance. While methods like trVAE, scGen, scPRAM, and scVIDR achieve robust results across multiple datasets, other tools occasionally underperform even compared to linear or control baselines. Notably, models with favorable quantitative scores may fail to retain key biological perturbation signatures, underscoring the need for gene-level evaluation. CONCLUSIONS: scArchon provides a unified, extensible foundation for large-scale, standardized benchmarking of perturbation prediction tools, facilitating methodological transparency and accelerating development in this rapidly evolving field. We encourage adoption of scArchon and sharing of containerized tools to drive progress in single-cell perturbation modeling.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13162514?pdf=render"
+}

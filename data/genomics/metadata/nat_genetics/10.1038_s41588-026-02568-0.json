@@ -1,0 +1,23 @@
+{
+  "journal": "nat_genetics",
+  "bench": "genomics",
+  "title": "k-mer-based approaches to unlock genebank genomics for targeted crop improvement",
+  "doi": "10.1038/s41588-026-02568-0",
+  "openalex_id": "https://openalex.org/W7155082438",
+  "pmcid": "",
+  "url": "https://www.nature.com/articles/10.1038/s41588-026-02568-0",
+  "authors": [
+    "Anna E. Backhaus",
+    "Jesús Quiroz-Chávez",
+    "Susanne Dreisigacker",
+    "Emile Cavalet-Giorsa",
+    "Cristóbal Uauy",
+    "Simon G. Krattinger"
+  ],
+  "published": "2026-04-21",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,66 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "External validation of machine learning models—registered models and adaptive sample splitting",
+  "doi": "10.1093/gigascience/giaf036",
+  "openalex_id": "https://openalex.org/W4410348606",
+  "pmcid": "PMC12077397",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giaf036",
+  "authors": [
+    "Giuseppe Gallitto",
+    "Robert Englert",
+    "Bálint Kincses",
+    "Raviteja Kotikalapudi",
+    "Jialin Li",
+    "Kevin Hoffschlag",
+    "Ulrike Bingel",
+    "Tamás Spisák"
+  ],
+  "published": "2025-01-01",
+  "abstract": "BACKGROUND: Multivariate predictive models play a crucial role in enhancing our understanding of complex biological systems and in developing innovative, replicable tools for translational medical research. However, the complexity of machine learning methods and extensive data preprocessing and feature engineering pipelines can lead to overfitting and poor generalizability. An unbiased evaluation of predictive models necessitates external validation, which involves testing the finalized model on independent data. Despite its importance, external validation is often neglected in practice due to the associated costs. RESULTS: Here we propose that, for maximal credibility, model discovery and external validation should be separated by the public disclosure (e.g., preregistration) of feature processing steps and model weights. Furthermore, we introduce a novel approach to optimize the trade-off between efforts spent on model discovery and external validation in such studies. We show on data involving more than 3,000 participants from four different datasets that, for any \"sample size budget,\" the proposed adaptive splitting approach can successfully identify the optimal time to stop model discovery so that predictive performance is maximized without risking a low-powered, and thus inconclusive, external validation. CONCLUSION: The proposed design and splitting approach (implemented in the Python package \"AdaptiveSplit\") may contribute to addressing issues of replicability, effect size inflation, and generalizability in predictive modeling studies.",
+  "data_availability": "Data AvailabilityEmpirical analysis was based on data provided by the following sources: (1) the Human Connectome Project (WU-Minn Consortium, principal investigators: D. Van Essen and K. Ugurbil; 1U54MH091657), funded by the sixteen National Institutes of Health (NIH) institutes and centers that support the NIH Blueprint for Neuroscience Research; (2) the ABIDE consortium [31], (3) Imperial College London (IXI, principal investigator: D. L. Hill, other investigators: S. C. R. Williams, S. M. Smith, and D. Hawkes; GR/S21533/02); and (4) the University of Wisconsin [34]. Raw and preprocessed data used in the present study are publicly available for download in their respective repositories:ABIDE raw data [31] available via the 1000 Functional Connectomes Project [51].ABIDE preprocessed dataset [35] available via osf.io [52]HCP1200 raw data [32] available via ConnectomeDB [53]HCP1200 preprocessed data [41] available via Human Connectome Project [54]BCW preprocessed dataset [34] available at Kaggle [55].IXI raw data [33] available via Biomedical Image Analysis Group—IXI Dataset [56]IXI preprocessed dataset [44] available via Zenodo [57].The Python implementation of the AdaptiveSplit package is publicly available on GitHub [29] (https://github.com/pni-lab/adaptivesplit). Additionally, the Python scripts and data used for the analyses presented in this manuscript can be accessed in the GitHub repository [50], with archival copies of the code available in Software Heritage [58]. Dome-ML (Data, Optimization, Model and Evaluation in Machine Learning) annotations are available via the DOME registry under accession 0p6q20kd4b [48].",
+  "datasets": [
+    {
+      "url": "https://github.com/pni-lab/adaptivesplit",
+      "platform": "GitHub",
+      "context": "Data AvailabilityEmpirical analysis was based on data provided by the following sources: (1) the Human Connectome Project (WU-Minn Consortium, principal investigators: D. Van Essen and K. Ugurbil; 1U54MH091657), funded by the sixteen National Institutes of Health (NIH) institutes and centers that su"
+    },
+    {
+      "url": "https://github.com/pni-lab/AdaptiveSplitAnalysis",
+      "platform": "GitHub",
+      "context": "50. Gallitto G, Englert R, Kincses B, et al. External Validation of Machine Learning Models—Registered Models and Adaptive Sample Splitting. [Computer software]. GitHub. n.d.; Retrieved May 27, 2024 from https://github.com/pni-lab/AdaptiveSplitAnalysis. Accessed 27 May 2024.10.1093/gigascience/giaf0"
+    },
+    {
+      "url": "https://osf.io/hc4md",
+      "platform": "OSF",
+      "context": "52. Kamalaker Dadi . Benchmarking connectome models. OSF. 2018. https://osf.io/hc4md. Accessed 27 May 2024."
+    },
+    {
+      "url": "https://db.humanconnectome.org/",
+      "platform": "HCP",
+      "context": "53. ConnectomeDB. Human Connectome Project Data Releases. 2013. https://db.humanconnectome.org/. Accessed 27 May 2024."
+    },
+    {
+      "url": "https://www.humanconnectome.org/",
+      "platform": "HCP",
+      "context": "54. Connectome Coordination Facility. Human Connectome Project. 2013. https://www.humanconnectome.org/. Accessed 27 May 2024."
+    },
+    {
+      "url": "https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data",
+      "platform": "Kaggle",
+      "context": "55. Breast Cancer Wisconsin (Diagnostic) Data Set. Kaggle 2017. https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data. Accessed 27 May 2024."
+    },
+    {
+      "url": "https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directory/?origin_url=https://github.com/pni-lab/AdaptiveSplitAnalysis",
+      "platform": "GitHub",
+      "context": "58. Gallitto G, Englert R, Kincses B, et al. External Validation of Machine Learning Models—Registered Models and Adaptive Sample Splitting (Version 1). [Computer software]. Software Heritage, 2025. https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directo"
+    },
+    {
+      "url": "https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directory/?origin_url=https://github.com/pni-lab/AdaptiveSplitAnalysis.10.1093/gigascience/giaf036PMC1207739740366867",
+      "platform": "GitHub",
+      "context": "58. Gallitto G, Englert R, Kincses B, et al. External Validation of Machine Learning Models—Registered Models and Adaptive Sample Splitting (Version 1). [Computer software]. Software Heritage, 2025. https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directo"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12077397?pdf=render"
+}

@@ -1,0 +1,20 @@
+{
+  "journal": "ije",
+  "bench": "clinical",
+  "title": "Realistic presentation of estimated propensity score in the causal directed acyclic graph—response to Kim",
+  "doi": "10.1093/ije/dyag013",
+  "openalex_id": "https://openalex.org/W7130548900",
+  "pmcid": "",
+  "url": "https://academic.oup.com/ije/article-lookup/doi/10.1093/ije/dyag013",
+  "authors": [
+    "Mohammad Alì Mansournia",
+    "Maryam Nazemipour",
+    "Mahyar Etminan"
+  ],
+  "published": "2026-01-28",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

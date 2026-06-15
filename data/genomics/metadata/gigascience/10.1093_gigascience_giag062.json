@@ -1,0 +1,39 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "PathoFact 2.0: an integrative pipeline for the prediction of antimicrobial resistance genes, virulence factors, toxins and toxin-associated proteins, and biosynthetic gene clusters in metagenomes",
+  "doi": "10.1093/gigascience/giag062",
+  "openalex_id": "https://openalex.org/W7162066713",
+  "pmcid": "PMC13224393",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag062",
+  "authors": [
+    "Luis F Delgado",
+    "Júlia Ortís Sunyer",
+    "Cedric C Laczny",
+    "Oskar Hickl",
+    "Patrick May",
+    "Paul Wilmes"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: Antimicrobial resistance genes (ARGs) and virulence factors (VFs) are central contributors to the global health crisis surrounding drug-resistant infections. FINDINGS: We introduce PathoFact 2.0, an enhanced pipeline for improved ARG, VF, toxin, and biosynthetic gene clusters (BGCs) prediction. Key improvements include an updated machine learning (ML) model for VF identification, expanded hidden Markov model profiles for VFs and toxin-associated proteins, a new ML model for toxin and toxin-associated proteins identification, and the integration of antiSMASH 7.0 for predicting BGCs. CONCLUSIONS: Our upgrades make PathoFact 2.0 a more powerful and user-friendly platform for predicting microbiome-based pathogenicity and resistance, providing a crucial tool for better understanding and addressing the challenges posed by antimicrobial resistance and infectious diseases.PathoFact 2.0 is available at https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2. It is compatible with Linux operating systems.",
+  "data_availability": "Data availabilityPathoFact 2.0 is accessible at https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2. Additionally, the core databases required to run the pipeline can be found at https://zenodo.org/records/14192463. The ML datasets used for training, validation, and benchmarking of PathoFact 2.0 can be found at https://zenodo.org/records/17647372.",
+  "datasets": [
+    {
+      "url": "https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2",
+      "platform": "GitLab",
+      "context": "Data availabilityPathoFact 2.0 is accessible at https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2. Additionally, the core databases required to run the pipeline can be found at https://zenodo.org/records/14192463. The ML datasets used for training, validation, and benchmarking of Path"
+    },
+    {
+      "url": "https://zenodo.org/records/14192463",
+      "platform": "Zenodo",
+      "context": "Data availabilityPathoFact 2.0 is accessible at https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2. Additionally, the core databases required to run the pipeline can be found at https://zenodo.org/records/14192463. The ML datasets used for training, validation, and benchmarking of Path"
+    },
+    {
+      "url": "https://zenodo.org/records/17647372",
+      "platform": "Zenodo",
+      "context": "Data availabilityPathoFact 2.0 is accessible at https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2. Additionally, the core databases required to run the pipeline can be found at https://zenodo.org/records/14192463. The ML datasets used for training, validation, and benchmarking of Path"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13224393?pdf=render"
+}

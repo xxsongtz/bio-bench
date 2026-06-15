@@ -1,0 +1,40 @@
+{
+  "journal": "gigascience",
+  "bench": "genomics",
+  "title": "MIFE and MIFD: Minimum information for fermentation experiments and devices",
+  "doi": "10.1093/gigascience/giag038",
+  "openalex_id": "https://openalex.org/W7153715000",
+  "pmcid": "PMC13184968",
+  "url": "https://academic.oup.com/gigascience/article-lookup/doi/10.1093/gigascience/giag038",
+  "authors": [
+    "Georgios Georgakilas",
+    "Brett Metcalfe",
+    "Ariane Bize",
+    "M R Brett - Crowther",
+    "Emilie Fernandez",
+    "Susana María Alonso Villela",
+    "S. Owen",
+    "Rudolf Wittner",
+    "David Camilo Corrales",
+    "Anselm von Gladiss",
+    "Peter Blomberg",
+    "Munazah Andrabi",
+    "César Arturo Aceves Lara",
+    "Hans Mattila",
+    "Marily Wiebe",
+    "Theodore Dalamagas",
+    "Jasper  J. Koehorst"
+  ],
+  "published": "2026-01-01",
+  "abstract": "BACKGROUND: As the technological advancements of the early 21st century are pushing industrial biotechnology (IB) into the realm of Big Data-driven innovation, the requirement for trustworthy data management, annotation, and standardization is emerging as a necessity. Minimum information models (MIMs) have long been used across disciplines as the backbone of good data management practices by providing the scaffold upon which standardized recording of metadata can adequately and succinctly describe an understudied phenomenon. FINDINGS: Here we present a minimum set of metadata, named the minimum information for fermentation experiments (MIFE) and devices (MIFD), that has been specifically designed to accommodate the data management and annotation needs of IB-related fermentation experiments. Although the proposed schema is tailored to IB applications, MIFE and MIFD build upon well-established models and community standards to facilitate easier integration with existing infrastructure and easier adoption by the community, as well as aim to integrate Findable, Accessible, Interoperable, and Reproducible (FAIR) principles in the IB field. In addition, the integration with FAIR Data Station (FAIR DS), a tool that offers metadata validation and enables the automated uptake of (meta)data from data management repositories such as FAIRDOM-SEEK, is showcased. The proposed models are accompanied by a Python package that enables their programmatic use by creating a Linked Data Modeling Language (LinkML) schema that can fuel subsequent analyses. CONCLUSIONS: Through the promotion and simplification of knowledge discovery, we believe that MIFE and MIFD can accelerate the application of state-of-the-art artificial intelligence (AI) methods and the adoption of explainable AI to better understand bioprocesses at scale.",
+  "data_availability": "Data AvailabilityAll resources described in this study are publicly available. The ontology documentation (MIFD and MIFE) is available here [74]. BioPortal serves as the ontology repository for MIFD [75] and MIFE [76]. The information deposited in the web servers is under the GPL-3.0 license. FAIR Data Station is accessible through its web portal [60] and also hosts validation tutorials [77]. MIFE is integrated with IBISBA Knowledge Hub [59]. As of the date of submission, Supplementary File 3 is compatible with FAIR-DS version 1.2.20-dev. For the most up-to-date version, visit the GitLab repository of the project [55]. The metadata models presented in this study are published under the GNU General Public License (GPL) version 3.0.",
+  "datasets": [
+    {
+      "url": "https://gitlab.com/bioindustry-4.0/mim_ontology",
+      "platform": "GitLab",
+      "context": "55. bioindustry-4.0 /MiM_Ontology. GitLab. https://gitlab.com/bioindustry-4.0/mim_ontology. Accessed 31 March 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13184968?pdf=render"
+}

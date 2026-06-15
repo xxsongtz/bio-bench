@@ -1,0 +1,22 @@
+{
+  "journal": "genome_research",
+  "bench": "genomics",
+  "title": "A transcriptome-wide systematic search does not detect A-to-I RNA editing in <i>cis</i> -antisense RNA duplexes",
+  "doi": "10.1101/gr.280820.125",
+  "openalex_id": "https://openalex.org/W7135026307",
+  "pmcid": "",
+  "url": "https://genome.cshlp.org/content/10.1101/gr.280820.125",
+  "authors": [
+    "Zohar Rosenwasser",
+    "Roni Cohen-Fultheim",
+    "Ofir Shliefer",
+    "Erez Y. Levanon",
+    "Eli Eisenberg"
+  ],
+  "published": "2026-03-12",
+  "abstract": "A-to-I RNA editing, catalyzed by the adenosine deaminase acting on RNA (ADAR) enzymes, is a posttranscriptional process that modifies RNA sequences and diversifies the transcriptome. ADARs bind to double-stranded RNA (dsRNA), and their specificity and efficiency are affected by the structural properties of these substructures. In most cases, the dsRNA structure arises from homology between two segments of the same RNA molecule that fold into RNA stem structures. Another possible source of dsRNA is cotranscription of sense and antisense strands of the same genomic region. Binding of these complementary, naturally occurring, antisense transcripts (NATs) results in a perfect RNA duplex, which may be targeted by ADARs. To explore the scope of ADAR editing of NAT-derived dsRNA, we examine editing levels at genome locations where both strands are transcribed. Our findings indicate that editing is rare in regions for which both strands cotranscribe. Moreover, even when RNA editing does occur in NAT regions, it is typically associated with secondary structures on a single strand, suggesting that editing depends on intramolecular structures rather than binding of NATs.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

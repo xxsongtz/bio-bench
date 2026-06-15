@@ -1,0 +1,46 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "A kingdom-wide full-length RNA atlas reveals the evolutionary landscapes of plant poly(A) tails",
+  "doi": "10.1186/s13059-026-04040-y",
+  "openalex_id": "https://openalex.org/W7140025277",
+  "pmcid": "PMC13130582",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04040-y",
+  "authors": [
+    "Yang Chen",
+    "Wenqin Lu",
+    "Hai He",
+    "Lihao Zheng",
+    "Xuehua Pan",
+    "Ting Sun",
+    "Fengjiao Bu",
+    "Yuhan Fang",
+    "Yufei Sun",
+    "Yanping Long",
+    "Meina Wang",
+    "Su Wu",
+    "lin liu",
+    "Jinbu Jia",
+    "Yuannian Jiao",
+    "Zhangli Hu",
+    "Yu Zhang",
+    "Jixian Zhai"
+  ],
+  "published": "2026-03-23",
+  "abstract": "BACKGROUND: Poly(A) tails play crucial roles in regulating mRNA degradation and translation, yet their evolutionary dynamics remain largely unexplored. RESULTS: Here, we generate a comprehensive full-length RNA atlas of poly(A) tail based on 130 million nanopore long-read transcripts spanning major lineages from algae to angiosperms. We find lineage-specific tail-length profiles: most land plants display peaks at approximately 20 and 45 nt, whereas green algae show a distinct peak at approximately 40 nt. Unexpectedly, poly(A)-less histone mRNAs are detected in several plant lineages, but are independently lost multiple times and replaced by polyadenylated transcripts in Selaginella and all angiosperms. Across all species, terminal uridylation typically targets poly(A) tails shorter than 25 nt. Poly(A) tail lengths of whole genome duplication derived gene pairs diverge over time, yet certain genes maintain relatively conserved distributions across species, which underscores poly(A) length regulation as an important post-transcriptional regulatory layer. CONCLUSIONS: Our study provides the first comprehensive poly(A) tail dataset spanning all major lineages of plant evolution, uncovering lineage-specific poly(A) tail length distributions. Notably, we reveal the presence of poly(A)-less transcripts in several plant clades, which is overlooked in previous transcriptomic studies. This atlas offers a valuable resource for understanding the evolutionary and regulatory complexity of mRNA 3' end formation across the plant kingdom.",
+  "data_availability": "Data Availability StatementThe raw sequencing data generated in this study were deposited in China National Center for Bioinformation with accession PRJCA034589 [77]. Read_info files for each FLEP-seq2 library were deposited at China National Center for Bioinformation with accession OMIX008666 [78]. The read-info file includes all the reads mapping to corresponding gene, poly(A) tail length of each read. Also, genome-wide gene-level summary data, including median poly(A) tail lengths for all genes, are available from the NGDC OMIX database at OMIX013523 [79]. Additionally, data derived from soybean, rice, and maize shoots, as well as Arabidopsis leaves (CNCB Accession CRX305990, CRX305977, CRX305996, CRX305993), were incorporated into the analysis [23, 57]. The source code of the web application and the processed data used in this study are available at Zenodo [80]. Researchers interested in accessing the Cycas debaoensis genome assembly are welcome to contact the corresponding author (zhangy2526@mail.sysu.edu.cn) to coordinate a Data Transfer Agreement (DTA). The core analytical scripts and pipelines generated for this study are publicly available in the GitHub repository [81].",
+  "datasets": [
+    {
+      "url": "https://zenodo.org/records/17845057",
+      "platform": "Zenodo",
+      "context": "80.Chen Y, Lu W, He H, Zheng L, Pan X, Sun T, Bu F, Fang Y, Sun Y, Long Y, et al. Web application and used data for poly(A) tail profiling in 20 plant species. Zenodo. https://zenodo.org/records/17845057. 2025."
+    },
+    {
+      "url": "https://github.com/ZhaiLab-SUSTech/Plant-polya-evolution",
+      "platform": "GitHub",
+      "context": "81.Chen Y, Lu W, He H, Zheng L, Pan X, Sun T, Bu F, Fang Y, Sun Y, Long Y, et al. Plant-polya-evolution. Github. https://github.com/ZhaiLab-SUSTech/Plant-polya-evolution. 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13130582?pdf=render"
+}

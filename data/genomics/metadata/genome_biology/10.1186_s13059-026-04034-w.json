@@ -1,0 +1,41 @@
+{
+  "journal": "genome_biology",
+  "bench": "genomics",
+  "title": "Proteomics and tracer metabolomics link GAPDH ISGylation to glycolytic control",
+  "doi": "10.1186/s13059-026-04034-w",
+  "openalex_id": "https://openalex.org/W7135056246",
+  "pmcid": "PMC13093933",
+  "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-026-04034-w",
+  "authors": [
+    "Denzel Eggermont",
+    "Lissa Eggermont",
+    "Nagihan Aslantas",
+    "Fabien Théry",
+    "Katie Boucher",
+    "Antje Beling",
+    "B Ghesquiere",
+    "Francis Impens"
+  ],
+  "published": "2026-03-11",
+  "abstract": "BACKGROUND: Ubiquitin-like protein ISG15 (interferon-stimulated gene 15) is implicated in the regulation of central carbon metabolism, but conflicting findings across experimental systems limit mechanistic insight. Here, we apply a multi-omics approach in cells ectopically expressing the ISGylation machinery independent of immune stimuli, to generate a systematic view of ISGylation in metabolic control. RESULTS: ISGylation preferentially targets metabolic enzymes, with marked enrichment among glycolytic proteins, suppressing the energy-yielding phase of glycolysis. Tracer metabolomics reveals a bottleneck at glyceraldehyde-3-phosphate dehydrogenase (GAPDH), reflected by accumulation of upstream intermediates and depletion of downstream metabolites. This arises from multisite ISGylation of lysines near its catalytic and regulatory regions, which reduces enzymatic activity without disrupting tetramer assembly. CONCLUSIONS: These findings identify GAPDH as a central metabolic checkpoint regulated by ISGylation and uncover a direct post-translational mechanism by which ISG15 controls energy metabolism.",
+  "data_availability": "Data Availability StatementThe mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE [87] partner repository with the dataset identifiers PXD065158 [88] and PXD071724 [89]. The metabolomics data have been deposited to the MetaboLights repository [90] under the study identifier MTBLS12619 [91]. Published sequencing data were obtained from the NCBI Gene Expression Omnibus under accession number GSE22004 [70, 92].",
+  "datasets": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE22004",
+      "platform": "NCBI GEO",
+      "context": "Data Availability StatementThe mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE [87] partner repository with the dataset identifiers PXD065158 [88] and PXD071724 [89]. The metabolomics data have been deposited to the MetaboLights repository [90] u"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD065158",
+      "platform": "PRIDE",
+      "context": "88.Eggermont D, Eggermont L, Aslantaş N, Thery F, Boucher K, Beling A, Ghesquière B, Impens F: Proteome-wide identification of ISG15 sites in HeLa cells. PXD065158. PRoteomics IDEntifications Database. https://www.ebi.ac.uk/pride/archive/projects/PXD065158. 2026."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/pride/archive/projects/PXD071724",
+      "platform": "PRIDE",
+      "context": "89.Eggermont D, Eggermont L, Aslantaş N, Thery F, Boucher K, Beling A, Ghesquière B, Impens F: Mapping ISG15 sites on GAPDH and PGK1 by AP-MS. PXD071724. PRoteomics IDEntifications Database. https://www.ebi.ac.uk/pride/archive/projects/PXD071724. 2026."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13093933?pdf=render"
+}

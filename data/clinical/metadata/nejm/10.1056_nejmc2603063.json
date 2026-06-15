@@ -1,0 +1,31 @@
+{
+  "journal": "nejm",
+  "bench": "clinical",
+  "title": "Ten Years of Hydroxyurea for Ugandan Children with Sickle Cell Anemia",
+  "doi": "10.1056/nejmc2603063",
+  "openalex_id": "https://openalex.org/W7162495051",
+  "pmcid": "",
+  "url": "https://www.nejm.org/doi/10.1056/nejmc2603063",
+  "authors": [
+    "Russell Ware",
+    "Robert Opoka",
+    "Teresa Latham",
+    "Phillip Kasirye",
+    "Priscilla Kasembo",
+    "Heather Hume",
+    "Isaac Birungi",
+    "Norah Kadde",
+    "Bill Wambaka",
+    "Maria Nakafeero",
+    "Andrea L. Conroy",
+    "George Tomlinson",
+    "Adam Lane",
+    "Chandy John"
+  ],
+  "published": "2026-05-27",
+  "abstract": "Ten Years of Hydroxyurea for Ugandan Children with Sickle Cell AnemiaTo the Editor: Sickle cell anemia is a severe inherited hemoglobinopathy with a large global burden, particularly in sub-Saharan Africa. 1 Hydroxyurea, which is standard therapy for sickle cell anemia in high-resource settings, has had encouraging short-term results in low-resource settings. 2,3However, long-term safety and benefits remain undefined in Africa, where malnutrition, malaria, and poor health care access confound outcomes.Here, we summarize the use of hydroxyurea treatment in young Ugandan children with sickle cell anemia in a series of three studies over a 10-year period.Starting in 2014, in the NOHARM (Novel Use of Hydroxyurea in an African Region with Malaria) study (NCT01976416), 207 children (mean age, 2.2 years) were randomly assigned to receive either hydroxyurea or placebo for 1 year, followed by open-label hydroxyurea for all the children.In the subsequent NOHARM MTD (Maximum Tolerated Dose) study (NCT03128515), 187 children underwent a second randomization to receive hydroxyurea at either a fixed dose or an escalated dose.For the past 6 years, in the extension study (NOHARM MTD LT [Long-Term]), 174 children (mean age, 12.8 years) have continued to receive hydroxyurea at the maximum tolerated dose, with total hydroxyurea exposure of 1861 years: 589 person-years in those who received a fixed dose and 1272 person-years in those who received the maximum tolerated dose, including 1070 personyears in the long-term extension.Across the 10year treatment period, the overall retention was 84% (174 of 207 children).",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

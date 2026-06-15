@@ -1,0 +1,19 @@
+{
+  "journal": "lancet",
+  "bench": "clinical",
+  "title": "Is ATLAS lifting the burden of stroke in people with large-vessel occlusion and low ASPECTS scores?",
+  "doi": "10.1016/s0140-6736(26)00873-1",
+  "openalex_id": "https://openalex.org/W7160505104",
+  "pmcid": "",
+  "url": "https://www.thelancet.com/journals/lancet/article/doi/10.1016/s0140-6736(26)00873-1/fulltext",
+  "authors": [
+    "Wim van Zwam",
+    "Urs Fischer"
+  ],
+  "published": "2026-05-01",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}
