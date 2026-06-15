@@ -1,0 +1,19 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "The UK government must publish a detailed impact assessment of the costs and benefits of the US-UK medicines partnership",
+  "doi": "10.1136/bmj.s733",
+  "openalex_id": "https://openalex.org/W7154750509",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s733",
+  "authors": [
+    "Sally Gainsbury",
+    "James Lomas"
+  ],
+  "published": "2026-04-17",
+  "abstract": "The terms of the trade deal with the US will reduce the cost effectiveness of the NHS’s finite resources, argue <b>Sally Gainsbury</b> and <b>James Lomas</b>",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

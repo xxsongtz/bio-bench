@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Palantir: NHS pilot’s “success” is questioned as second figure at major trust is linked to the tech giant",
+  "doi": "10.1136/bmj.s680",
+  "openalex_id": "https://openalex.org/W7153976056",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s680",
+  "authors": [
+    "Rhiannon Mihranian Osborne"
+  ],
+  "published": "2026-04-13",
+  "abstract": "Palantir: NHS pilot's \"success\" is questioned as second figure at major trust is linked to the tech giant Data used to justify the expansion of controversial software in the NHS is flawed",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

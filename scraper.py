@@ -87,7 +87,7 @@ JOURNALS: dict[str, dict] = {
     "bmj": {
         "label": "BMJ",
         "bench": "clinical",
-        "issns": ["0959-8138", "1468-5833"],
+        "issns": ["1756-1833", "0959-8138", "1468-5833"],
         "url_template": "https://www.bmj.com/lookup/doi/{doi}",
     },
     "aje": {
@@ -156,12 +156,14 @@ DATASET_DOMAINS: dict[str, str] = {
     "zenodo.org": "Zenodo",
     "github.com": "GitHub",
     "gitlab.com": "GitLab",
+    "bitbucket.org": "Bitbucket",
     "dataverse.harvard.edu": "Harvard Dataverse",
     "dataverse.org": "Dataverse",
     "icpsr.umich.edu": "ICPSR",
     "openicpsr.org": "openICPSR",
     "ncbi.nlm.nih.gov/geo": "NCBI GEO",
     "ncbi.nlm.nih.gov/sra": "NCBI SRA",
+    "ncbi.nlm.nih.gov/dbvar": "dbVar",
     "ebi.ac.uk/arrayexpress": "ArrayExpress",
     "ebi.ac.uk/ena": "ENA",
     "ebi.ac.uk/pride": "PRIDE",
@@ -185,6 +187,78 @@ DATASET_DOMAINS: dict[str, str] = {
     "ourworldindata.org": "Our World In Data",
     "healthdata.gov": "healthdata.gov",
     "code.ihme.washington.edu": "IHME",
+    # Government & public health data portals
+    "data.cdc.gov": "CDC Data",
+    "atsdr.cdc.gov": "CDC ATSDR",
+    "cdc.gov/nchs": "NCHS",
+    "wonder.cdc.gov": "CDC WONDER",
+    "census.gov": "US Census",
+    "data.gov": "Data.gov",
+    "bls.gov": "BLS",
+    "hhs.gov": "HHS",
+    "cms.gov": "CMS",
+    "medicare.gov/data": "Medicare Data",
+    "ahrq.gov": "AHRQ",
+    "data.europa.eu": "EU Open Data",
+    "ukdataservice.ac.uk": "UK Data Service",
+    "gesis.org": "GESIS",
+    "abs.gov.au": "ABS",
+    "statistics.gov.scot": "Scottish Statistics",
+    # Clinical & biomedical repositories
+    "vivli.org": "Vivli",
+    "nda.nih.gov": "NIMH Data Archive",
+    "dar.nimh.nih.gov": "NIMH DAR",
+    "niagads.org": "NIAGADS",
+    "iDASH": "iDASH",
+    "data.world": "data.world",
+    "re3data.org": "re3data",
+    "pangaea.de": "PANGAEA",
+    "lincs.hms.harvard.edu": "LINCS",
+    "g-node.org": "G-Node",
+    "brainlife.io": "brainlife.io",
+    "protocols.io": "protocols.io",
+    "cghub.ucsc.edu": "CGHub",
+    "tcga": "TCGA",
+    "gdc.cancer.gov": "GDC",
+    "portal.gdc.cancer.gov": "GDC",
+    "cancer.gov/ccg": "NCI CCG",
+    "gtexportal.org": "GTEx",
+    "encode-project.org": "ENCODE",
+    "encodeproject.org": "ENCODE",
+    # Dataverse instances & DOI prefixes for repositories
+    "borealisdata.ca": "Borealis",
+    "doi.org/10.5683": "Borealis",          # Borealis/Scholars Portal DOI prefix
+    "doi.org/10.7910": "Harvard Dataverse",  # Harvard Dataverse DOI prefix
+    "doi.org/10.5281": "Zenodo",             # Zenodo DOI prefix
+    "doi.org/10.6084": "Figshare",           # Figshare DOI prefix
+    "doi.org/10.17605": "OSF",               # OSF DOI prefix
+    "doi.org/10.3886": "ICPSR",              # ICPSR DOI prefix
+    "doi.org/10.25380": "UK Data Service",   # UK Data Service DOI prefix
+    "dataverse.nl": "DANS Dataverse",
+    "dans.knaw.nl": "DANS",
+    # Additional clinical & epidemiology data portals
+    "data.icmr.org.in": "ICMR Data",
+    "registry.opendata.aws": "AWS Open Data",
+    "portal.dementiasplatform.uk": "Dementias Platform UK",
+    "g2aging.org": "Gateway to Global Aging",
+    "nurseshealthstudy.org": "Nurses Health Study",
+    "alspac.bris.ac.uk": "ALSPAC",
+    "share.iarc.fr": "IARC",
+    "sites.cscc.unc.edu/aric": "ARIC",
+    "biologic.nih.gov": "BioLINCC",
+    "biolincc.nhlbi.nih.gov": "BioLINCC",
+    "sleepdata.org": "NSRR",
+    "www.ohri.ca": "Ottawa Hospital Research",
+    "connect.icpsr.umich.edu": "ICPSR",
+    "mortality.org": "HMD",
+    "www.mortality.org": "HMD",
+    "humanmortality.de": "HMD",
+    "ihis.ipums.org": "IPUMS",
+    "ipums.org": "IPUMS",
+    "usa.ipums.org": "IPUMS",
+    "nhanes.cdc.gov": "NHANES",
+    "seer.cancer.gov": "SEER",
+    "surveillance.cancer.gov": "NCI Surveillance",
 }
 
 NEGATIVE_PHRASES = [
@@ -200,8 +274,10 @@ NEGATIVE_PHRASES = [
 ]
 
 OPENALEX_BASE = "https://api.openalex.org"
-EPMC_BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest"
-EPMC_PDF_TPL = "https://europepmc.org/articles/{pmcid}?pdf=render"
+EPMC_BASE     = "https://www.ebi.ac.uk/europepmc/webservices/rest"
+EPMC_PDF_TPL  = "https://europepmc.org/articles/{pmcid}?pdf=render"
+NCBI_EFETCH   = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+NCBI_ESEARCH  = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
 
 REQUEST_TIMEOUT = 30
 MIN_DELAY = 0.5
@@ -318,11 +394,15 @@ def iter_openalex_works(
     per_page: int = 100,
     from_date: str = "",
     to_date: str = "",
+    oa_only: bool = False,
 ) -> Iterator[dict]:
     """Yield OpenAlex work records for a journal identified by ISSNs.
 
     OpenAlex accepts pipe-separated OR in filter values:
         primary_location.source.issn:0028-4793|1533-4406
+
+    oa_only=True adds open_access.is_oa:true to the filter, returning only
+    open-access articles (which typically have PMC deposits and JATS XML).
     """
     issn_filter = "|".join(issns)
     cursor = "*"
@@ -332,6 +412,8 @@ def iter_openalex_works(
             filter_parts.append(f"from_publication_date:{from_date}")
         if to_date:
             filter_parts.append(f"to_publication_date:{to_date}")
+        if oa_only:
+            filter_parts.append("open_access.is_oa:true")
 
         params: dict = {
             "filter": ",".join(filter_parts),
@@ -403,17 +485,61 @@ def local_name(el) -> str:
 
 
 def fetch_jats(session: requests.Session, pmcid: str) -> bytes | None:
-    url = f"{EPMC_BASE}/{pmcid}/fullTextXML"
+    """Fetch JATS XML for *pmcid*.
+
+    Priority:
+      1. Europe PMC fullTextXML  (fast, preferred)
+      2. NCBI E-utilities efetch  (fallback — covers author manuscripts not in EPMC OA)
+    """
+    # ── 1. Europe PMC ────────────────────────────────────────────────────────
+    epmc_url = f"{EPMC_BASE}/{pmcid}/fullTextXML"
     try:
-        resp = fetch(session, url, accept="application/xml")
+        resp = fetch(session, epmc_url, accept="application/xml")
         ct = resp.headers.get("Content-Type", "").lower()
-        if "xml" not in ct and not resp.content.lstrip()[:5] == b"<?xml":
-            logger.debug("No XML body for %s", pmcid)
-            return None
-        return resp.content
+        if "xml" in ct or resp.content.lstrip()[:5] == b"<?xml":
+            return resp.content
     except Exception as e:
         logger.debug("EPMC fullTextXML %s: %s", pmcid, e)
+
+    # ── 2. NCBI E-utilities efetch (fallback) ────────────────────────────────
+    pmcid_num = pmcid.replace("PMC", "").strip()
+    if not pmcid_num.isdigit():
         return None
+    try:
+        time.sleep(0.34)   # NCBI rate limit: ≤3 req/s unauthenticated
+        resp = fetch(
+            session, NCBI_EFETCH,
+            params={"db": "pmc", "id": pmcid_num, "rettype": "xml", "retmode": "xml"},
+            accept="application/xml",
+        )
+        if b"<article" in resp.content[:2000]:
+            logger.debug("NCBI efetch fallback succeeded for %s", pmcid)
+            return resp.content
+    except Exception as e:
+        logger.debug("NCBI efetch %s: %s", pmcid, e)
+
+    return None
+
+
+def ncbi_lookup_pmcid(session: requests.Session, doi: str) -> str:
+    """Search NCBI PMC for a DOI and return PMC ID string (e.g. 'PMC12345678').
+
+    Used as a fallback when EPMC's search returns no PMCID.
+    Returns empty string on failure.
+    """
+    try:
+        time.sleep(0.34)
+        resp = fetch(
+            session, NCBI_ESEARCH,
+            params={"db": "pmc", "term": f"{doi}[doi]",
+                    "retmode": "json", "retmax": "1"},
+        )
+        ids = resp.json().get("esearchresult", {}).get("idlist", [])
+        if ids:
+            return f"PMC{ids[0]}"
+    except Exception as e:
+        logger.debug("NCBI esearch for %s: %s", doi, e)
+    return ""
 
 
 def find_data_availability_node(root: etree._Element) -> etree._Element | None:
@@ -710,12 +836,14 @@ def collect_journal(
     from_date: str,
     to_date: str,
     already_seen_dois: set[str],
+    oa_only: bool = False,
 ) -> list[Article]:
     """Scrape one journal.  per_journal <= 0 means unlimited."""
     cfg = JOURNALS[journal_key]
     limit_str = "unlimited" if per_journal <= 0 else str(per_journal)
-    logger.info("=== %s [%s] → target %s articles ===",
-                cfg["label"], cfg["bench"], limit_str)
+    oa_tag = " [OA only]" if oa_only else ""
+    logger.info("=== %s [%s]%s → target %s articles ===",
+                cfg["label"], cfg["bench"], oa_tag, limit_str)
 
     kept: list[Article] = []
     seen_local: set[str] = set()
@@ -733,6 +861,7 @@ def collect_journal(
         mailto=mailto,
         from_date=from_date,
         to_date=to_date,
+        oa_only=oa_only,
     ):
         if 0 < per_journal <= len(kept):
             break
@@ -750,13 +879,17 @@ def collect_journal(
 
         # Attempt PMCID resolution + JATS enrichment
         pmcid, in_epmc = resolve_pmcid_via_epmc(session, article.doi)
+        if not pmcid:
+            # Fallback: try NCBI PMC search by DOI
+            pmcid = ncbi_lookup_pmcid(session, article.doi)
+            in_epmc = bool(pmcid)
         if pmcid:
             article.pmcid = pmcid
             article.pdf_url = EPMC_PDF_TPL.format(pmcid=pmcid)
         else:
             stats["no_pmcid"] += 1
 
-        if in_epmc:
+        if pmcid:   # try JATS enrichment whenever we have a PMCID
             enrich_with_jats(session, article)
 
         # Save regardless of whether datasets were found
@@ -862,6 +995,12 @@ def main() -> int:
         help="contact email for the OpenAlex polite pool (strongly recommended)",
     )
     parser.add_argument("--verbose", "-v", action="store_true")
+    parser.add_argument(
+        "--oa-only",
+        action="store_true",
+        help="only fetch open-access articles (adds open_access.is_oa:true to OpenAlex filter). "
+             "Useful for subscription journals where only OA articles have PMC deposits.",
+    )
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -938,6 +1077,7 @@ def main() -> int:
             from_date=args.from_date,
             to_date=args.to_date,
             already_seen_dois=seen_dois,
+            oa_only=args.oa_only,
         )
         by_bench[bench_name].extend(articles)
 

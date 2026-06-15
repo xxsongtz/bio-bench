@@ -1,0 +1,19 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Should doctors speak of their concerns about the mental health of a president?",
+  "doi": "10.1136/bmj.s741",
+  "openalex_id": "https://openalex.org/W7155183072",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s741",
+  "authors": [
+    "David Nicholl",
+    "Trish Greenhalgh"
+  ],
+  "published": "2026-04-22",
+  "abstract": "Heads of state have a right to confidentiality about their personal health affairs.But decisions made by a head of state sometimes have life or death consequences for millions of people.Professional standards prohibit doctors",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

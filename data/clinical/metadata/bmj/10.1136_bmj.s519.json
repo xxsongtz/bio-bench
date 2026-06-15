@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "“Have you noticed any changes?”",
+  "doi": "10.1136/bmj.s519",
+  "openalex_id": "https://openalex.org/W7154452657",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s519",
+  "authors": [
+    "Ayad Marhoon"
+  ],
+  "published": "2026-04-15",
+  "abstract": "Ayad Marhoon describes the value of healthcare professionals acknowledging small changes in symptoms or outcomes that may be hard to measure",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

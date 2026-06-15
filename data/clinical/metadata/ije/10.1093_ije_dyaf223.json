@@ -18,7 +18,14 @@
   "published": "2025-12-25",
   "abstract": "BACKGROUND: Statins lower low-density lipoprotein cholesterol (LDL-C) and reduce the risk of coronary artery disease (CAD). However, they also increase the risk of type 2 diabetes (T2D). METHODS: We consider genetic variants in the region of the HMGCR gene, which encodes the target of statins, and their associations with downstream consequences of statins. We use various statistical methods to identify causal pathways influencing CAD and T2D, and investigate whether these are the same or different for the two diseases. RESULTS: Colocalization analyses indicate that LDL-C and body mass index (BMI) have distinct genetic predictors in this gene region, suggesting that they do not lie on the same causal pathway. Multivariable Mendelian randomization analyses restricted to variants in the HMGCR gene region revealed LDL-C and BMI as causal risk factors for CAD, and BMI as a causal risk factor for T2D, but not LDL-C. A Bayesian model averaging method prioritized BMI as the most likely causal risk factor for T2D, and LDL-C as the second most likely causal risk factor for CAD (behind ubiquinone). Colocalization analyses provided consistent evidence of LDL-C colocalizing with CAD, and BMI colocalizing with T2D; evidence was inconsistent for colocalization of LDL-C with T2D, and BMI with CAD. CONCLUSIONS: Our analyses suggest cardiovascular and metabolic consequences of statin usage are on different causal pathways, and hence could be influenced separately by targeted interventions. More broadly, our analysis workflow offers potential insights to identify pathway-specific causal risk factors that could provide possible repositioning or refinement opportunities for existing drug targets.",
   "data_availability": "Data availabilityAll datasets used to obtain estimates of genetic associations with risk factors and outcomes are listed in Supplementary Table S1. Linkage disequilibrium matrix data estimated in UK Biobank participants can be downloaded at https://registry.opendata.aws/ukbb-ld.",
-  "datasets": [],
-  "has_data": false,
-  "pdf_url": "https://europepmc.org/articles/PMC12766909?pdf=render"
+  "datasets": [
+    {
+      "url": "https://registry.opendata.aws/ukbb-ld",
+      "platform": "AWS Open Data",
+      "context": "Data availabilityAll datasets used to obtain estimates of genetic associations with risk factors and outcomes are listed in Supplementary Table S1. Linkage disequilibrium matrix data estimated in UK Biobank participants can be downloaded at https://registry.opendata.aws/ukbb-ld."
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC12766909?pdf=render",
+  "data_availability_snippet": "Data availabilityAll datasets used to obtain estimates of genetic associations with risk factors and outcomes are listed in Supplementary Table S1. Linkage disequilibrium matrix data estimated in UK B"
 }

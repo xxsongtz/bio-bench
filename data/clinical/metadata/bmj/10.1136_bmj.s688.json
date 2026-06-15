@@ -1,0 +1,19 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Children’s health and rights are being violated in US immigration detention",
+  "doi": "10.1136/bmj.s688",
+  "openalex_id": "https://openalex.org/W7153988919",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s688",
+  "authors": [
+    "Kyli Hedrick",
+    "Rohan Borschmann"
+  ],
+  "published": "2026-04-13",
+  "abstract": "Children are at risk of avoidable harm and death in ICE facilities, write <b>Kyli Hedrick</b> and <b>Rohan Borschmann</b>",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

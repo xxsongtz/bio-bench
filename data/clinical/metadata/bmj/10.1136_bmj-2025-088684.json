@@ -1,0 +1,29 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Global, regional, and national levels and trends in under 5, infant, and neonatal mortality during 1990-2024 with scenario based projections to 2030: modelling study",
+  "doi": "10.1136/bmj-2025-088684",
+  "openalex_id": "https://openalex.org/W7163528959",
+  "pmcid": "PMC13235747",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088684",
+  "authors": [
+    "David Sharrow",
+    "Lucia Hug",
+    "Yang Liu",
+    "Graeme Wilson Fell",
+    "Danzhen You"
+  ],
+  "published": "2026-06-04",
+  "abstract": "OBJECTIVE: To estimate all cause neonatal, infant, and under 5 mortality for 200 countries and areas in 1990-2024; assess levels and trends to identify where mortality declines have slowed or accelerated and which countries risk missing international child survival targets; and project possible numbers of deaths during 2025-30 under scenarios of accelerating, decelerating, or stagnating mortality trends. DESIGN: Modelling study. DATA SOURCES: Country specific household surveys, vital registration and sample vital registration systems, UNAIDS, CRED International Disaster Database, Uppsala Conflict Data Program/PRI Oslo datasets, the Armed Conflict Location and Event Data Project, the Center for Systemic Peace/Integrated Network for Societal Conflict Research, UN and other organisational crisis reports, and the World Population Prospects 2024 revision. INCLUSION CRITERIA: Nationally representative data. Surveys were excluded from estimation if data quality concerns or crisis related fieldwork disruptions were documented or suspected. Vital registration data needed to include at least 80% population coverage. RESULTS: An estimated 4.9 million (90% uncertainty interval 4.7 to 5.2 million) children died before age 5 years in 2024, including 2.3 million (2.1 to 2.5 million) neonatal deaths. Mortality was highest in sub-Saharan Africa and South Asia, where uncertainty intervals were widest due to data sparsity and quality. The rate of decline was slower for neonates compared with children aged 1-59 months: the global neonatal mortality rate declined by 1.3% (0.5% to 1.9%) annually during 2015-24, compared with 1.7% (0.8% to 2.3%) for children aged 1-59 months. Progress has slowed significantly since 2015, with the global mortality rate in under 5s declining by 3.9% (3.7% to 4.0%) annually during 2000-15 versus 1.5% (0.8% to 1.9%) during 2015-24. Based on recent trends, 60 countries will not meet the sustainable development goal target for under 5 mortality, and 66 will not meet the neonatal mortality target. If recent trends continue, 27.3 million deaths in under 5s are projected between 2025 and 2030, nearly half in the neonatal period and predominantly in sub-Saharan Africa and South Asia. CONCLUSION: Millions of preventable deaths occur in children each year, and progress in reducing child mortality has slowed since 2015. Achieving global targets requires renewed commitment and sustained investment across the continuum of care, with emphasis on the neonatal period and regions with high mortality. Faster progress could avert millions of deaths, whereas stagnation or slower progress could result in substantially higher numbers of deaths. Strengthening data systems remains essential for tracking progress and guiding policy.",
+  "data_availability": "Data Availability StatementThe B3 model codes are available upon request to the corresponding author. The data underlying the findings in this paper are openly and publicly available and can be found here: www.childmortality.org. If you encounter problems accessing the data, please contact the corresponding author.",
+  "datasets": [
+    {
+      "url": "http://www.childmortality.org",
+      "platform": "HMD",
+      "context": "Data Availability StatementThe B3 model codes are available upon request to the corresponding author. The data underlying the findings in this paper are openly and publicly available and can be found here: www.childmortality.org. If you encounter problems accessing the data, please contact the corre"
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13235747?pdf=render",
+  "data_availability_snippet": "Data Availability StatementThe B3 model codes are available upon request to the corresponding author. The data underlying the findings in this paper are openly and publicly available and can be found "
+}

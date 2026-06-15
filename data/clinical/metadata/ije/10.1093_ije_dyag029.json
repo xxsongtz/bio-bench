@@ -20,7 +20,19 @@
   "published": "2026-02-17",
   "abstract": "",
   "data_availability": "Data Availability StatementThe data underlying this article are available via the NICOLA Data Access Committee at https://www.qub.ac.uk/sites/NICOLA/ForResearchers/ and through public repositories including the Dementias Platform UK data portal (https://portal.dementiasplatform.uk/) and the Gateway to Global Aging Data platform (https://g2aging.org/home).",
-  "datasets": [],
-  "has_data": false,
-  "pdf_url": "https://europepmc.org/articles/PMC13016766?pdf=render"
+  "datasets": [
+    {
+      "url": "https://portal.dementiasplatform.uk/",
+      "platform": "Dementias Platform UK",
+      "context": "Data Availability StatementThe data underlying this article are available via the NICOLA Data Access Committee at https://www.qub.ac.uk/sites/NICOLA/ForResearchers/ and through public repositories including the Dementias Platform UK data portal (https://portal.dementiasplatform.uk/) and the Gateway "
+    },
+    {
+      "url": "https://g2aging.org/home",
+      "platform": "Gateway to Global Aging",
+      "context": "Data Availability StatementThe data underlying this article are available via the NICOLA Data Access Committee at https://www.qub.ac.uk/sites/NICOLA/ForResearchers/ and through public repositories including the Dementias Platform UK data portal (https://portal.dementiasplatform.uk/) and the Gateway "
+    }
+  ],
+  "has_data": true,
+  "pdf_url": "https://europepmc.org/articles/PMC13016766?pdf=render",
+  "data_availability_snippet": "Data Availability StatementThe data underlying this article are available via the NICOLA Data Access Committee at https://www.qub.ac.uk/sites/NICOLA/ForResearchers/ and through public repositories inc"
 }

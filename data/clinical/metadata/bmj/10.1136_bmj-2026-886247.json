@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "<i>A London Lark Rising</i> : the story of the people and places of the East India Company",
+  "doi": "10.1136/bmj-2026-886247",
+  "openalex_id": "https://openalex.org/W7164048071",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2026-886247",
+  "authors": [
+    "Nicholas S Hopkinson"
+  ],
+  "published": "2026-06-09",
+  "abstract": "The bustle and fine architecture of the City of London speak of wealth and history.Some would say pride too, although in an age afflicted by the moral obscenity of billionaires, no one can be unaware that the accumulation of extravagant riches is rarely a commendable process.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

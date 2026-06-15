@@ -1,0 +1,22 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Treatments for opioid use disorder during pregnancy",
+  "doi": "10.1136/bmj.s593",
+  "openalex_id": "https://openalex.org/W7154503254",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s593",
+  "authors": [
+    "Duong Thuy Tran",
+    "Bianca Varney",
+    "Julee Oie",
+    "Jess Doumany",
+    "Alys Havard"
+  ],
+  "published": "2026-04-15",
+  "abstract": "Opioid use disorder during pregnancy poses substantial risks of harm to maternal and fetal health, including overdose, preterm birth, neonatal complications, and maternal and fetal death. 1 2 Methadone and buprenorphine are the recommended medications for opioid use disorder (MOUD). 1 -3 Methadone has been the standard treatment in pregnancy for more than three decades, but buprenorphine is increasingly used in many settings. 3his shift reflects buprenorphine's pharmacological advantage as a partial opioid agonist 2 with a lower risk of sedation and respiratory depression, together with early evidence suggesting favourable neonatal outcomes. 1 2Yet, uncertainty has persisted about the comparative effects of opioid use on the neurodevelopment of children.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

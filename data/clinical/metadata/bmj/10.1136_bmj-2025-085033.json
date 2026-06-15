@@ -1,0 +1,22 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Management of paracetamol (acetaminophen) toxicity",
+  "doi": "10.1136/bmj-2025-085033",
+  "openalex_id": "https://openalex.org/W7159667609",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2025-085033",
+  "authors": [
+    "Chris Humphries",
+    "Indika Gawarammana",
+    "Marianne Gillings",
+    "Alice Riddell",
+    "James W. Dear"
+  ],
+  "published": "2026-04-30",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

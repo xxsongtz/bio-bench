@@ -1,0 +1,24 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Concordance between target trial emulation and randomised controlled trials: systematic review and meta-analysis",
+  "doi": "10.1136/bmj-2025-086810",
+  "openalex_id": "https://openalex.org/W7161634909",
+  "pmcid": "PMC13184834",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2025-086810",
+  "authors": [
+    "Canlong Wang",
+    "Dongfeng Tang",
+    "Peter von Dadelszen",
+    "Chengsheng Ju",
+    "Lu Liu",
+    "Yanzhong Wang",
+    "Laura A Magee"
+  ],
+  "published": "2026-05-19",
+  "abstract": "Abstract Objectives To assess the concordance of results between paired target trial emulations and their benchmarking randomised controlled trials and to explore determinants of emulation success. Design Systematic review and meta-analysis. Data sources Medline, EMBASE, Scopus, PsycINFO, and Web of Science (2010 to 2025). Study selection Observational studies that explicitly aimed to emulate target randomised controlled trials of a health intervention were included. Data extraction Data were extracted on study domain, target population, intervention, comparator, and main outcomes for each emulation and corresponding randomised controlled trial. Main outcome measures For 21 predefined emulation design features, concordance was assessed using Pearson correlation coefficients, standardised difference agreement, and ratio of ratios, with subgroup and regression analyses of study characteristics and concordance. Results Among 107 target trial emulation-randomised controlled trial pairs, the Pearson correlation coefficient was 0.59 (95% confidence interval (CI) 0.45 to 0.70), standardised difference agreement was 79% (85/107), and summary ratio of ratios was 0.96 (95% CI 0.92 to 1.01; I 2 =36%). In 63 pairs with closer emulation of trial design, a higher level of agreement was observed, with a Pearson correlation coefficient of 0.83 (0.73 to 0.89) and standardised difference agreement of 87% (55/63). In subgroup analysis, trial emulations tended to systematically underestimate treatment effects from randomised controlled trials for specific outcomes related to venous thromboembolism and major adverse cardiovascular events, while overestimating those for respiratory outcomes, with pooled ratio of ratios of 0.76 (0.58 to 1.00; I 2 =40%), 0.91 (0.86 to 0.96; I 2 =32%), and 1.20 (1.03 to 1.40; I 2 =40%), respectively. Moreover, emulations based on claims data tended to underestimate the treatment effects (ratio of ratios 0.90, 0.82 to 0.99; I 2 =38%). In univariate regression analyses, poorer target trial emulation-randomised controlled trial concordance was associated with emulation designs with imbalanced baseline population characteristics, treatment started in hospital, and lower outcome emulation quality. Conclusions Current target trial emulations achieve moderate concordance when replicating their corresponding randomised controlled trials. Concordance could be improved by better emulation design, including better baseline and outcome emulation and leveraging multisource linked databases. Systematic review registration PROSPERO CRD42024619811.",
+  "data_availability": "Data availability statementThe analytical dataset can be made available on reasonable request, subject to a research protocol and collaboration agreement. The R code used for statistical analyses and figure generation is provided in the supplementary materials (appendix 3).",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13184834?pdf=render"
+}

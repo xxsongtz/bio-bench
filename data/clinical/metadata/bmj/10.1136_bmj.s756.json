@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "A&amp;E crisis: Data show 13 386 patients waited over three days in England’s emergency departments as patients say “they’d rather die at home”",
+  "doi": "10.1136/bmj.s756",
+  "openalex_id": "https://openalex.org/W7155163253",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s756",
+  "authors": [
+    "Sophie Borland"
+  ],
+  "published": "2026-04-22",
+  "abstract": "A&E crisis: Data show 13 386 patients waited over three days in England's emergency departments as patients say \"they'd rather die at home\" Sophie BorlandMore than 13 000 patients in England waited at least three days for treatment in NHS accident and emergency departments last year, The BMJ can reveal.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "John Launer: Living alongside your illnesses",
+  "doi": "10.1136/bmj.s674",
+  "openalex_id": "https://openalex.org/W7154307151",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s674",
+  "authors": [
+    "John Launer"
+  ],
+  "published": "2026-04-14",
+  "abstract": "Mr X and Mr Y are both in their 60s.They have similar clusters of typical ailments for their age-arthritis, varicose veins, and so forth.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

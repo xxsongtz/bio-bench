@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Donald Trump’s mental health: are health professionals’ media speculations ethical or dangerous?",
+  "doi": "10.1136/bmj.s750",
+  "openalex_id": "https://openalex.org/W7155166269",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s750",
+  "authors": [
+    "Tom Moberly"
+  ],
+  "published": "2026-04-22",
+  "abstract": "Donald Trump is rarely out of the headlines. But amid war, tariffs, and internet memes, is it right for medical professionals to wade into the debate about the US president’s mental health and fitness for office? <b>Tom Moberly</b> reports",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

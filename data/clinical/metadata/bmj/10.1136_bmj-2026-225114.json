@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "UK Biobank: Confidential patient health details still online three months after leaks, <i>BMJ</i> finds",
+  "doi": "10.1136/bmj-2026-225114",
+  "openalex_id": "https://openalex.org/W7164404194",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2026-225114",
+  "authors": [
+    "Stephen Armstong"
+  ],
+  "published": "2026-06-11",
+  "abstract": "Leaked UK Biobank datasets were still online three months after the confidential patient records were compromised earlier this year despite the research charity's attempts to take them down, The BMJ has learnt.In March dozens of UK Biobank datasets were discovered on the online code sharing platform GitHub. 1 2 The next month medical details from 500 000 participants in the health data charity were found for sale on the Chinese e-commerce site Alibaba.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

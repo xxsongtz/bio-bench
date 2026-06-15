@@ -1,0 +1,21 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Advances in the drug treatment of Alzheimer’s disease: pathophysiology and mechanisms of action",
+  "doi": "10.1136/bmj-2023-078881",
+  "openalex_id": "https://openalex.org/W7154999405",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2023-078881",
+  "authors": [
+    "Joseph Nowell",
+    "Harry Crook",
+    "Mony J. de Leon",
+    "Paul Edison"
+  ],
+  "published": "2026-04-20",
+  "abstract": "Alzheimer's disease, the leading cause of dementia, is a multifactorial disorder involving amyloid beta (Aβ) and tau deposition, impaired glucose metabolism, neuroinflammation, mitochondrial dysfunction, insulin resistance, and progressive brain atrophy. Anti-Aβ therapies have shown clinical efficacy and are licensed in several countries. Amyloid related imaging abnormalities remain a key safety concern, and reimbursement varies across healthcare systems. The mechanisms underlying continued cognitive decline after Aβ clearance remain unclear and might be independent of amyloid pathology. Because Alzheimer's disease involves multiple pathological processes, effective management will likely require combination treatments addressing tau aggregation, neuroinflammation, synaptic loss, and metabolic dysfunction. Numerous compounds targeting these mechanisms are currently in late stage development for both early and advanced disease. These emerging approaches represent a shift toward multimodal, disease modifying strategies designed to improve patient outcomes and quality of life. Here, we review recent therapeutic advances in Alzheimer's disease and provide perspectives on novel treatment strategies.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

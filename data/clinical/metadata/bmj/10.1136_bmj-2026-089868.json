@@ -1,0 +1,31 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "UK National Screening Committee position statement on evidence required for multicancer detection tests",
+  "doi": "10.1136/bmj-2026-089868",
+  "openalex_id": "https://openalex.org/W7162313015",
+  "pmcid": "PMC13224043",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2026-089868",
+  "authors": [
+    "Sarah Batson",
+    "Sian Taylor-Phillips",
+    "Anne Mackie",
+    "Rosalind Given-Wilson",
+    "Steve Halligan",
+    "Allan Hackshaw",
+    "Tom Callender",
+    "Chris Hyde",
+    "K. Payne",
+    "Cristina Visintin",
+    "David Thompson",
+    "Gareth Evans",
+    "Mike Richards",
+    "Bethany Shinkins"
+  ],
+  "published": "2026-05-25",
+  "abstract": "Bethany Shinkins and colleagues outline a consensus set of principles and evidence requirements for evaluating multicancer detection tests in screening programmes to inform UK policy",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13224043?pdf=render"
+}

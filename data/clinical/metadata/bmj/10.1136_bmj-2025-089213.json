@@ -1,0 +1,21 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Clinician in the loop: a flawed solution for AI oversight",
+  "doi": "10.1136/bmj-2025-089213",
+  "openalex_id": "https://openalex.org/W7160285590",
+  "pmcid": "PMC13140781",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj-2025-089213",
+  "authors": [
+    "David Toro-Tobon",
+    "Oscar Ponce Ponte",
+    "Victor M Montori",
+    "Juan P Brito"
+  ],
+  "published": "2026-05-05",
+  "abstract": "",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13140781?pdf=render"
+}

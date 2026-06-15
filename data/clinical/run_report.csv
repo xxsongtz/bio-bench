@@ -1,7 +1,2 @@
 bench,journal,total,with_data,dataset_links
-clinical,NEJM,100,0,0
-clinical,The Lancet,100,0,0
-clinical,JAMA,100,0,0
-clinical,AJE,100,3,3
-clinical,IJE,100,8,8
-clinical,Annals of Internal Medicine,100,0,0
+clinical,BMJ,100,7,7

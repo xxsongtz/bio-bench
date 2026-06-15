@@ -1,0 +1,21 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Restoring measles-free status in the UK",
+  "doi": "10.1136/bmj.s617",
+  "openalex_id": "https://openalex.org/W7147694242",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s617",
+  "authors": [
+    "Steve Griffin",
+    "Sheena Cruickshank",
+    "Duncan A. Robertson",
+    "Helen Salisbury"
+  ],
+  "published": "2026-04-02",
+  "abstract": "Reducing barriers to vaccination and education remain key",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

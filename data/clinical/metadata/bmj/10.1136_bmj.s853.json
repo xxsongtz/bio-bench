@@ -1,0 +1,20 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "In an uncertain world, investment in health is crucial for security",
+  "doi": "10.1136/bmj.s853",
+  "openalex_id": "https://openalex.org/W7160307765",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s853",
+  "authors": [
+    "Martin McKee",
+    "Michel Kazatchkine",
+    "Stefano Vella"
+  ],
+  "published": "2026-05-05",
+  "abstract": "Security Conference's 2026 report on international security policy[?] barely mentions health. 1 Yet, if there was one fundamental lesson to be learned from the covid-19 pandemic, it was that health is a fundamental pillar of national and regional security.Failing to integrate health as a core component inherently weakens any security strategy.Unless health is fully recognised and embedded as a strategic security priority, nations and regions will remain dangerously exposed to shocks that can rapidly escalate into broader instability.",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

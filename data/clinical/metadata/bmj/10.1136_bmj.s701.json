@@ -1,0 +1,18 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "My colleague doesn’t take initiative, what can I do?",
+  "doi": "10.1136/bmj.s701",
+  "openalex_id": "https://openalex.org/W7154969109",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s701",
+  "authors": [
+    "Elisabeth Mahase"
+  ],
+  "published": "2026-04-20",
+  "abstract": "Understanding why a colleague is disengaged could make all the difference, <b>Elisabeth Mahese</b> reports",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}

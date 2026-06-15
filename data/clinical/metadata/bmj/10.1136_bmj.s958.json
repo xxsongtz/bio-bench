@@ -1,0 +1,20 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Health Bill brings NHS management back into government",
+  "doi": "10.1136/bmj.s958",
+  "openalex_id": "https://openalex.org/W7161260556",
+  "pmcid": "PMC13178420",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s958",
+  "authors": [
+    "Hugh Alderwick",
+    "Phoebe Dunn",
+    "Tim Gardner"
+  ],
+  "published": "2026-05-15",
+  "abstract": "Concerns arise about political powers, patient voice, and data sharing",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": "https://europepmc.org/articles/PMC13178420?pdf=render"
+}

@@ -1,0 +1,20 @@
+{
+  "journal": "bmj",
+  "bench": "clinical",
+  "title": "Safeguarding evidence for health in the face of political pressure",
+  "doi": "10.1136/bmj.s628",
+  "openalex_id": "https://openalex.org/W7147353837",
+  "pmcid": "",
+  "url": "https://www.bmj.com/lookup/doi/10.1136/bmj.s628",
+  "authors": [
+    "Kent Buse",
+    "Martin McKee",
+    "Christina Pagel"
+  ],
+  "published": "2026-04-02",
+  "abstract": "Science is not only being challenged but reshaped in ways that undermine how evidence informs health policy, requiring a shift from advocacy to institutional safeguards, argue Kent Buse and colleagues",
+  "data_availability": "",
+  "datasets": [],
+  "has_data": false,
+  "pdf_url": ""
+}
