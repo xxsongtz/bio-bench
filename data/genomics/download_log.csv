@@ -1,0 +1,747 @@
+bench,journal,doi,asset_type,asset_url,local_path,status,error
+genomics,nat_genetics,10.1038/s41588-026-02638-3,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02637-4,pdf,https://www.nature.com/articles/s41588-026-02637-4.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02637-4.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02607-w,pdf,https://doi.org/10.1038/s41588-026-02607-w,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02614-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02615-w,pdf,https://www.nature.com/articles/s41588-026-02615-w.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02615-w.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02626-7,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02630-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02583-1,pdf,https://www.nature.com/articles/s41588-026-02583-1.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02583-1.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02617-8,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02631-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02643-6,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02625-8,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02603-0,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02604-z,pdf,https://doi.org/10.1038/s41588-026-02604-z,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02610-1,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02606-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02596-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02612-z,pdf,https://doi.org/10.1038/s41588-026-02612-z,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02636-5,pdf,https://doi.org/10.1038/s41588-026-02636-5,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02600-3,pdf,https://doi.org/10.1038/s41588-026-02600-3,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02623-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02621-y,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02622-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02620-z,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02627-6,pdf,https://www.nature.com/articles/s41588-026-02627-6.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02627-6.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02597-9,pdf,https://www.nature.com/articles/s41588-026-02597-9.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02597-9.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02584-0,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02587-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02599-7,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02578-y,pdf,https://doi.org/10.1038/s41588-026-02578-y,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02571-5,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02582-2,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13195585/,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02609-8,pdf,https://www.nature.com/articles/s41588-026-02609-8.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02609-8.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02608-9,pdf,https://www.nature.com/articles/s41588-026-02608-9.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02608-9.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02562-6,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13234955/,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02580-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02579-x,pdf,https://www.nature.com/articles/s41588-026-02579-x.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02579-x.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02577-z,pdf,https://www.nature.com/articles/s41588-026-02577-z.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02577-z.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02605-y,pdf,https://www.nature.com/articles/s41588-026-02605-y.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02605-y.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02543-9,pdf,https://www.nature.com/articles/s41588-026-02543-9.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02543-9.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02572-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02550-w,pdf,https://doi.org/10.1038/s41588-026-02550-w,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02568-0,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02576-0,pdf,https://www.nature.com/articles/s41588-026-02576-0.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02576-0.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02569-z,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13175894/,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02591-1,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02588-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02589-9,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02590-2,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02546-6,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02570-6,pdf,https://doi.org/10.1038/s41588-026-02570-6,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02565-3,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02554-6,pdf,https://www.nature.com/articles/s41588-026-02554-6.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02554-6.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02556-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02566-2,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02542-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02561-7,pdf,https://doi.org/10.1038/s41588-026-02561-7,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02581-3,pdf,https://www.nature.com/articles/s41588-026-02581-3.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02581-3.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02533-x,pdf,https://doi.org/10.1038/s41588-026-02533-x,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02563-5,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02564-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02535-9,pdf,https://doi.org/10.1038/s41588-026-02535-9,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02534-w,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02547-5,pdf,https://www.nature.com/articles/s41588-026-02547-5.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02547-5.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02549-3,pdf,https://www.nature.com/articles/s41588-026-02549-3.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02549-3.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02551-9,pdf,https://www.nature.com/articles/s41588-026-02551-9.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02551-9.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02539-5,pdf,https://www.nature.com/articles/s41588-026-02539-5.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02539-5.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02567-1,pdf,https://www.nature.com/articles/s41588-026-02567-1.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02567-1.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02553-7,pdf,https://doi.org/10.1038/s41588-026-02553-7,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02548-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02552-8,pdf,https://doi.org/10.1038/s41588-026-02552-8,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02574-2,pdf,https://www.nature.com/articles/s41588-026-02574-2.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02574-2.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02575-1,pdf,https://www.nature.com/articles/s41588-026-02575-1.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02575-1.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02555-5,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02523-z,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02541-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02544-8,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02540-y,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02522-0,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02537-7,pdf,https://www.nature.com/articles/s41588-026-02537-7.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02537-7.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02536-8,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02515-z,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02505-1,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02538-6,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02532-y,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02525-x,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02524-y,pdf,https://doi.org/10.1038/s41588-026-02524-y,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02526-w,pdf,https://doi.org/10.1038/s41588-026-02526-w,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02560-8,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02558-2,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02557-3,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02559-1,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02521-1,pdf,https://www.nature.com/articles/s41588-026-02521-1.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02521-1.pdf,ok,
+genomics,nat_genetics,10.1038/s41588-026-02503-3,pdf,https://doi.org/10.1038/s41588-026-02503-3,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02520-2,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02519-9,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02510-4,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-025-02498-3,pdf,https://kclpure.kcl.ac.uk/portal/en/publications/03e32e08-7f14-4f7b-b647-79fc1fbf76e6,,error,403 Client Error: Forbidden for url: https://kclpure.kcl.ac.uk/portal/en/publications/03e32e08-7f14-4f7b-b647-79fc1fbf76e6
+genomics,nat_genetics,10.1038/s41588-026-02508-y,pdf,,,no_oa_url,
+genomics,nat_genetics,10.1038/s41588-026-02545-7,pdf,https://www.nature.com/articles/s41588-026-02545-7.pdf,genomics/pdfs/nat_genetics/10_1038_s41588-026-02545-7.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04090-2,pdf,https://doi.org/10.1186/s13059-026-04090-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04139-2,pdf,https://doi.org/10.1186/s13059-026-04139-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04148-1,pdf,https://doi.org/10.1186/s13059-026-04148-1,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04147-2,pdf,https://doi.org/10.1186/s13059-026-04147-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04114-x,pdf,https://doi.org/10.1186/s13059-026-04114-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04141-8,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04141-8.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04141-8.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04121-y,pdf,https://doi.org/10.1186/s13059-026-04121-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04105-y,pdf,https://doi.org/10.1186/s13059-026-04105-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04103-0,pdf,https://doi.org/10.1186/s13059-026-04103-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04111-0,pdf,https://doi.org/10.1186/s13059-026-04111-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04133-8,pdf,https://doi.org/10.1186/s13059-026-04133-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04135-6,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04135-6.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04135-6.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04116-9,pdf,https://doi.org/10.1186/s13059-026-04116-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04115-w,pdf,https://doi.org/10.1186/s13059-026-04115-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04119-6,pdf,https://doi.org/10.1186/s13059-026-04119-6,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04120-z,pdf,https://doi.org/10.1186/s13059-026-04120-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04118-7,pdf,https://doi.org/10.1186/s13059-026-04118-7,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04122-x,pdf,https://doi.org/10.1186/s13059-026-04122-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04107-w,pdf,https://doi.org/10.1186/s13059-026-04107-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04108-9,pdf,https://doi.org/10.1186/s13059-026-04108-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04117-8,pdf,https://doi.org/10.1186/s13059-026-04117-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04110-1,pdf,https://doi.org/10.1186/s13059-026-04110-1,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04113-y,pdf,https://doi.org/10.1186/s13059-026-04113-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04084-0,pdf,https://doi.org/10.1186/s13059-026-04084-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04109-8,pdf,https://doi.org/10.1186/s13059-026-04109-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04101-2,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04101-2.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04101-2.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04106-x,pdf,https://doi.org/10.1186/s13059-026-04106-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04104-z,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04104-z.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04104-z.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04085-z,pdf,https://doi.org/10.1186/s13059-026-04085-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04095-x,pdf,https://doi.org/10.1186/s13059-026-04095-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04092-0,pdf,https://doi.org/10.1186/s13059-026-04092-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04102-1,pdf,https://doi.org/10.1186/s13059-026-04102-1,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04096-w,pdf,https://doi.org/10.1186/s13059-026-04096-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04054-6,pdf,https://doi.org/10.1186/s13059-026-04054-6,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04098-8,pdf,https://doi.org/10.1186/s13059-026-04098-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04067-1,pdf,https://doi.org/10.1186/s13059-026-04067-1,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04097-9,pdf,https://doi.org/10.1186/s13059-026-04097-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04093-z,pdf,https://doi.org/10.1186/s13059-026-04093-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04094-y,pdf,https://doi.org/10.1186/s13059-026-04094-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04059-1,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04059-1.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04059-1.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04088-w,pdf,https://doi.org/10.1186/s13059-026-04088-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04066-2,pdf,https://doi.org/10.1186/s13059-026-04066-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04082-2,pdf,https://doi.org/10.1186/s13059-026-04082-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04076-0,pdf,https://doi.org/10.1186/s13059-026-04076-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04065-3,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04065-3.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04065-3.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04079-x,pdf,https://doi.org/10.1186/s13059-026-04079-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04087-x,pdf,https://doi.org/10.1186/s13059-026-04087-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04069-z,pdf,https://doi.org/10.1186/s13059-026-04069-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04080-4,pdf,https://doi.org/10.1186/s13059-026-04080-4,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04072-4,pdf,https://doi.org/10.1186/s13059-026-04072-4,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04074-2,pdf,https://doi.org/10.1186/s13059-026-04074-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04075-1,pdf,https://doi.org/10.1186/s13059-026-04075-1,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04071-5,pdf,https://doi.org/10.1186/s13059-026-04071-5,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04070-6,pdf,https://doi.org/10.1186/s13059-026-04070-6,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04078-y,pdf,https://doi.org/10.1186/s13059-026-04078-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04053-7,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04053-7.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04053-7.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04035-9,pdf,https://doi.org/10.1186/s13059-026-04035-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04060-8,pdf,https://doi.org/10.1186/s13059-026-04060-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04068-0,pdf,https://doi.org/10.1186/s13059-026-04068-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04063-5,pdf,https://doi.org/10.1186/s13059-026-04063-5,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04050-w,pdf,https://doi.org/10.1186/s13059-026-04050-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04048-4,pdf,https://doi.org/10.1186/s13059-026-04048-4,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04052-8,pdf,https://doi.org/10.1186/s13059-026-04052-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04047-5,pdf,https://doi.org/10.1186/s13059-026-04047-5,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04064-4,pdf,https://doi.org/10.1186/s13059-026-04064-4,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04061-7,pdf,https://doi.org/10.1186/s13059-026-04061-7,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04055-5,pdf,https://doi.org/10.1186/s13059-026-04055-5,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04051-9,pdf,https://doi.org/10.1186/s13059-026-04051-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04058-2,pdf,https://doi.org/10.1186/s13059-026-04058-2,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04037-7,pdf,https://doi.org/10.1186/s13059-026-04037-7,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04031-z,pdf,https://doi.org/10.1186/s13059-026-04031-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04056-4,pdf,https://doi.org/10.1186/s13059-026-04056-4,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04045-7,pdf,https://doi.org/10.1186/s13059-026-04045-7,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04049-3,pdf,https://doi.org/10.1186/s13059-026-04049-3,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04057-3,pdf,https://doi.org/10.1186/s13059-026-04057-3,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04046-6,pdf,https://doi.org/10.1186/s13059-026-04046-6,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04039-5,pdf,https://doi.org/10.1186/s13059-026-04039-5,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04029-7,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04029-7.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04029-7.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04042-w,pdf,https://doi.org/10.1186/s13059-026-04042-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04011-3,pdf,https://doi.org/10.1186/s13059-026-04011-3,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04043-9,pdf,https://doi.org/10.1186/s13059-026-04043-9,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04025-x,pdf,https://doi.org/10.1186/s13059-026-04025-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04044-8,pdf,https://doi.org/10.1186/s13059-026-04044-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04041-x,pdf,https://doi.org/10.1186/s13059-026-04041-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04040-y,pdf,https://doi.org/10.1186/s13059-026-04040-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04030-0,pdf,https://doi.org/10.1186/s13059-026-04030-0,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04038-6,pdf,https://doi.org/10.1186/s13059-026-04038-6,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04033-x,pdf,https://doi.org/10.1186/s13059-026-04033-x,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04023-z,pdf,https://doi.org/10.1186/s13059-026-04023-z,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04032-y,pdf,https://doi.org/10.1186/s13059-026-04032-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04036-8,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04036-8.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04036-8.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04026-w,pdf,https://doi.org/10.1186/s13059-026-04026-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04002-4,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04002-4.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04002-4.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04027-9,pdf,https://link.springer.com/content/pdf/10.1186/s13059-026-04027-9.pdf,genomics/pdfs/genome_biology/10_1186_s13059-026-04027-9.pdf,ok,
+genomics,genome_biology,10.1186/s13059-026-04018-w,pdf,https://doi.org/10.1186/s13059-026-04018-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04024-y,pdf,https://doi.org/10.1186/s13059-026-04024-y,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04028-8,pdf,https://doi.org/10.1186/s13059-026-04028-8,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04034-w,pdf,https://doi.org/10.1186/s13059-026-04034-w,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-03978-3,pdf,https://doi.org/10.1186/s13059-026-03978-3,,empty_response,
+genomics,genome_biology,10.1186/s13059-026-04019-9,pdf,https://doi.org/10.1186/s13059-026-04019-9,,empty_response,
+genomics,gigascience,10.1093/gigascience/giag068,pdf,https://doi.org/10.1093/gigascience/giag068,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag068/8704710
+genomics,gigascience,10.1093/gigascience/giag067,pdf,https://doi.org/10.1093/gigascience/giag067,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag067/8700185
+genomics,gigascience,10.1093/gigascience/giag066,pdf,https://doi.org/10.1093/gigascience/giag066,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag066/8698476
+genomics,gigascience,10.1093/gigascience/giag065,pdf,https://doi.org/10.1093/gigascience/giag065,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag065/8698245
+genomics,gigascience,10.1093/gigascience/giag059,pdf,https://doi.org/10.1093/gigascience/giag059,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag059/8689923
+genomics,gigascience,10.1093/gigascience/giag045,pdf,https://doi.org/10.1093/gigascience/giag045,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag045/8675036
+genomics,gigascience,10.1093/gigascience/giag043,pdf,https://doi.org/10.1093/gigascience/giag043,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag043/8607084
+genomics,gigascience,10.1093/gigascience/giag047,pdf,https://doi.org/10.1093/gigascience/giag047,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag047/8655891
+genomics,gigascience,10.1093/gigascience/giag002,pdf,https://doi.org/10.1093/gigascience/giag002,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag002/8427313
+genomics,gigascience,10.1093/gigascience/giag008,pdf,https://doi.org/10.1093/gigascience/giag008,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag008/8435319
+genomics,gigascience,10.1093/gigascience/giaf163,pdf,https://doi.org/10.1093/gigascience/giaf163,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf163/8414073
+genomics,gigascience,10.1093/gigascience/giag004,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag004/66339741/giag004.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag004/66339741/giag004.pdf
+genomics,gigascience,10.1093/gigascience/giag005,pdf,https://doi.org/10.1093/gigascience/giag005,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag005/8429782
+genomics,gigascience,10.1093/gigascience/giag010,pdf,https://doi.org/10.1093/gigascience/giag010,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag010/8440131
+genomics,gigascience,10.1093/gigascience/giag011,pdf,https://doi.org/10.1093/gigascience/giag011,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag011/8444586
+genomics,gigascience,10.1093/gigascience/giag013,pdf,https://doi.org/10.1093/gigascience/giag013,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag013/8456378
+genomics,gigascience,10.1093/gigascience/giag014,pdf,https://doi.org/10.1093/gigascience/giag014,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag014/8466405
+genomics,gigascience,10.1093/gigascience/giag012,pdf,https://doi.org/10.1093/gigascience/giag012,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag012/8469380
+genomics,gigascience,10.1093/gigascience/giag015,pdf,https://doi.org/10.1093/gigascience/giag015,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag015/8475380
+genomics,gigascience,10.1093/gigascience/giag017,pdf,https://doi.org/10.1093/gigascience/giag017,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag017/8497413
+genomics,gigascience,10.1093/gigascience/giag018,pdf,https://doi.org/10.1093/gigascience/giag018,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag018/8502140
+genomics,gigascience,10.1093/gigascience/giag022,pdf,https://doi.org/10.1093/gigascience/giag022,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag022/8503496
+genomics,gigascience,10.1093/gigascience/giag023,pdf,https://doi.org/10.1093/gigascience/giag023,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag023/8503482
+genomics,gigascience,10.1093/gigascience/giag019,pdf,https://doi.org/10.1093/gigascience/giag019,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag019/8504119
+genomics,gigascience,10.1093/gigascience/giag021,pdf,https://doi.org/10.1093/gigascience/giag021,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag021/8504130
+genomics,gigascience,10.1093/gigascience/giag025,pdf,https://doi.org/10.1093/gigascience/giag025,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag025/8507210
+genomics,gigascience,10.1093/gigascience/giag027,pdf,https://doi.org/10.1093/gigascience/giag027,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag027/8512271
+genomics,gigascience,10.1093/gigascience/giag028,pdf,https://doi.org/10.1093/gigascience/giag028,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag028/8526379
+genomics,gigascience,10.1093/gigascience/giag031,pdf,https://doi.org/10.1093/gigascience/giag031,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag031/8539743
+genomics,gigascience,10.1093/gigascience/giag036,pdf,https://doi.org/10.1093/gigascience/giag036,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag036/8586390
+genomics,gigascience,10.1093/gigascience/giag037,pdf,https://doi.org/10.1093/gigascience/giag037,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag037/8586395
+genomics,gigascience,10.1093/gigascience/giag042,pdf,https://doi.org/10.1093/gigascience/giag042,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag042/8607082
+genomics,gigascience,10.1093/gigascience/giag040,pdf,https://doi.org/10.1093/gigascience/giag040,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag040/8644286
+genomics,gigascience,10.1093/gigascience/giag039,pdf,https://doi.org/10.1093/gigascience/giag039,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag039/8644283
+genomics,gigascience,10.1093/gigascience/giag046,pdf,https://doi.org/10.1093/gigascience/giag046,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag046/8655893
+genomics,gigascience,10.1093/gigascience/giag054,pdf,https://doi.org/10.1093/gigascience/giag054,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag054/8671967
+genomics,gigascience,10.1093/gigascience/giag058,pdf,https://doi.org/10.1093/gigascience/giag058,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag058/8684957
+genomics,gigascience,10.1093/gigascience/giag057,pdf,https://doi.org/10.1093/gigascience/giag057,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag057/8684966
+genomics,gigascience,10.1093/gigascience/giag060,pdf,https://doi.org/10.1093/gigascience/giag060,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag060/8690705
+genomics,gigascience,10.1093/gigascience/giag007,pdf,https://doi.org/10.1093/gigascience/giag007,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag007/8429792
+genomics,gigascience,10.1093/gigascience/giag006,pdf,https://doi.org/10.1093/gigascience/giag006,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag006/8431409
+genomics,gigascience,10.1093/gigascience/giag003,pdf,https://doi.org/10.1093/gigascience/giag003,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag003/8431394
+genomics,gigascience,10.1093/gigascience/giag009,pdf,https://doi.org/10.1093/gigascience/giag009,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag009/8435307
+genomics,gigascience,10.1093/gigascience/giag001,pdf,https://doi.org/10.1093/gigascience/giag001,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag001/8431399
+genomics,gigascience,10.1093/gigascience/giaf155,pdf,https://doi.org/10.1093/gigascience/giaf155,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf155/8439547
+genomics,gigascience,10.1093/gigascience/giag016,pdf,https://doi.org/10.1093/gigascience/giag016,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag016/8497411
+genomics,gigascience,10.1093/gigascience/giag020,pdf,https://doi.org/10.1093/gigascience/giag020,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag020/8502135
+genomics,gigascience,10.1093/gigascience/giag024,pdf,https://doi.org/10.1093/gigascience/giag024,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag024/8503491
+genomics,gigascience,10.1093/gigascience/giag026,pdf,https://doi.org/10.1093/gigascience/giag026,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag026/8507207
+genomics,gigascience,10.1093/gigascience/giag030,pdf,https://doi.org/10.1093/gigascience/giag030,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag030/8537762
+genomics,gigascience,10.1093/gigascience/giag033,pdf,https://doi.org/10.1093/gigascience/giag033,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag033/8539742
+genomics,gigascience,10.1093/gigascience/giag035,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag035/67508675/giag035.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag035/67508675/giag035.pdf
+genomics,gigascience,10.1093/gigascience/giag034,pdf,https://doi.org/10.1093/gigascience/giag034,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag034/8540289
+genomics,gigascience,10.1093/gigascience/giag032,pdf,https://doi.org/10.1093/gigascience/giag032,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag032/8566315
+genomics,gigascience,10.1093/gigascience/giag038,pdf,https://doi.org/10.1093/gigascience/giag038,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag038/8650505
+genomics,gigascience,10.1093/gigascience/giag044,pdf,https://doi.org/10.1093/gigascience/giag044,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag044/8653930
+genomics,gigascience,10.1093/gigascience/giag049,pdf,https://doi.org/10.1093/gigascience/giag049,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag049/8659302
+genomics,gigascience,10.1093/gigascience/giag052,pdf,https://doi.org/10.1093/gigascience/giag052,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag052/8669892
+genomics,gigascience,10.1093/gigascience/giag029,pdf,https://doi.org/10.1093/gigascience/giag029,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag029/8667724
+genomics,gigascience,10.1093/gigascience/giag050,pdf,https://doi.org/10.1093/gigascience/giag050,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag050/8671331
+genomics,gigascience,10.1093/gigascience/giag053,pdf,https://doi.org/10.1093/gigascience/giag053,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag053/8671966
+genomics,gigascience,10.1093/gigascience/giag055,pdf,https://doi.org/10.1093/gigascience/giag055,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag055/8675029
+genomics,gigascience,10.1093/gigascience/giag056,pdf,https://doi.org/10.1093/gigascience/giag056,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag056/8677297
+genomics,gigascience,10.1093/gigascience/giag062,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag062/68368938/giag062.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giag062/68368938/giag062.pdf
+genomics,gigascience,10.1093/gigascience/giag064,pdf,https://doi.org/10.1093/gigascience/giag064,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag064/8690706
+genomics,gigascience,10.1093/gigascience/giag063,pdf,https://doi.org/10.1093/gigascience/giag063,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag063/8694601
+genomics,gigascience,10.1093/gigascience/giaf162,pdf,https://doi.org/10.1093/gigascience/giaf162,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf162/8408463
+genomics,gigascience,10.1093/gigascience/giaf161,pdf,https://doi.org/10.1093/gigascience/giaf161,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf161/8407242
+genomics,gigascience,10.1093/gigascience/giaf156,pdf,https://doi.org/10.1093/gigascience/giaf156,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf156/8429799
+genomics,gigascience,10.1093/gigascience/giaf157,pdf,https://doi.org/10.1093/gigascience/giaf157,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf157/8384178
+genomics,gigascience,10.1093/gigascience/giaf160,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf160/66098202/giaf160.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf160/66098202/giaf160.pdf
+genomics,gigascience,10.1093/gigascience/giaf159,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf159/66132039/giaf159.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf159/66132039/giaf159.pdf
+genomics,gigascience,10.1093/gigascience/giaf158,pdf,https://doi.org/10.1093/gigascience/giaf158,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf158/8383421
+genomics,gigascience,10.1093/gigascience/giaf152,pdf,https://doi.org/10.1093/gigascience/giaf152,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf152/8378082
+genomics,gigascience,10.1093/gigascience/giaf151,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf151/65838998/giaf151.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf151/65838998/giaf151.pdf
+genomics,gigascience,10.1093/gigascience/giaf148,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf148/65817810/giaf148.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf148/65817810/giaf148.pdf
+genomics,gigascience,10.1093/gigascience/giaf145,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf145/65659207/giaf145.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf145/65659207/giaf145.pdf
+genomics,gigascience,10.1093/gigascience/giaf133,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf133/65275315/giaf133.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf133/65275315/giaf133.pdf
+genomics,gigascience,10.1093/gigascience/giaf141,pdf,https://doi.org/10.1093/gigascience/giaf141,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf141/8322432
+genomics,gigascience,10.1093/gigascience/giag072,pdf,https://doi.org/10.1093/gigascience/giag072,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag072/8704709
+genomics,gigascience,10.1093/gigascience/giag051,pdf,https://doi.org/10.1093/gigascience/giag051,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article/doi/10.1093/gigascience/giag051/8664851
+genomics,gigascience,10.1093/gigascience/giag041,pdf,https://doi.org/10.1093/gigascience/giag041,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag041/8644284
+genomics,gigascience,10.1093/gigascience/giag061,pdf,https://doi.org/10.1093/gigascience/giag061,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag061/8690708
+genomics,gigascience,10.1093/gigascience/giag048,pdf,https://doi.org/10.1093/gigascience/giag048,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giag048/8674682
+genomics,gigascience,10.1093/gigascience/giaf032,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf032/62871302/giaf032.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf032/62871302/giaf032.pdf
+genomics,gigascience,10.1093/gigascience/giaf004,pdf,https://doi.org/10.1093/gigascience/giaf004,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf004/8045180
+genomics,gigascience,10.1093/gigascience/giaf076,pdf,https://doi.org/10.1093/gigascience/giaf076,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf076/8193372
+genomics,gigascience,10.1093/gigascience/giaf006,pdf,https://doi.org/10.1093/gigascience/giaf006,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf006/8043000
+genomics,gigascience,10.1093/gigascience/giaf036,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf036/63180789/giaf036.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf036/63180789/giaf036.pdf
+genomics,gigascience,10.1093/gigascience/giaf022,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf022/62748311/giaf022.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf022/62748311/giaf022.pdf
+genomics,gigascience,10.1093/gigascience/giaf011,pdf,https://doi.org/10.1093/gigascience/giaf011,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf011/8024182
+genomics,gigascience,10.1093/gigascience/giaf035,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf035/63180823/giaf035.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf035/63180823/giaf035.pdf
+genomics,gigascience,10.1093/gigascience/giae112,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giae112/61354755/giae112.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giae112/61354755/giae112.pdf
+genomics,gigascience,10.1093/gigascience/giae106,pdf,https://doi.org/10.1093/gigascience/giae106,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giae106/7953194
+genomics,gigascience,10.1093/gigascience/giaf003,pdf,https://doi.org/10.1093/gigascience/giaf003,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giaf003/8010970
+genomics,gigascience,10.1093/gigascience/giaf048,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf048/63195669/giaf048.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf048/63195669/giaf048.pdf
+genomics,gigascience,10.1093/gigascience/giaf070,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf070/63552529/giaf070.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf070/63552529/giaf070.pdf
+genomics,gigascience,10.1093/gigascience/giaf056,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf056/63401747/giaf056.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf056/63401747/giaf056.pdf
+genomics,gigascience,10.1093/gigascience/giaf128,pdf,https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf128/64718367/giaf128.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/advance-article-pdf/doi/10.1093/gigascience/giaf128/64718367/giaf128.pdf
+genomics,gigascience,10.1093/gigascience/giaf086,pdf,https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf086/65004778/giaf086.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giaf086/65004778/giaf086.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.05.006,pdf,https://doi.org/10.1016/j.ajhg.2026.05.006,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.05.005,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.05.003,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.05.007,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.05.008,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.05.002,pdf,https://doi.org/10.1016/j.ajhg.2026.05.002,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.011,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13240668/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.05.001,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.04.012,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.04.015,pdf,https://doi.org/10.1016/j.ajhg.2026.04.015,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.05.004,pdf,https://doi.org/10.1016/j.ajhg.2026.05.004,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.010,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.04.006,pdf,https://doi.org/10.1016/j.ajhg.2026.04.006,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.005,pdf,https://doi.org/10.1016/j.ajhg.2026.04.005,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.008,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.04.007,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13247992/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.004,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13222466/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.001,pdf,https://doi.org/10.1016/j.ajhg.2026.04.001,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.04.002,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.020,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.017,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13094729/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13094729/
+genomics,ajhg,10.1016/j.ajhg.2026.03.014,pdf,https://doi.org/10.1016/j.ajhg.2026.03.014,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.011,pdf,https://doi.org/10.1016/j.ajhg.2026.03.011,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.012,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.010,pdf,https://doi.org/10.1016/j.ajhg.2026.03.010,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.009,pdf,https://doi.org/10.1016/j.ajhg.2026.03.009,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.021,pdf,https://doi.org/10.1016/j.ajhg.2026.02.021,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.019,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.004,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13049358/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13049358/
+genomics,ajhg,10.1016/j.ajhg.2026.03.008,pdf,https://doi.org/10.1016/j.ajhg.2026.03.008,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.007,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.018,pdf,https://doi.org/10.1016/j.ajhg.2026.03.018,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.003,pdf,https://doi.org/10.1016/j.ajhg.2026.03.003,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.005,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.03.016,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00126-6.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00126-6.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.03.002,pdf,https://doi.org/10.1016/j.ajhg.2026.03.002,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.03.015,pdf,https://doi.org/10.1016/j.ajhg.2026.03.015,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.024,pdf,https://europepmc.org/articles/PMC13087471?pdf=render,genomics/pdfs/ajhg/10_1016_j_ajhg_2026_02_024.pdf,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.03.001,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087460/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087460/
+genomics,ajhg,10.1016/j.ajhg.2026.02.020,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00106-0.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00106-0.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.023,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00109-6.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00109-6.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.018,pdf,https://doi.org/10.1016/j.ajhg.2026.02.018,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.016,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087454/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087454/
+genomics,ajhg,10.1016/j.ajhg.2026.02.022,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00108-4.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00108-4.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.017,pdf,https://doi.org/10.1016/j.ajhg.2026.02.017,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.015,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087470/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.019,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087457/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087457/
+genomics,ajhg,10.1016/j.ajhg.2026.02.014,pdf,https://doi.org/10.1016/j.ajhg.2026.02.014,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.011,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00075-3.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00075-3.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.010,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13080785/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13080785/
+genomics,ajhg,10.1016/j.ajhg.2026.02.007,pdf,https://doi.org/10.1016/j.ajhg.2026.02.007,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.009,pdf,https://doi.org/10.1016/j.ajhg.2026.02.009,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.02.002,pdf,https://europepmc.org/articles/PMC13087398?pdf=render,genomics/pdfs/ajhg/10_1016_j_ajhg_2026_02_002.pdf,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.01.007,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.02.013,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.02.004,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.02.012,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.02.006,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00070-4.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00070-4.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.008,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.01.006,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2026.02.003,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00067-4.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00067-4.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.02.001,pdf,https://doi.org/10.1016/j.ajhg.2026.02.001,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.017,pdf,https://doi.org/10.1016/j.ajhg.2026.01.017,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.016,pdf,https://doi.org/10.1016/j.ajhg.2026.01.016,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.015,pdf,https://doi.org/10.1016/j.ajhg.2026.01.015,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.014,pdf,https://doi.org/10.1016/j.ajhg.2026.01.014,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.013,pdf,https://europepmc.org/articles/PMC13087415?pdf=render,genomics/pdfs/ajhg/10_1016_j_ajhg_2026_01_013.pdf,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.01.012,pdf,https://doi.org/10.1016/j.ajhg.2026.01.012,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.011,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087408/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087408/
+genomics,ajhg,10.1016/j.ajhg.2026.02.005,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(26)00069-8.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(26)00069-8.pdf
+genomics,ajhg,10.1016/j.ajhg.2026.01.010,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12990982/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12990982/
+genomics,ajhg,10.1016/j.ajhg.2026.01.009,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087418/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.008,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087413/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087413/
+genomics,ajhg,10.1016/j.ajhg.2026.01.002,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12993797/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.003,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13012615/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13012615/
+genomics,ajhg,10.1016/j.ajhg.2026.01.004,pdf,https://doi.org/10.1016/j.ajhg.2026.01.004,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.013,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087421/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087421/
+genomics,ajhg,10.1016/j.ajhg.2026.01.001,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087412/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087412/
+genomics,ajhg,10.1016/j.ajhg.2025.12.016,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087419/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13087419/
+genomics,ajhg,10.1016/j.ajhg.2025.12.015,pdf,https://doi.org/10.1016/j.ajhg.2025.12.015,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.012,pdf,https://doi.org/10.1016/j.ajhg.2025.12.012,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.014,pdf,https://doi.org/10.1016/j.ajhg.2025.12.014,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.011,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13087404/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.008,pdf,https://doi.org/10.1016/j.ajhg.2025.12.008,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2026.01.005,pdf,https://europepmc.org/articles/PMC13087393?pdf=render,genomics/pdfs/ajhg/10_1016_j_ajhg_2026_01_005.pdf,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.007,pdf,https://doi.org/10.1016/j.ajhg.2025.12.007,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.009,pdf,,,no_oa_url,
+genomics,ajhg,10.1016/j.ajhg.2025.12.010,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824614/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12824614/
+genomics,ajhg,10.1016/j.ajhg.2025.12.006,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824620/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.005,pdf,https://doi.org/10.1016/j.ajhg.2025.12.005,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.004,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(25)00475-6.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(25)00475-6.pdf
+genomics,ajhg,10.1016/j.ajhg.2025.12.002,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824618/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.001,pdf,https://doi.org/10.1016/j.ajhg.2025.12.001,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.11.016,pdf,https://pubmed.ncbi.nlm.nih.gov/41435841/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.11.015,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12782285/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.11.014,pdf,https://doi.org/10.1016/j.ajhg.2025.11.014,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.11.010,pdf,https://www.cell.com/ajhg/pdf/S0002-9297(25)00435-5.pdf,,error,403 Client Error: Forbidden for url: https://www.cell.com/ajhg/pdf/S0002-9297(25)00435-5.pdf
+genomics,ajhg,10.1016/j.ajhg.2025.11.013,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824616/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12824616/
+genomics,ajhg,10.1016/j.ajhg.2025.11.012,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824624/,,empty_response,
+genomics,ajhg,10.1016/j.ajhg.2025.12.003,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12824615/,,empty_response,
+genomics,genome_research,10.1101/gr.281631.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281480.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281318.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281338.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280565.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280817.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281245.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281425.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281376.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280099.124,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281571.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281357.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281603.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281911.126,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280564.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281117.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280968.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281193.125,pdf,https://research-information.bris.ac.uk/en/publications/37a70ce4-7982-445e-b9f6-89e228f5d460,,error,403 Client Error: Forbidden for url: https://research-information.bris.ac.uk/en/publications/37a70ce4-7982-445e-b9f6-89e228f5d460
+genomics,genome_research,10.1101/gr.281453.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281368.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281088.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13148237/,,empty_response,
+genomics,genome_research,10.1101/gr.281022.125,pdf,http://genome.cshlp.org/content/early/2026/04/15/gr.281022.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A04%3A%3A%3A15%3A%3A%3Agr.281022.125.full.pdf?implicit-login=true%26678
+genomics,genome_research,10.1101/gr.281194.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280816.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281432.125,pdf,http://genome.cshlp.org/content/early/2026/04/14/gr.281432.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A04%3A%3A%3A14%3A%3A%3Agr.281432.125.full.pdf?implicit-login=true%26263
+genomics,genome_research,10.1101/gr.281044.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280985.125,pdf,http://genome.cshlp.org/content/early/2026/04/08/gr.280985.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A04%3A%3A%3A08%3A%3A%3Agr.280985.125.full.pdf?implicit-login=true%26866
+genomics,genome_research,10.1101/gr.281346.125,pdf,http://genome.cshlp.org/content/early/2026/04/08/gr.281346.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A04%3A%3A%3A08%3A%3A%3Agr.281346.125.full.pdf?implicit-login=true%26513
+genomics,genome_research,10.1101/gr.281046.125,pdf,http://genome.cshlp.org/content/early/2026/04/08/gr.281046.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A04%3A%3A%3A08%3A%3A%3Agr.281046.125.full.pdf?implicit-login=true%26558
+genomics,genome_research,10.1101/gr.281287.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281150.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281350.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13138010/,,empty_response,
+genomics,genome_research,10.1101/gr.281523.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280892.125,pdf,http://genome.cshlp.org/content/early/2026/03/26/gr.280892.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A26%3A%3A%3Agr.280892.125.full.pdf?implicit-login=true%26336
+genomics,genome_research,10.1101/gr.280534.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281175.125,pdf,http://genome.cshlp.org/content/early/2026/03/24/gr.281175.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A24%3A%3A%3Agr.281175.125.full.pdf?implicit-login=true%26625
+genomics,genome_research,10.1101/gr.281289.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280907.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13138017/,,empty_response,
+genomics,genome_research,10.1101/gr.281016.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13138009/,,empty_response,
+genomics,genome_research,10.1101/gr.281514.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281532.125,pdf,http://genome.cshlp.org/content/early/2026/03/18/gr.281532.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A18%3A%3A%3Agr.281532.125.full.pdf?implicit-login=true%26791
+genomics,genome_research,10.1101/gr.281396.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280820.125,pdf,http://genome.cshlp.org/content/early/2026/03/11/gr.280820.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A11%3A%3A%3Agr.280820.125.full.pdf?implicit-login=true%26350
+genomics,genome_research,10.1101/gr.281171.125,pdf,http://genome.cshlp.org/content/early/2026/03/05/gr.281171.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A05%3A%3A%3Agr.281171.125.full.pdf?implicit-login=true%26373
+genomics,genome_research,10.1101/gr.281006.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280989.125,pdf,http://genome.cshlp.org/content/early/2026/03/05/gr.280989.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A05%3A%3A%3Agr.280989.125.full.pdf?implicit-login=true%26920
+genomics,genome_research,10.1101/gr.280838.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC7619044/,,empty_response,
+genomics,genome_research,10.1101/gr.281003.125,pdf,http://genome.cshlp.org/content/early/2026/03/04/gr.281003.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A03%3A%3A%3A04%3A%3A%3Agr.281003.125.full.pdf?implicit-login=true%26674
+genomics,genome_research,10.1101/gr.281113.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13138337/,,empty_response,
+genomics,genome_research,10.1101/gr.280291.124,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281963.126,pdf,http://genome.cshlp.org/content/36/3/660.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3A36%3A%3A%3A3%3A%3A%3A660.full.pdf?implicit-login=true%26217
+genomics,genome_research,10.1101/gr.278663.123,pdf,http://genome.cshlp.org/content/early/2026/02/18/gr.278663.123.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A02%3A%3A%3A18%3A%3A%3Agr.278663.123.full.pdf?implicit-login=true%26468
+genomics,genome_research,10.1101/gr.280926.125,pdf,http://genome.cshlp.org/content/36/3/630.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3A36%3A%3A%3A3%3A%3A%3A630.full.pdf?implicit-login=true%26962
+genomics,genome_research,10.1101/gr.280726.125,pdf,http://genome.cshlp.org/content/36/3/600.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3A36%3A%3A%3A3%3A%3A%3A600.full.pdf?implicit-login=true%26996
+genomics,genome_research,10.1101/gr.280977.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951953/,,empty_response,
+genomics,genome_research,10.1101/gr.280885.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951971/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951971/
+genomics,genome_research,10.1101/gr.281154.125,pdf,http://genome.cshlp.org/content/early/2026/02/13/gr.281154.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A02%3A%3A%3A13%3A%3A%3Agr.281154.125.full.pdf?implicit-login=true%26321
+genomics,genome_research,10.1101/gr.280134.124,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951962/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951962/
+genomics,genome_research,10.1101/gr.281364.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951955/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951955/
+genomics,genome_research,10.1101/gr.280463.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951963/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951963/
+genomics,genome_research,10.1101/gr.281001.125,pdf,http://genome.cshlp.org/content/early/2026/02/03/gr.281001.125.full.pdf,,error,403 Client Error: Forbidden for url: https://genome.cshlp.org/content/genome%3A%3A%3Aearly%3A%3A%3A2026%3A%3A%3A02%3A%3A%3A03%3A%3A%3Agr.281001.125.full.pdf?implicit-login=true%26610
+genomics,genome_research,10.1101/gr.281000.125,pdf,https://genome.cshlp.org/content/36/4/865,,empty_response,
+genomics,genome_research,10.1101/gr.280089.124,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951959/pdf/472.pdf,,empty_response,
+genomics,genome_research,10.1101/gr.280436.125,pdf,https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?article=7402&context=oa_4,,error,403 Client Error: Forbidden for url: https://digitalcommons.wustl.edu/cgi/viewcontent.cgi?article=7402&context=oa_4
+genomics,genome_research,10.1101/gr.280086.124,pdf,http://genome.cshlp.org/content/early/2026/01/14/gr.280086.124.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280086_124.pdf,ok,
+genomics,genome_research,10.1101/gr.280410.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281132.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951964/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951964/
+genomics,genome_research,10.1101/gr.281219.125,pdf,http://genome.cshlp.org/content/early/2026/01/16/gr.281219.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_281219_125.pdf,ok,
+genomics,genome_research,10.1101/gr.278993.124,pdf,http://genome.cshlp.org/content/early/2026/01/16/gr.278993.124.full.pdf,genomics/pdfs/genome_research/10_1101_gr_278993_124.pdf,ok,
+genomics,genome_research,10.1101/gr.280766.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951957/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951957/
+genomics,genome_research,10.1101/gr.280858.125,pdf,http://genome.cshlp.org/content/early/2026/01/13/gr.280858.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280858_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280411.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.280800.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281042.125,pdf,http://genome.cshlp.org/content/early/2026/01/10/gr.281042.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_281042_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280425.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951946/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12951946/
+genomics,genome_research,10.1101/gr.279914.124,pdf,http://genome.cshlp.org/content/early/2026/01/10/gr.279914.124.full.pdf,genomics/pdfs/genome_research/10_1101_gr_279914_124.pdf,ok,
+genomics,genome_research,10.1101/gr.281127.125,pdf,https://ruj.uj.edu.pl/handle/item/570445,,error,"HTTPSConnectionPool(host='ruj.uj.edu.pl', port=443): Max retries exceeded with url: /handle/item/570445 (Caused by SSLError(SSLError(1, '[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1081)')))"
+genomics,genome_research,10.1101/gr.280528.125,pdf,https://europepmc.org/articles/PMC12863058?pdf=render,genomics/pdfs/genome_research/10_1101_gr_280528_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280659.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12951965/,,empty_response,
+genomics,genome_research,10.1101/gr.281257.125,pdf,,,no_oa_url,
+genomics,genome_research,10.1101/gr.281141.125,pdf,http://genome.cshlp.org/content/early/2025/12/11/gr.281141.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_281141_125.pdf,ok,
+genomics,genome_research,10.1101/gr.281320.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758389/,,empty_response,
+genomics,genome_research,10.1101/gr.280790.125,pdf,http://genome.cshlp.org/content/early/2025/12/11/gr.280790.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280790_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280832.125,pdf,http://genome.cshlp.org/content/early/2025/12/11/gr.280832.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280832_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280476.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758396/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12758396/
+genomics,genome_research,10.1101/gr.280809.125,pdf,http://genome.cshlp.org/content/early/2025/12/10/gr.280809.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280809_125.pdf,ok,
+genomics,genome_research,10.1101/gr.281215.125,pdf,https://hal.science/hal-05424162,,error,"HTTPSConnectionPool(host='hal.science', port=443): Max retries exceeded with url: /hal-05424162 (Caused by SSLError(SSLError(1, '[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1081)')))"
+genomics,genome_research,10.1101/gr.279637.124,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758391/,,empty_response,
+genomics,genome_research,10.1101/gr.280384.124,pdf,http://genome.cshlp.org/content/early/2025/12/09/gr.280384.124.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280384_124.pdf,ok,
+genomics,genome_research,10.1101/gr.281664.125,pdf,http://genome.cshlp.org/content/35/12/v.full.pdf,,error,404 Client Error: Not Found for url: https://genome.cshlp.org/content/35/12/v.full.pdf
+genomics,genome_research,10.1101/gr.280440.125,pdf,http://genome.cshlp.org/content/early/2025/10/27/gr.280440.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280440_125.pdf,ok,
+genomics,genome_research,10.1101/gr.279487.124,pdf,https://resolver.sub.uni-goettingen.de/purl?gro-2/152920,,error,403 Client Error: Forbidden for url: https://publications.goettingen-research-online.de/_ray?/handle/2/152920
+genomics,genome_research,10.1101/gr.280555.125,pdf,http://genome.cshlp.org/content/early/2025/11/17/gr.280555.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280555_125.pdf,ok,
+genomics,genome_research,10.1101/gr.281058.125,pdf,http://genome.cshlp.org/content/early/2025/11/17/gr.281058.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_281058_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280536.125,pdf,http://genome.cshlp.org/content/early/2025/11/14/gr.280536.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280536_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280569.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12667386/,,empty_response,
+genomics,genome_research,10.1101/gr.281180.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758394/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12758394/
+genomics,genome_research,10.1101/gr.280803.125,pdf,https://europepmc.org/articles/PMC12667708?pdf=render,genomics/pdfs/genome_research/10_1101_gr_280803_125.pdf,ok,
+genomics,genome_research,10.1101/gr.280539.125,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12667715/,,empty_response,
+genomics,genome_research,10.1101/gr.280558.125,pdf,http://genome.cshlp.org/content/early/2025/11/11/gr.280558.125.full.pdf,genomics/pdfs/genome_research/10_1101_gr_280558_125.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012203,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012203&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012203.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012162,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012162&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012162.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012202,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012202&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012202.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012164,pdf,https://doi.org/10.1371/journal.pgen.1012164,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012176,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012176&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012176.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012177,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012177&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012177.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1011940,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1011940&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1011940.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012188,pdf,https://doi.org/10.1371/journal.pgen.1012188,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012161,pdf,https://doi.org/10.1371/journal.pgen.1012161,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012175,pdf,https://doi.org/10.1371/journal.pgen.1012175,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012191,pdf,https://doi.org/10.1371/journal.pgen.1012191,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012171,pdf,https://doi.org/10.1371/journal.pgen.1012171,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012169,pdf,https://doi.org/10.1371/journal.pgen.1012169,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012172,pdf,https://doi.org/10.1371/journal.pgen.1012172,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012157,pdf,https://doi.org/10.1371/journal.pgen.1012157,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012165,pdf,https://doi.org/10.1371/journal.pgen.1012165,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012107,pdf,https://doi.org/10.1371/journal.pgen.1012107,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012168,pdf,https://doi.org/10.1371/journal.pgen.1012168,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012144,pdf,https://doi.org/10.1371/journal.pgen.1012144,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012156,pdf,https://doi.org/10.1371/journal.pgen.1012156,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012154,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012154&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012154.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012158,pdf,https://doi.org/10.1371/journal.pgen.1012158,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012155,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012155&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012155.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012152,pdf,https://doi.org/10.1371/journal.pgen.1012152,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012137,pdf,https://doi.org/10.1371/journal.pgen.1012137,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012109,pdf,https://doi.org/10.1371/journal.pgen.1012109,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012110,pdf,https://doi.org/10.1371/journal.pgen.1012110,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012145,pdf,https://doi.org/10.1371/journal.pgen.1012145,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012140,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012140&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012140.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012133,pdf,https://doi.org/10.1371/journal.pgen.1012133,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012119,pdf,https://doi.org/10.1371/journal.pgen.1012119,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012122,pdf,https://doi.org/10.1371/journal.pgen.1012122,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012065,pdf,https://doi.org/10.1371/journal.pgen.1012065,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012092,pdf,https://doi.org/10.1371/journal.pgen.1012092,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012130,pdf,https://doi.org/10.1371/journal.pgen.1012130,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012129,pdf,https://doi.org/10.1371/journal.pgen.1012129,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012136,pdf,https://doi.org/10.1371/journal.pgen.1012136,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012120,pdf,https://doi.org/10.1371/journal.pgen.1012120,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012124,pdf,https://doi.org/10.1371/journal.pgen.1012124,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012128,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012128&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012128.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012118,pdf,https://doi.org/10.1371/journal.pgen.1012118,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012102,pdf,https://doi.org/10.1371/journal.pgen.1012102,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012123,pdf,https://doi.org/10.1371/journal.pgen.1012123,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012117,pdf,https://doi.org/10.1371/journal.pgen.1012117,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012121,pdf,https://doi.org/10.1371/journal.pgen.1012121,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012116,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012116&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012116.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012106,pdf,https://doi.org/10.1371/journal.pgen.1012106,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012077,pdf,https://doi.org/10.1371/journal.pgen.1012077,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012108,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012108&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012108.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012100,pdf,https://doi.org/10.1371/journal.pgen.1012100,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012089,pdf,https://doi.org/10.1371/journal.pgen.1012089,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012098,pdf,https://doi.org/10.1371/journal.pgen.1012098,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012073,pdf,https://doi.org/10.1371/journal.pgen.1012073,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012090,pdf,https://doi.org/10.1371/journal.pgen.1012090,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012081,pdf,https://doi.org/10.1371/journal.pgen.1012081,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1011930,pdf,https://doi.org/10.1371/journal.pgen.1011930,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012087,pdf,https://doi.org/10.1371/journal.pgen.1012087,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012097,pdf,https://doi.org/10.1371/journal.pgen.1012097,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012099,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012099&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012099.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012096,pdf,https://doi.org/10.1371/journal.pgen.1012096,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012067,pdf,https://doi.org/10.1371/journal.pgen.1012067,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012094,pdf,https://doi.org/10.1371/journal.pgen.1012094,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1011958,pdf,https://doi.org/10.1371/journal.pgen.1011958,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012080,pdf,https://doi.org/10.1371/journal.pgen.1012080,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1011962,pdf,https://doi.org/10.1371/journal.pgen.1011962,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012020,pdf,https://doi.org/10.1371/journal.pgen.1012020,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012091,pdf,https://doi.org/10.1371/journal.pgen.1012091,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012079,pdf,https://doi.org/10.1371/journal.pgen.1012079,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012088,pdf,https://doi.org/10.1371/journal.pgen.1012088,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012082,pdf,https://doi.org/10.1371/journal.pgen.1012082,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012069,pdf,https://doi.org/10.1371/journal.pgen.1012069,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012083,pdf,https://doi.org/10.1371/journal.pgen.1012083,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012068,pdf,https://doi.org/10.1371/journal.pgen.1012068,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012066,pdf,https://doi.org/10.1371/journal.pgen.1012066,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012078,pdf,https://doi.org/10.1371/journal.pgen.1012078,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012030,pdf,https://doi.org/10.1371/journal.pgen.1012030,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012076,pdf,https://doi.org/10.1371/journal.pgen.1012076,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012084,pdf,https://doi.org/10.1371/journal.pgen.1012084,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012060,pdf,https://doi.org/10.1371/journal.pgen.1012060,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012070,pdf,https://doi.org/10.1371/journal.pgen.1012070,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012035,pdf,https://doi.org/10.1371/journal.pgen.1012035,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012064,pdf,https://doi.org/10.1371/journal.pgen.1012064,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012041,pdf,https://doi.org/10.1371/journal.pgen.1012041,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012061,pdf,https://doi.org/10.1371/journal.pgen.1012061,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012062,pdf,https://doi.org/10.1371/journal.pgen.1012062,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012037,pdf,https://doi.org/10.1371/journal.pgen.1012037,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012063,pdf,https://doi.org/10.1371/journal.pgen.1012063,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012054,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012054&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012054.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1011864,pdf,https://doi.org/10.1371/journal.pgen.1011864,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012055,pdf,https://doi.org/10.1371/journal.pgen.1012055,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012052,pdf,https://doi.org/10.1371/journal.pgen.1012052,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012051,pdf,https://doi.org/10.1371/journal.pgen.1012051,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012057,pdf,https://doi.org/10.1371/journal.pgen.1012057,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012002,pdf,https://doi.org/10.1371/journal.pgen.1012002,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012050,pdf,https://doi.org/10.1371/journal.pgen.1012050,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012044,pdf,https://doi.org/10.1371/journal.pgen.1012044,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012045,pdf,https://doi.org/10.1371/journal.pgen.1012045,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012049,pdf,https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1012049&type=printable,genomics/pdfs/plos_genetics/10_1371_journal_pgen_1012049.pdf,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012048,pdf,https://doi.org/10.1371/journal.pgen.1012048,,empty_response,
+genomics,plos_genetics,10.1371/journal.pgen.1012017,pdf,https://doi.org/10.1371/journal.pgen.1012017,,empty_response,
+genomics,nat_genetics,10.1038/s41588-026-02578-y,dataset:GitHub,https://github.com/Gaulton-Lab/t1d-grs-analysis-catboost,genomics/datasets/10_1038_s41588-026-02578-y,ok,
+genomics,nat_genetics,10.1038/s41588-026-02561-7,dataset:GitHub,https://github.com/Jerby-Lab/High_content_CRISPR_immunomodulators,genomics/datasets/10_1038_s41588-026-02561-7,ok,
+genomics,nat_genetics,10.1038/s41588-026-02561-7,dataset:GitHub,https://github.com/,,no_files_found,
+genomics,nat_genetics,10.1038/s41588-026-02561-7,dataset:GitHub,https://github.com/Jerby-Lab/High_content_CRISPR_,,no_files_found,
+genomics,nat_genetics,10.1038/s41588-026-02535-9,dataset:GitHub,https://github.com/maarten-k/realignment,genomics/datasets/10_1038_s41588-026-02535-9,ok,
+genomics,nat_genetics,10.1038/s41588-026-02535-9,dataset:GitHub,https://github.com/kennalab/rvat,genomics/datasets/10_1038_s41588-026-02535-9,ok,
+genomics,nat_genetics,10.1038/s41588-026-02524-y,dataset:GitHub,https://github.com/helen5588/IPK_faba_codes,genomics/datasets/10_1038_s41588-026-02524-y,ok,
+genomics,nat_genetics,10.1038/s41588-026-02524-y,dataset:GitHub,https://github.com/kavonrtep/granges_tools,genomics/datasets/10_1038_s41588-026-02524-y,ok,
+genomics,nat_genetics,10.1038/s41588-026-02524-y,dataset:GitHub,https://github.com/kavonrtep/granges_tools/blob/main/merge_repeat_annotations.R,genomics/datasets/10_1038_s41588-026-02524-y,ok,
+genomics,nat_genetics,10.1038/s41588-026-02503-3,dataset:GitHub,https://github.com/vaquerizaslab/Maziak_et_al_Drosophila_Pico-C,genomics/datasets/10_1038_s41588-026-02503-3,ok,
+genomics,nat_genetics,10.1038/s41588-026-02503-3,dataset:GitHub,https://github.com/jzhoulab/OrcaFly,genomics/datasets/10_1038_s41588-026-02503-3,ok,
+genomics,genome_biology,10.1186/s13059-026-04059-1,dataset:GitHub,https://github.com/genometube/snHiChew,genomics/datasets/10_1186_s13059-026-04059-1,ok,
+genomics,genome_biology,10.1186/s13059-026-04079-x,dataset:GitHub,https://github.com/smallfishcui/Phrag_single_spatial_transcriptomics,genomics/datasets/10_1186_s13059-026-04079-x,ok,
+genomics,genome_biology,10.1186/s13059-026-04080-4,dataset:GitHub,https://github.com/Downs-Lab/SMARCA4_G4,genomics/datasets/10_1186_s13059-026-04080-4,ok,
+genomics,genome_biology,10.1186/s13059-026-04074-2,dataset:GitHub,https://github.com/DavidQuigley/CASCADE_MCRPC,genomics/datasets/10_1186_s13059-026-04074-2,ok,
+genomics,genome_biology,10.1186/s13059-026-04075-1,dataset:GitHub,https://github.com/furan2019/PSProteinPredict,genomics/datasets/10_1186_s13059-026-04075-1,ok,
+genomics,genome_biology,10.1186/s13059-026-04071-5,dataset:GitHub,https://github.com/Durenlab/UnPairBench,genomics/datasets/10_1186_s13059-026-04071-5,ok,
+genomics,genome_biology,10.1186/s13059-026-04070-6,dataset:GitHub,https://github.com/MengyuanZhaoo/ProTrans,genomics/datasets/10_1186_s13059-026-04070-6,ok,
+genomics,genome_biology,10.1186/s13059-026-04048-4,dataset:Zenodo,https://zenodo.org/records/18868532,genomics/datasets/10_1186_s13059-026-04048-4,partial,
+genomics,genome_biology,10.1186/s13059-026-04047-5,dataset:GitHub,https://github.com/YupengJia1022/Brassica-Napus-sequencing-data-pipeline,genomics/datasets/10_1186_s13059-026-04047-5,partial,
+genomics,genome_biology,10.1186/s13059-026-04061-7,dataset:GitHub,https://github.com/wgao688/Human-cardiac-multiome-analysis,genomics/datasets/10_1186_s13059-026-04061-7,partial,
+genomics,genome_biology,10.1186/s13059-026-04061-7,dataset:Zenodo,https://zenodo.org/uploads/18061421,,no_files_found,
+genomics,genome_biology,10.1186/s13059-026-04061-7,dataset:GitHub,https://github.com/wgao688/Human-cardiac-multiome-analysis/tree/main,genomics/datasets/10_1186_s13059-026-04061-7,partial,
+genomics,genome_biology,10.1186/s13059-026-04061-7,dataset:Zenodo,https://zenodo.org/records/18061421,,no_files_found,
+genomics,genome_biology,10.1186/s13059-026-04045-7,dataset:GitHub,https://www.github.com/ThomasBalan/Sleepy_paper/tree/v1,,no_files_found,
+genomics,genome_biology,10.1186/s13059-026-04045-7,dataset:GitHub,https://github.com/ThomasBalan/Sleepy_paper/tree/v1,genomics/datasets/10_1186_s13059-026-04045-7,partial,
+genomics,genome_biology,10.1186/s13059-026-04046-6,dataset:GitHub,https://github.com/JHL0410/scRNA-seq-code,genomics/datasets/10_1186_s13059-026-04046-6,partial,
+genomics,genome_biology,10.1186/s13059-026-04042-w,dataset:GitHub,https://github.com/walterlab-um/Hyperosmotic/_Confinement-Jump,,no_files_found,
+genomics,genome_biology,10.1186/s13059-026-04042-w,dataset:GitHub,https://github.com/walterlab-um/Hyperosmotic_Confinement-Jump,genomics/datasets/10_1186_s13059-026-04042-w,partial,
+genomics,genome_biology,10.1186/s13059-026-04041-x,dataset:GitHub,https://github.com/Leehyeji789/Co-occurrence-analysis-in-ASD,genomics/datasets/10_1186_s13059-026-04041-x,ok,
+genomics,genome_biology,10.1186/s13059-026-04040-y,dataset:Zenodo,https://zenodo.org/records/17845057,,no_files_found,
+genomics,genome_biology,10.1186/s13059-026-04040-y,dataset:GitHub,https://github.com/ZhaiLab-SUSTech/Plant-polya-evolution,genomics/datasets/10_1186_s13059-026-04040-y,partial,
+genomics,genome_biology,10.1186/s13059-026-04032-y,dataset:GitHub,https://github.com/VIB-PSB/BirthDeathModel,genomics/datasets/10_1186_s13059-026-04032-y,partial,
+genomics,genome_biology,10.1186/s13059-026-04032-y,dataset:GitHub,https://github.com/VIB-PSB/ksrates,genomics/datasets/10_1186_s13059-026-04032-y,partial,
+genomics,genome_biology,10.1186/s13059-026-04032-y,dataset:GitHub,https://github.com/VIB-PSB/OrthoMCLight,genomics/datasets/10_1186_s13059-026-04032-y,partial,
+genomics,genome_biology,10.1186/s13059-026-03978-3,dataset:GitHub,https://github.com/Noble-Lab/hic_scaffolder_benchmarks,genomics/datasets/10_1186_s13059-026-03978-3,partial,
+genomics,gigascience,10.1093/gigascience/giaf163,dataset:GitHub,https://github.com/malabz/deMEM,genomics/datasets/10_1093_gigascience_giaf163,partial,
+genomics,gigascience,10.1093/gigascience/giag014,dataset:GitHub,https://github.com/YawakoK/ykawaguchi-jinta,genomics/datasets/10_1093_gigascience_giag014,partial,
+genomics,gigascience,10.1093/gigascience/giag018,dataset:GitHub,https://github.com/ChronoRoot/ChronoRoot2,genomics/datasets/10_1093_gigascience_giag018,partial,
+genomics,gigascience,10.1093/gigascience/giag039,dataset:GitHub,https://github.com/satijalab/seurat-data,genomics/datasets/10_1093_gigascience_giag039,partial,
+genomics,gigascience,10.1093/gigascience/giag039,dataset:GitHub,https://github.com/showteeth/GEfetch2R/tree/main/man/benchmark,genomics/datasets/10_1093_gigascience_giag039,partial,
+genomics,gigascience,10.1093/gigascience/giag039,dataset:GitHub,https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/showteeth/GEfetch2R,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag058,dataset:GitLab,https://gitlab.com/csbayrak/ips,genomics/datasets/10_1093_gigascience_giag058,ok,
+genomics,gigascience,10.1093/gigascience/giag057,dataset:Zenodo,https://zenodo.org/records/14561230,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag007,dataset:GitHub,https://github.com/janjoy/BTE-RAG/tree/main/data/analysis_results,genomics/datasets/10_1093_gigascience_giag007,partial,
+genomics,gigascience,10.1093/gigascience/giag006,dataset:Zenodo,https://zenodo.org/records/8215682,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag006,dataset:Zenodo,https://zenodo.org/records/15866928,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag003,dataset:OSF,https://doi.org/10.17605/OSF.IO/SD6FA,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag003,dataset:GitHub,https://github.com/KordingLab/Infant_movement_assessment,genomics/datasets/10_1093_gigascience_giag003,partial,
+genomics,gigascience,10.1093/gigascience/giag024,dataset:GitHub,https://github.com/inesbmartins02/Syst_Review,genomics/datasets/10_1093_gigascience_giag024,partial,
+genomics,gigascience,10.1093/gigascience/giag026,dataset:GitHub,https://github.com/Stefano-Porrelli/Herbaria_aDNA_Damage,genomics/datasets/10_1093_gigascience_giag026,partial,
+genomics,gigascience,10.1093/gigascience/giag030,dataset:GitHub,https://github.com/lbcb-sci/MADRe,genomics/datasets/10_1093_gigascience_giag030,partial,
+genomics,gigascience,10.1093/gigascience/giag030,dataset:GitHub,https://github.com/lbcb-sci/MADRe.10.1093/gigascience/giag030PMC1321198741871361,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag033,dataset:GitHub,https://github.com/mzlab-research/SMIntegration/tree/main/spatialdata,genomics/datasets/10_1093_gigascience_giag033,partial,
+genomics,gigascience,10.1093/gigascience/giag038,dataset:GitLab,https://gitlab.com/bioindustry-4.0/mim_ontology,genomics/datasets/10_1093_gigascience_giag038,ok,
+genomics,gigascience,10.1093/gigascience/giag044,dataset:GitHub,https://github.com/SihanXXX/DiscreteGenoGen,genomics/datasets/10_1093_gigascience_giag044,partial,
+genomics,gigascience,10.1093/gigascience/giag056,dataset:GitHub,https://github.com/ngyuilun/EC-LMGraph,genomics/datasets/10_1093_gigascience_giag056,partial,
+genomics,gigascience,10.1093/gigascience/giag062,dataset:GitLab,https://gitlab.com/uniluxembourg/lcsb/systems-ecology/pathofact2,genomics/datasets/10_1093_gigascience_giag062,partial,
+genomics,gigascience,10.1093/gigascience/giag062,dataset:Zenodo,https://zenodo.org/records/14192463,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giag062,dataset:Zenodo,https://zenodo.org/records/17647372,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf156,dataset:Dryad,https://doi.org/10.5061/dryad.bzkh1899q,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf148,dataset:GitHub,https://github.com/BioinformaticsFMRP/TCGAbiolinks,genomics/datasets/10_1093_gigascience_giaf148,partial,
+genomics,gigascience,10.1093/gigascience/giaf148,dataset:GitHub,https://github.com/TransBioInfoLab/multiRF-vs,genomics/datasets/10_1093_gigascience_giaf148,partial,
+genomics,gigascience,10.1093/gigascience/giaf141,dataset:GitHub,https://github.com/iantsang779/pyRootHair/tree/main/paper_data,genomics/datasets/10_1093_gigascience_giaf141,ok,
+genomics,gigascience,10.1093/gigascience/giag041,dataset:GitHub,https://github.com/galaxyproject/galaxy_codex,genomics/datasets/10_1093_gigascience_giag041,ok,
+genomics,gigascience,10.1093/gigascience/giag041,dataset:GitHub,https://github.com/usegalaxy-au/infrastructure/blob/master/galaxy-labs_engine_playbook.yml,genomics/datasets/10_1093_gigascience_giag041,ok,
+genomics,gigascience,10.1093/gigascience/giag061,dataset:GigaDB,https://gigadb.org/dataset/102799/,genomics/datasets/10_1093_gigascience_giag061,ok,
+genomics,gigascience,10.1093/gigascience/giaf032,dataset:GitHub,https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/,genomics/datasets/10_1093_gigascience_giaf032,ok,
+genomics,gigascience,10.1093/gigascience/giaf032,dataset:GitHub,https://github.com/hewm2008/VCF2Dis/tree/main/RunTest/.Accessed,genomics/datasets/10_1093_gigascience_giaf032,ok,
+genomics,gigascience,10.1093/gigascience/giaf032,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31ffbb28d1;origin=https://github.com/hewm2008/VCF2Dis.git,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf032,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:c11bc2f184568c6555793b7e2fdcdc31ffbb28d1;origin=https://github.com/hewm2008/VCF2Dis.git.Accessed,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf004,dataset:GitHub,https://github.com/YunyunGao374/HostPurge,genomics/datasets/10_1093_gigascience_giaf004,ok,
+genomics,gigascience,10.1093/gigascience/giaf076,dataset:GitHub,https://github.com/huayc09/SeuratExtend,genomics/datasets/10_1093_gigascience_giaf076,ok,
+genomics,gigascience,10.1093/gigascience/giaf076,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf076,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:815e826cdf8c4f4985308551b779b82e45895c81;origin=https://github.com/huayc09/SeuratExtend.Accessed,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf036,dataset:GitHub,https://github.com/pni-lab/adaptivesplit,genomics/datasets/10_1093_gigascience_giaf036,ok,
+genomics,gigascience,10.1093/gigascience/giaf036,dataset:GitHub,https://github.com/pni-lab/AdaptiveSplitAnalysis,genomics/datasets/10_1093_gigascience_giaf036,ok,
+genomics,gigascience,10.1093/gigascience/giaf036,dataset:OSF,https://osf.io/hc4md,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf036,dataset:GitHub,https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directory/?origin_url=https://github.com/pni-lab/AdaptiveSplitAnalysis,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf036,dataset:GitHub,https://archive.softwareheritage.org/browse/snapshot/10e9f132b0ec32bc443c62df04a00766926afa53/directory/?origin_url=https://github.com/pni-lab/AdaptiveSplitAnalysis.10.1093/gigascience/giaf036PMC1207739740366867,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giae106,dataset:GitHub,https://github.com/AgBioData/Data-Reuse,genomics/datasets/10_1093_gigascience_giae106,ok,
+genomics,gigascience,10.1093/gigascience/giaf048,dataset:GitHub,https://github.com/CCyeah/JH-T2T,genomics/datasets/10_1093_gigascience_giaf048,ok,
+genomics,gigascience,10.1093/gigascience/giaf070,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:399cb613f96a8db30e3eb6b4d765cf4d82ef6e0d;origin=https://github.com/sh-ikeda/bsllmner,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf070,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://github.com/sh-ikeda/MetaSRA-pipeline,,no_files_found,
+genomics,gigascience,10.1093/gigascience/giaf070,dataset:GitHub,https://archive.softwareheritage.org/swh:1:snp:2126fb67539df419ddac5fceb3b0a6793b0ec1f5;origin=https://github.com/sh-ikeda/MetaSRA-pipeline.Accessed,,no_files_found,
+genomics,ajhg,10.1016/j.ajhg.2026.02.020,dataset:GitHub,https://github.com/casanova-lab/5ULTRA,genomics/datasets/10_1016_j_ajhg_2026_02_020,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.02.022,dataset:GitHub,https://github.com/kal26/pc_qtls,genomics/datasets/10_1016_j_ajhg_2026_02_022,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.02.022,dataset:GitHub,https://github.com/kal26/pcqtls,genomics/datasets/10_1016_j_ajhg_2026_02_022,ok,
+genomics,ajhg,10.1016/j.ajhg.2026.02.017,dataset:GitHub,https://github.com/JamesR-S/RNU6ATAC_RNU4ATAC_Monogenic_Diabetes,genomics/datasets/10_1016_j_ajhg_2026_02_017,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.014,dataset:GitHub,https://github.com/hakyimlab/twas-inflation,genomics/datasets/10_1016_j_ajhg_2025_12_014,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.014,dataset:GitHub,https://github.com/hakyimlab/twas-inflation.•We,,no_files_found,
+genomics,ajhg,10.1016/j.ajhg.2025.12.005,dataset:GitHub,https://github.com/kaidolepik/LiMA,genomics/datasets/10_1016_j_ajhg_2025_12_005,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.004,dataset:GitHub,https://github.com/StephanHolgerD/methylmappdedupmethyldackelsnakemake,genomics/datasets/10_1016_j_ajhg_2025_12_004,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.002,dataset:GitHub,https://github.com/alanmejiamaza/Counting-Repeats,genomics/datasets/10_1016_j_ajhg_2025_12_002,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.002,dataset:GitHub,https://github.com/alanmejiamaza/RNA-seq-analyses,genomics/datasets/10_1016_j_ajhg_2025_12_002,ok,
+genomics,ajhg,10.1016/j.ajhg.2025.12.002,dataset:Dryad,https://datadryad.org/submission/408382,,no_files_found,
+genomics,ajhg,10.1016/j.ajhg.2025.12.001,dataset:GitHub,https://github.com/P2GX/gpsea,genomics/datasets/10_1016_j_ajhg_2025_12_001,partial,
+genomics,ajhg,10.1016/j.ajhg.2025.12.001,dataset:GitHub,https://github.com/P2GX/gpsea-cs,genomics/datasets/10_1016_j_ajhg_2025_12_001,partial,
+genomics,ajhg,10.1016/j.ajhg.2025.11.012,dataset:GitHub,https://github.com/LiChen1990/lncRNA_circRNA_eQTL/tree/main,genomics/datasets/10_1016_j_ajhg_2025_11_012,ok,
+genomics,genome_research,10.1101/gr.281350.125,dataset:GitHub,https://github.com/BioX-NKU/scBOND,genomics/datasets/10_1101_gr_281350_125,ok,
+genomics,genome_research,10.1101/gr.281350.125,dataset:Zenodo,https://zenodo.org/records/17699419,,no_files_found,
+genomics,genome_research,10.1101/gr.280907.125,dataset:GitHub,https://github.com/lucindaxiao/D4Z4End2End,genomics/datasets/10_1101_gr_280907_125,ok,
+genomics,genome_research,10.1101/gr.281532.125,dataset:GitHub,https://github.com/Rivera-Mulia-Lab/PARTAGE,genomics/datasets/10_1101_gr_281532_125,ok,
+genomics,genome_research,10.1101/gr.281171.125,dataset:GitHub,https://github.com/meiosis97/NeighbourNet,genomics/datasets/10_1101_gr_281171_125,ok,
+genomics,genome_research,10.1101/gr.280989.125,dataset:GitHub,https://github.com/kvaddad1/impute-first,genomics/datasets/10_1101_gr_280989_125,ok,
+genomics,genome_research,10.1101/gr.280989.125,dataset:GitHub,https://github.com/kvaddad1/impute-first/tree/main/imputefirst_workflows,genomics/datasets/10_1101_gr_280989_125,ok,
+genomics,genome_research,10.1101/gr.281003.125,dataset:Zenodo,https://zenodo.org/records/17602849,,no_files_found,
+genomics,genome_research,10.1101/gr.281003.125,dataset:GitHub,https://github.com/stjude/RNAIndel,genomics/datasets/10_1101_gr_281003_125,ok,
+genomics,genome_research,10.1101/gr.281113.125,dataset:GitHub,https://github.com/wkl1990/SN_aging,genomics/datasets/10_1101_gr_281113_125,ok,
+genomics,genome_research,10.1101/gr.278663.123,dataset:GitHub,https://github.com/paulashford/funvar-tracerx,genomics/datasets/10_1101_gr_278663_123,ok,
+genomics,genome_research,10.1101/gr.280926.125,dataset:GitHub,https://github.com/BoevaLab/ANS_signature_scoring,genomics/datasets/10_1101_gr_280926_125,ok,
+genomics,genome_research,10.1101/gr.280926.125,dataset:GitHub,https://github.com/BoevaLab/ANS_supplementary_information,genomics/datasets/10_1101_gr_280926_125,ok,
+genomics,genome_research,10.1101/gr.280977.125,dataset:GitHub,https://github.com/RaySYZhang/EnDeep4mC,genomics/datasets/10_1101_gr_280977_125,ok,
+genomics,genome_research,10.1101/gr.281001.125,dataset:GitHub,https://github.com/HelloWorldLTY/sprefine,genomics/datasets/10_1101_gr_281001_125,ok,
+genomics,genome_research,10.1101/gr.280436.125,dataset:GitHub,https://github.com/ChengF-Lab/AD-digitaltwins,genomics/datasets/10_1101_gr_280436_125,ok,
+genomics,genome_research,10.1101/gr.280086.124,dataset:GitHub,https://github.com/AI-sandbox/aegen,genomics/datasets/10_1101_gr_280086_124,ok,
+genomics,genome_research,10.1101/gr.281219.125,dataset:GitHub,https://github.com/turningpoint1988/ScPGE,genomics/datasets/10_1101_gr_281219_125,ok,
+genomics,genome_research,10.1101/gr.280858.125,dataset:GitHub,https://github.com/LuoGroup2023/PanTax,genomics/datasets/10_1101_gr_280858_125,ok,
+genomics,genome_research,10.1101/gr.280858.125,dataset:GitHub,https://github.com/LuoGroup2023/pantax-eval,genomics/datasets/10_1101_gr_280858_125,ok,
+genomics,genome_research,10.1101/gr.281042.125,dataset:GitHub,https://github.com/BoevaLab/ASAP/wiki,genomics/datasets/10_1101_gr_281042_125,ok,
+genomics,genome_research,10.1101/gr.279914.124,dataset:GitHub,https://github.com/MarcelTarbier/single-cell_miRNA_variation_and_function,genomics/datasets/10_1101_gr_279914_124,ok,
+genomics,genome_research,10.1101/gr.280528.125,dataset:GitHub,https://github.com/MaxlogiLee/PLAAT4,genomics/datasets/10_1101_gr_280528_125,ok,
+genomics,genome_research,10.1101/gr.280659.125,dataset:GitHub,https://github.com/roohy/spc,genomics/datasets/10_1101_gr_280659_125,ok,
+genomics,genome_research,10.1101/gr.280659.125,dataset:GitHub,https://github.com/roohy/msprime_ancestry_simulation,genomics/datasets/10_1101_gr_280659_125,ok,
+genomics,genome_research,10.1101/gr.281141.125,dataset:GitHub,https://github.com/mepittman/gcod,genomics/datasets/10_1101_gr_281141_125,ok,
+genomics,genome_research,10.1101/gr.280790.125,dataset:GitHub,https://github.com/Ensembl/plant-scripts/blob/master/pangenes/,genomics/datasets/10_1101_gr_280790_125,ok,
+genomics,genome_research,10.1101/gr.280790.125,dataset:GitHub,https://github.com/Ensembl/plant-scripts/tree/master/scripts,genomics/datasets/10_1101_gr_280790_125,ok,
+genomics,genome_research,10.1101/gr.280790.125,dataset:GitHub,https://github.com/PGB-LIV/PanOryza-pan-genes-release-v1.0,genomics/datasets/10_1101_gr_280790_125,ok,
+genomics,genome_research,10.1101/gr.280832.125,dataset:GitHub,https://github.com/bioinfoDZ/sXIST,genomics/datasets/10_1101_gr_280832_125,ok,
+genomics,genome_research,10.1101/gr.280809.125,dataset:GitHub,https://github.com/ringw/Upd-Germline-Genomics,genomics/datasets/10_1101_gr_280809_125,ok,
+genomics,genome_research,10.1101/gr.279637.124,dataset:GitHub,https://github.com/HarteminkLab/Moyung_2025_YeastDeletion,genomics/datasets/10_1101_gr_279637_124,ok,
+genomics,genome_research,10.1101/gr.280384.124,dataset:Zenodo,https://zenodo.org/records/17245989,,no_files_found,
+genomics,plos_genetics,10.1371/journal.pgen.1012145,dataset:GitHub,https://github.com/theLongLab/Transfer-Learning,genomics/datasets/10_1371_journal_pgen_1012145,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012145,dataset:GitHub,https://github.com/deepmind/deepmind-research/tree/master/enformer,genomics/datasets/10_1371_journal_pgen_1012145,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012129,dataset:GitHub,https://github.com/mdbaron42/,,no_files_found,
+genomics,plos_genetics,10.1371/journal.pgen.1012100,dataset:GitHub,https://github.com/NEI-NNRL/2026_Mouse_Retina_H3K18La,genomics/datasets/10_1371_journal_pgen_1012100,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012089,dataset:GitHub,https://github.com/schustischuster/evoGE/tree/master,genomics/datasets/10_1371_journal_pgen_1012089,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012073,dataset:GitHub,https://github.com/michalsad/gxe_sign,genomics/datasets/10_1371_journal_pgen_1012073,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012090,dataset:GitHub,https://github.com/DanielTBarnes/sc-RNAseq-of-Zebrafish-Olfactory-Sensory-Neurons,genomics/datasets/10_1371_journal_pgen_1012090,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012079,dataset:GitHub,https://github.com/kheilbron/caldera,genomics/datasets/10_1371_journal_pgen_1012079,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012069,dataset:GitHub,https://github.com/staller-lab/Gcn4-evolution,genomics/datasets/10_1371_journal_pgen_1012069,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012069,dataset:GitHub,https://github.com/staller-lab/labtools/tree/main/src/labtools/adtools,genomics/datasets/10_1371_journal_pgen_1012069,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012068,dataset:GitHub,https://github.com/diazale/topstrat,genomics/datasets/10_1371_journal_pgen_1012068,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012037,dataset:GitHub,https://github.com/calico/HE-regression,genomics/datasets/10_1371_journal_pgen_1012037,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012037,dataset:GitHub,https://github.com/graham-calico/OpenFieldAssay,genomics/datasets/10_1371_journal_pgen_1012037,ok,
+genomics,plos_genetics,10.1371/journal.pgen.1012037,dataset:Dryad,https://doi.org/10.5061/dryad.sj3tx96gd,,no_files_found,

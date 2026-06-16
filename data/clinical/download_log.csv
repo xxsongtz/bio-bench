@@ -1,0 +1,720 @@
+bench,journal,doi,asset_type,asset_url,local_path,status,error
+clinical,aje,10.1093/aje/kwae310,pdf,https://doi.org/10.1093/aje/kwae310,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/5/1504/8500800
+clinical,aje,10.1093/aje/kwaf156,pdf,https://doi.org/10.1093/aje/kwaf156,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/5/1505/8540199
+clinical,aje,10.1093/aje/kwag025,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag026,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13086538/,,empty_response,
+clinical,aje,10.1093/aje/kwag028,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13148989/,,empty_response,
+clinical,aje,10.1093/aje/kwag029,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag030,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13149029/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13149029/
+clinical,aje,10.1093/aje/kwag031,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag032,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag033,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13109026/,,empty_response,
+clinical,aje,10.1093/aje/kwag034,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231851/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13231851/
+clinical,aje,10.1093/aje/kwag035,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13149018/,,empty_response,
+clinical,aje,10.1093/aje/kwag036,pdf,https://doi.org/10.1093/aje/kwag036,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/5/1388/8505771
+clinical,aje,10.1093/aje/kwag037,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag038,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231853/,,empty_response,
+clinical,aje,10.1093/aje/kwag039,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag040,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag041,pdf,https://doi.org/10.1093/aje/kwag041,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag041/8501778
+clinical,aje,10.1093/aje/kwag042,pdf,https://doi.org/10.1093/aje/kwag042,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/5/1292/8501862
+clinical,aje,10.1093/aje/kwag043,pdf,https://doi.org/10.1093/aje/kwag043,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/6/1659/8505770
+clinical,aje,10.1093/aje/kwag044,pdf,https://doi.org/10.1093/aje/kwag044,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag044/8512138
+clinical,aje,10.1093/aje/kwag045,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13188943/,,empty_response,
+clinical,aje,10.1093/aje/kwag046,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag047,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag048,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231864/,,empty_response,
+clinical,aje,10.1093/aje/kwag049,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag050,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag051,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231846/,,empty_response,
+clinical,aje,10.1093/aje/kwag052,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag053,pdf,https://doi.org/10.1093/aje/kwag053,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag053/8512675
+clinical,aje,10.1093/aje/kwag054,pdf,https://doi.org/10.1093/aje/kwag054,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag054/8524840
+clinical,aje,10.1093/aje/kwag055,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231863/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13231863/
+clinical,aje,10.1093/aje/kwag056,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13084633/,,empty_response,
+clinical,aje,10.1093/aje/kwag057,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag058,pdf,https://doi.org/10.1093/aje/kwag058,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag058/8517508
+clinical,aje,10.1093/aje/kwag059,pdf,https://research.wur.nl/en/publications/including-an-infrequently-measured-time-varying-error-prone-covar,,error,403 Client Error: Forbidden for url: https://research.wur.nl/en/publications/including-an-infrequently-measured-time-varying-error-prone-covar
+clinical,aje,10.1093/aje/kwag060,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag061,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag062,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13064441/,,empty_response,
+clinical,aje,10.1093/aje/kwag063,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13231849/,,empty_response,
+clinical,aje,10.1093/aje/kwag064,pdf,https://doi.org/10.1093/aje/kwag064,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag064/8528762
+clinical,aje,10.1093/aje/kwag065,pdf,https://doi.org/10.1093/aje/kwag065,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag065/8529712
+clinical,aje,10.1093/aje/kwag066,pdf,https://doi.org/10.1093/aje/kwag066,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag066/8529711
+clinical,aje,10.1093/aje/kwag067,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag068,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag069,pdf,https://academic.oup.com/aje/advance-article-pdf/doi/10.1093/aje/kwag069/67550840/kwag069.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article-pdf/doi/10.1093/aje/kwag069/67550840/kwag069.pdf
+clinical,aje,10.1093/aje/kwag070,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag071,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag072,pdf,https://doi.org/10.1093/aje/kwag072,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/article/195/6/1634/8571567
+clinical,aje,10.1093/aje/kwag073,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag074,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag075,pdf,https://arxiv.org/pdf/2412.12316,clinical/pdfs/aje/10_1093_aje_kwag075.pdf,ok,
+clinical,aje,10.1093/aje/kwag076,pdf,https://academic.oup.com/aje/advance-article-pdf/doi/10.1093/aje/kwag076/68133886/kwag076.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article-pdf/doi/10.1093/aje/kwag076/68133886/kwag076.pdf
+clinical,aje,10.1093/aje/kwag077,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13245150/,,empty_response,
+clinical,aje,10.1093/aje/kwag078,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag079,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag080,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag081,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13135228/,,empty_response,
+clinical,aje,10.1093/aje/kwag082,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13094725/,,empty_response,
+clinical,aje,10.1093/aje/kwag083,pdf,https://doi.org/10.1093/aje/kwag083,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag083/8653943
+clinical,aje,10.1093/aje/kwag084,pdf,https://doi.org/10.1093/aje/kwag084,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag084/8666888
+clinical,aje,10.1093/aje/kwag085,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag086,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13147914/,,empty_response,
+clinical,aje,10.1093/aje/kwag087,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag088,pdf,https://doi.org/10.1093/aje/kwag088,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag088/8661269
+clinical,aje,10.1093/aje/kwag089,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag090,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag091,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13160244/,,empty_response,
+clinical,aje,10.1093/aje/kwag092,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag093,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag094,pdf,https://doi.org/10.1093/aje/kwag094,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag094/8664667
+clinical,aje,10.1093/aje/kwag095,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag096,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag097,pdf,https://doi.org/10.1093/aje/kwag097,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag097/8672894
+clinical,aje,10.1093/aje/kwag098,pdf,https://doi.org/10.1093/aje/kwag098,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag098/8667255
+clinical,aje,10.1093/aje/kwag099,pdf,https://doi.org/10.1093/aje/kwag099,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag099/8676492
+clinical,aje,10.1093/aje/kwag100,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag101,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag102,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag103,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag104,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag105,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag106,pdf,https://doi.org/10.1093/aje/kwag106,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag106/8687554
+clinical,aje,10.1093/aje/kwag108,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag109,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag110,pdf,https://doi.org/10.1093/aje/kwag110,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag110/8689459
+clinical,aje,10.1093/aje/kwag111,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag112,pdf,https://doi.org/10.1093/aje/kwag112,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag112/8692705
+clinical,aje,10.1093/aje/kwag113,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag114,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag115,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag116,pdf,https://doi.org/10.1093/aje/kwag116,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag116/8699838
+clinical,aje,10.1093/aje/kwag117,pdf,https://doi.org/10.1093/aje/kwag117,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag117/8699308
+clinical,aje,10.1093/aje/kwag119,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag120,pdf,https://doi.org/10.1093/aje/kwag120,,error,403 Client Error: Forbidden for url: https://academic.oup.com/aje/advance-article/doi/10.1093/aje/kwag120/8701190
+clinical,aje,10.1093/aje/kwag122,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag123,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag125,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag126,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag129,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-00478-ps,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-00478,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02221-ps,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02221,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02397,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02772,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02832,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-02842,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-03148,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-03390,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-03538-ps,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-03538,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-03800,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04194,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04309,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04414-ps,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04414,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04645,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04726,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04743,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04761,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04820-ps,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-04820,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05005,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05049,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05116,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05118,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05154,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05273,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05287,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05289,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05440,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05456,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-25-05602,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00125,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00231,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00239,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00362,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00405,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00538-gm,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00613,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00747,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00918,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00925,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00931,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00982,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00983,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00984,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00985,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-00991-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01014,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01044-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01051-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01058,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01092-vs,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01138-ag,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01142-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01143-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01144-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01152,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01172,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01204-vs,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01206-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01263,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01309-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01311,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01314,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01324-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01362-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01369,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01443,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01482-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01549,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01649-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01682-ed,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01704-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01706-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01726-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01727-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01779-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01780,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01781-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01782-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01793-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01854-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01878-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01881-oc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01885-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01924-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01928-jc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-01971,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02047-cg,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02082-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02085,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02118-oc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02253-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02317,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02318-im,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02379-oc,pdf,,,no_oa_url,
+clinical,annals,10.7326/annals-26-02411-im,pdf,,,no_oa_url,
+clinical,bmj,10.1136/bmj-2023-078881,pdf,https://www.bmj.com/content/bmj/393/bmj-2023-078881.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2023-078881.full.pdf
+clinical,bmj,10.1136/bmj-2025-085033,pdf,https://www.research.ed.ac.uk/en/publications/48847c6c-6f82-4a24-93b0-d1092ec976d9,,error,403 Client Error: Forbidden for url: https://www.research.ed.ac.uk/en/publications/48847c6c-6f82-4a24-93b0-d1092ec976d9
+clinical,bmj,10.1136/bmj-2025-085716,pdf,https://www.bmj.com/content/bmj/393/bmj-2025-085716.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2025-085716.full.pdf
+clinical,bmj,10.1136/bmj-2025-086050,pdf,https://www.bmj.com/content/bmj/392/bmj-2025-086050.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj-2025-086050.full.pdf
+clinical,bmj,10.1136/bmj-2025-086295,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13126859/,,empty_response,
+clinical,bmj,10.1136/bmj-2025-086558,pdf,https://www.bmj.com/content/bmj/392/bmj-2025-086558.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj-2025-086558.full.pdf
+clinical,bmj,10.1136/bmj-2025-086562,pdf,https://doi.org/10.1136/bmj-2025-086562,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-086562
+clinical,bmj,10.1136/bmj-2025-086698,pdf,https://www.bmj.com/content/bmj/393/bmj-2025-086698.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2025-086698.full.pdf
+clinical,bmj,10.1136/bmj-2025-086810,pdf,https://doi.org/10.1136/bmj-2025-086810,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-086810
+clinical,bmj,10.1136/bmj-2025-087095,pdf,https://doi.org/10.1136/bmj-2025-087095,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-087095
+clinical,bmj,10.1136/bmj-2025-087321,pdf,https://doi.org/10.1136/bmj-2025-087321,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-087321
+clinical,bmj,10.1136/bmj-2025-087578,pdf,https://doi.org/10.1136/bmj-2025-087578,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-087578
+clinical,bmj,10.1136/bmj-2025-087844,pdf,https://www.bmj.com/content/bmj/393/bmj-2025-087844.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2025-087844.full.pdf
+clinical,bmj,10.1136/bmj-2025-087975,pdf,https://doi.org/10.1136/bmj-2025-087975,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-087975
+clinical,bmj,10.1136/bmj-2025-088050,pdf,https://doi.org/10.1136/bmj-2025-088050,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088050
+clinical,bmj,10.1136/bmj-2025-088116,pdf,https://www.bmj.com/content/bmj/393/bmj-2025-088116.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2025-088116.full.pdf
+clinical,bmj,10.1136/bmj-2025-088671,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13126849/,,empty_response,
+clinical,bmj,10.1136/bmj-2025-088684,pdf,https://doi.org/10.1136/bmj-2025-088684,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088684
+clinical,bmj,10.1136/bmj-2025-088685,pdf,https://doi.org/10.1136/bmj-2025-088685,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088685
+clinical,bmj,10.1136/bmj-2025-088686,pdf,https://doi.org/10.1136/bmj-2025-088686,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088686
+clinical,bmj,10.1136/bmj-2025-088687,pdf,https://doi.org/10.1136/bmj-2025-088687,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088687
+clinical,bmj,10.1136/bmj-2025-088921,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13147496/,,empty_response,
+clinical,bmj,10.1136/bmj-2025-088930,pdf,https://bura.brunel.ac.uk/handle/2438/33261,,error,404 Client Error: 404 for url: https://bura.brunel.ac.uk/handle/2438/33261
+clinical,bmj,10.1136/bmj-2025-088939,pdf,https://doi.org/10.1136/bmj-2025-088939,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-088939
+clinical,bmj,10.1136/bmj-2025-088964,pdf,https://research.birmingham.ac.uk/en/publications/efc8c627-8486-4848-91b6-202ddbbc2eb9,,error,403 Client Error: Forbidden for url: https://research.birmingham.ac.uk/en/publications/efc8c627-8486-4848-91b6-202ddbbc2eb9
+clinical,bmj,10.1136/bmj-2025-089001,pdf,https://www.bmj.com/content/bmj/393/bmj-2025-089001.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2025-089001.full.pdf
+clinical,bmj,10.1136/bmj-2025-089050,pdf,https://doi.org/10.1136/bmj-2025-089050,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-089050
+clinical,bmj,10.1136/bmj-2025-089213,pdf,https://doi.org/10.1136/bmj-2025-089213,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2025-089213
+clinical,bmj,10.1136/bmj-2026-089636,pdf,https://doi.org/10.1136/bmj-2026-089636,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj-2026-089636
+clinical,bmj,10.1136/bmj-2026-089868,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13224043/,,empty_response,
+clinical,bmj,10.1136/bmj-2026-188802,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-188802.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-188802.full.pdf
+clinical,bmj,10.1136/bmj-2026-225114,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-225114.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-225114.full.pdf
+clinical,bmj,10.1136/bmj-2026-244469,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-244469.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-244469.full.pdf
+clinical,bmj,10.1136/bmj-2026-351263,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-351263.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-351263.full.pdf
+clinical,bmj,10.1136/bmj-2026-432422,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-432422.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-432422.full.pdf
+clinical,bmj,10.1136/bmj-2026-555118,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-555118.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-555118.full.pdf
+clinical,bmj,10.1136/bmj-2026-605167,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-605167.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-605167.full.pdf
+clinical,bmj,10.1136/bmj-2026-629407,pdf,https://pubmed.ncbi.nlm.nih.gov/42185047/,,empty_response,
+clinical,bmj,10.1136/bmj-2026-773798,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-773798.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-773798.full.pdf
+clinical,bmj,10.1136/bmj-2026-886247,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-886247.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-886247.full.pdf
+clinical,bmj,10.1136/bmj-2026-894967,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-894967.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-894967.full.pdf
+clinical,bmj,10.1136/bmj-2026-899904,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-899904.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-899904.full.pdf
+clinical,bmj,10.1136/bmj-2026-932172,pdf,https://www.bmj.com/content/bmj/393/bmj-2026-932172.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj-2026-932172.full.pdf
+clinical,bmj,10.1136/bmj.r2198,pdf,https://www.bmj.com/content/bmj/393/bmj.r2198.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.r2198.full.pdf
+clinical,bmj,10.1136/bmj.s460,pdf,https://www.bmj.com/content/bmj/393/bmj.s460.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s460.full.pdf
+clinical,bmj,10.1136/bmj.s500,pdf,https://www.bmj.com/content/bmj/392/bmj.s500.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s500.full.pdf
+clinical,bmj,10.1136/bmj.s519,pdf,https://www.bmj.com/content/bmj/393/bmj.s519.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s519.full.pdf
+clinical,bmj,10.1136/bmj.s534,pdf,https://www.bmj.com/content/bmj/393/bmj.s534.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s534.full.pdf
+clinical,bmj,10.1136/bmj.s535,pdf,https://www.bmj.com/content/bmj/392/bmj.s535.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s535.full.pdf
+clinical,bmj,10.1136/bmj.s550,pdf,https://www.bmj.com/content/bmj/392/bmj.s550.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s550.full.pdf
+clinical,bmj,10.1136/bmj.s555,pdf,https://www.bmj.com/content/bmj/393/bmj.s555.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s555.full.pdf
+clinical,bmj,10.1136/bmj.s567,pdf,https://www.bmj.com/content/bmj/393/bmj.s567.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s567.full.pdf
+clinical,bmj,10.1136/bmj.s574,pdf,https://www.bmj.com/content/bmj/392/bmj.s574.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s574.full.pdf
+clinical,bmj,10.1136/bmj.s579,pdf,https://www.bmj.com/content/bmj/392/bmj.s579.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s579.full.pdf
+clinical,bmj,10.1136/bmj.s587,pdf,https://www.bmj.com/content/bmj/393/bmj.s587.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s587.full.pdf
+clinical,bmj,10.1136/bmj.s593,pdf,https://www.bmj.com/content/bmj/393/bmj.s593.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s593.full.pdf
+clinical,bmj,10.1136/bmj.s613,pdf,https://www.bmj.com/content/bmj/393/bmj.s613.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s613.full.pdf
+clinical,bmj,10.1136/bmj.s614,pdf,https://www.bmj.com/content/bmj/392/bmj.s614.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s614.full.pdf
+clinical,bmj,10.1136/bmj.s617,pdf,https://research.manchester.ac.uk/en/publications/a5238d08-43fa-45c3-9aa4-280f9e0f9fca,,error,403 Client Error: Forbidden for url: https://research.manchester.ac.uk/en/publications/a5238d08-43fa-45c3-9aa4-280f9e0f9fca
+clinical,bmj,10.1136/bmj.s622,pdf,https://www.bmj.com/content/bmj/393/bmj.s622.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s622.full.pdf
+clinical,bmj,10.1136/bmj.s628,pdf,https://www.bmj.com/content/bmj/393/bmj.s628.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s628.full.pdf
+clinical,bmj,10.1136/bmj.s629,pdf,https://www.bmj.com/content/bmj/393/bmj.s629.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s629.full.pdf
+clinical,bmj,10.1136/bmj.s630,pdf,https://www.bmj.com/content/bmj/392/bmj.s630.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/392/bmj.s630.full.pdf
+clinical,bmj,10.1136/bmj.s631,pdf,https://www.bmj.com/content/bmj/393/bmj.s631.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s631.full.pdf
+clinical,bmj,10.1136/bmj.s636,pdf,https://www.bmj.com/content/bmj/393/bmj.s636.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s636.full.pdf
+clinical,bmj,10.1136/bmj.s644,pdf,https://www.bmj.com/content/bmj/393/bmj.s644.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s644.full.pdf
+clinical,bmj,10.1136/bmj.s652,pdf,https://www.bmj.com/content/bmj/393/bmj.s652.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s652.full.pdf
+clinical,bmj,10.1136/bmj.s655,pdf,https://www.bmj.com/content/bmj/393/bmj.s655.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s655.full.pdf
+clinical,bmj,10.1136/bmj.s661,pdf,https://www.bmj.com/content/bmj/393/bmj.s661.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s661.full.pdf
+clinical,bmj,10.1136/bmj.s672,pdf,https://www.bmj.com/content/bmj/393/bmj.s672.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s672.full.pdf
+clinical,bmj,10.1136/bmj.s674,pdf,https://www.bmj.com/content/bmj/393/bmj.s674.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s674.full.pdf
+clinical,bmj,10.1136/bmj.s675,pdf,https://www.bmj.com/content/bmj/393/bmj.s675.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s675.full.pdf
+clinical,bmj,10.1136/bmj.s678,pdf,https://www.bmj.com/content/bmj/393/bmj.s678.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s678.full.pdf
+clinical,bmj,10.1136/bmj.s679,pdf,https://doi.org/10.1136/bmj.s679,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj.s679
+clinical,bmj,10.1136/bmj.s680,pdf,https://www.bmj.com/content/bmj/393/bmj.s680.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s680.full.pdf
+clinical,bmj,10.1136/bmj.s683,pdf,https://www.bmj.com/content/bmj/393/bmj.s683.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s683.full.pdf
+clinical,bmj,10.1136/bmj.s688,pdf,https://www.bmj.com/content/bmj/393/bmj.s688.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s688.full.pdf
+clinical,bmj,10.1136/bmj.s690,pdf,https://www.bmj.com/content/bmj/393/bmj.s690.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s690.full.pdf
+clinical,bmj,10.1136/bmj.s691,pdf,https://www.bmj.com/content/bmj/393/bmj.s691.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s691.full.pdf
+clinical,bmj,10.1136/bmj.s696,pdf,https://www.bmj.com/content/bmj/393/bmj.s696.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s696.full.pdf
+clinical,bmj,10.1136/bmj.s701,pdf,https://www.bmj.com/content/bmj/393/bmj.s701.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s701.full.pdf
+clinical,bmj,10.1136/bmj.s702,pdf,https://www.bmj.com/content/bmj/393/bmj.s702.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s702.full.pdf
+clinical,bmj,10.1136/bmj.s733,pdf,https://www.bmj.com/content/bmj/393/bmj.s733.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s733.full.pdf
+clinical,bmj,10.1136/bmj.s738,pdf,https://www.bmj.com/content/bmj/393/bmj.s738.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s738.full.pdf
+clinical,bmj,10.1136/bmj.s741,pdf,https://www.bmj.com/content/bmj/393/bmj.s741.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s741.full.pdf
+clinical,bmj,10.1136/bmj.s750,pdf,https://www.bmj.com/content/bmj/393/bmj.s750.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s750.full.pdf
+clinical,bmj,10.1136/bmj.s751,pdf,https://www.bmj.com/content/bmj/393/bmj.s751.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s751.full.pdf
+clinical,bmj,10.1136/bmj.s755,pdf,https://www.bmj.com/content/bmj/393/bmj.s755.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s755.full.pdf
+clinical,bmj,10.1136/bmj.s756,pdf,https://www.bmj.com/content/bmj/393/bmj.s756.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s756.full.pdf
+clinical,bmj,10.1136/bmj.s762,pdf,https://www.bmj.com/content/bmj/393/bmj.s762.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s762.full.pdf
+clinical,bmj,10.1136/bmj.s774,pdf,https://www.bmj.com/content/bmj/393/bmj.s774.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s774.full.pdf
+clinical,bmj,10.1136/bmj.s776,pdf,https://www.bmj.com/content/bmj/393/bmj.s776.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s776.full.pdf
+clinical,bmj,10.1136/bmj.s778,pdf,https://www.bmj.com/content/bmj/393/bmj.s778.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s778.full.pdf
+clinical,bmj,10.1136/bmj.s784,pdf,https://www.bmj.com/content/bmj/393/bmj.s784.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s784.full.pdf
+clinical,bmj,10.1136/bmj.s808,pdf,https://www.bmj.com/content/bmj/393/bmj.s808.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s808.full.pdf
+clinical,bmj,10.1136/bmj.s830,pdf,https://www.bmj.com/content/bmj/393/bmj.s830.full.pdf,,error,403 Client Error: Forbidden for url: https://www.bmj.com/content/bmj/393/bmj.s830.full.pdf
+clinical,bmj,10.1136/bmj.s853,pdf,https://researchonline.lshtm.ac.uk/id/eprint/4682121/3/McKee_etal_In_an_uncertain_world.pdf,clinical/pdfs/bmj/10_1136_bmj_s853.pdf,ok,
+clinical,bmj,10.1136/bmj.s887,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13159617/,,empty_response,
+clinical,bmj,10.1136/bmj.s911,pdf,https://doi.org/10.1136/bmj.s911,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj.s911
+clinical,bmj,10.1136/bmj.s958,pdf,https://doi.org/10.1136/bmj.s958,,error,403 Client Error: Forbidden for url: https://www.bmj.com/lookup/doi/10.1136/bmj.s958
+clinical,ije,10.1093/ije/dyaf208,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf209,pdf,https://doi.org/10.1093/ije/dyaf209,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf209/8466692
+clinical,ije,10.1093/ije/dyaf210,pdf,https://doi.org/10.1093/ije/dyaf210,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf210/8408417
+clinical,ije,10.1093/ije/dyaf211,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf212,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758012/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12758012/
+clinical,ije,10.1093/ije/dyaf213,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf214,pdf,https://openaccess.sgul.ac.uk/id/eprint/118070/1/IJE-2025-06-1070.R1_Proof_hi.pdf,clinical/pdfs/ije/10_1093_ije_dyaf214.pdf,ok,
+clinical,ije,10.1093/ije/dyaf215,pdf,https://academic.oup.com/ije/article-pdf/55/1/dyaf215/66209233/dyaf215.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article-pdf/55/1/dyaf215/66209233/dyaf215.pdf
+clinical,ije,10.1093/ije/dyaf216,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12809597/pdf/dyaf216.pdf,,empty_response,
+clinical,ije,10.1093/ije/dyaf217,pdf,https://doi.org/10.1093/ije/dyaf217,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf217/8408420
+clinical,ije,10.1093/ije/dyaf218,pdf,https://doi.org/10.1093/ije/dyaf218,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf218/8408424
+clinical,ije,10.1093/ije/dyaf219,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12758011/,,empty_response,
+clinical,ije,10.1093/ije/dyaf220,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12823331/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12823331/
+clinical,ije,10.1093/ije/dyaf221,pdf,https://doi.org/10.1093/ije/dyaf221,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf221/8425298
+clinical,ije,10.1093/ije/dyaf222,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf223,pdf,https://doi.org/10.1093/ije/dyaf223,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyaf223/8414017
+clinical,ije,10.1093/ije/dyaf224,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf225,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf226,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyaf227,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12831928/,,empty_response,
+clinical,ije,10.1093/ije/dyag001,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag002,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag003,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag004,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag005,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13104154/,,empty_response,
+clinical,ije,10.1093/ije/dyag006,pdf,https://doi.org/10.1093/ije/dyag006,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag006/8466690
+clinical,ije,10.1093/ije/dyag007,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag008,pdf,https://arxiv.org/pdf/2512.02266,clinical/pdfs/ije/10_1093_ije_dyag008.pdf,ok,
+clinical,ije,10.1093/ije/dyag009,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag010,pdf,https://doi.org/10.1093/ije/dyag010,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag010/8468941
+clinical,ije,10.1093/ije/dyag011,pdf,https://doi.org/10.1093/ije/dyag011,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag011/8490101
+clinical,ije,10.1093/ije/dyag012,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag013,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag014,pdf,https://doi.org/10.1093/ije/dyag014,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag014/8493003
+clinical,ije,10.1093/ije/dyag015,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag016,pdf,https://doi.org/10.1093/ije/dyag016,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag016/8503621
+clinical,ije,10.1093/ije/dyag017,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag018,pdf,https://doi.org/10.1093/ije/dyag018,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag018/8490103
+clinical,ije,10.1093/ije/dyag020,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13017145/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13017145/
+clinical,ije,10.1093/ije/dyag021,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag022,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag023,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag024,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag025,pdf,https://doi.org/10.1093/ije/dyag025,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag025/8512973
+clinical,ije,10.1093/ije/dyag026,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC12981345/,,empty_response,
+clinical,ije,10.1093/ije/dyag027,pdf,https://doi.org/10.1093/ije/dyag027,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag027/8512334
+clinical,ije,10.1093/ije/dyag028,pdf,https://doi.org/10.1093/ije/dyag028,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag028/8526488
+clinical,ije,10.1093/ije/dyag029,pdf,https://doi.org/10.1093/ije/dyag029,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag029/8507157
+clinical,ije,10.1093/ije/dyag030,pdf,https://doi.org/10.1093/ije/dyag030,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag030/8512336
+clinical,ije,10.1093/ije/dyag031,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag032,pdf,https://researchonline.gcu.ac.uk/en/publications/23bc092c-26c3-4313-b852-c3a3935be762,,error,403 Client Error: Forbidden for url: https://researchonline.gcu.ac.uk/en/publications/23bc092c-26c3-4313-b852-c3a3935be762
+clinical,ije,10.1093/ije/dyag033,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag034,pdf,https://doi.org/10.1093/ije/dyag034,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag034/8506547
+clinical,ije,10.1093/ije/dyag035,pdf,https://academic.oup.com/ije/article-pdf/55/2/dyag035/67631187/dyag035.pdf,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article-pdf/55/2/dyag035/67631187/dyag035.pdf
+clinical,ije,10.1093/ije/dyag036,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag037,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag038,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag039,pdf,https://doi.org/10.1093/ije/dyag039,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag039/8571823
+clinical,ije,10.1093/ije/dyag040,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag041,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag043,pdf,https://arxiv.org/pdf/2508.13945,clinical/pdfs/ije/10_1093_ije_dyag043.pdf,ok,
+clinical,ije,10.1093/ije/dyag044,pdf,https://doi.org/10.1093/ije/dyag044,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag044/8627096
+clinical,ije,10.1093/ije/dyag045,pdf,https://doi.org/10.1093/ije/dyag045,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag045/8658229
+clinical,ije,10.1093/ije/dyag046,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag047,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag049,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag050,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13069897/,,empty_response,
+clinical,ije,10.1093/ije/dyag051,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag052,pdf,https://doi.org/10.1093/ije/dyag052,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag052/8658722
+clinical,ije,10.1093/ije/dyag053,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag054,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag055,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13169404/,,empty_response,
+clinical,ije,10.1093/ije/dyag056,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13125760/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13125760/
+clinical,ije,10.1093/ije/dyag058,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag059,pdf,https://doi.org/10.1093/ije/dyag059,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag059/8661859
+clinical,ije,10.1093/ije/dyag060,pdf,https://doi.org/10.1093/ije/dyag060,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag060/8691716
+clinical,ije,10.1093/ije/dyag061,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13178679/,,empty_response,
+clinical,ije,10.1093/ije/dyag062,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag063,pdf,https://doi.org/10.1093/ije/dyag063,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag063/8688227
+clinical,ije,10.1093/ije/dyag064,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag065,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag066,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag067,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13139773/,,empty_response,
+clinical,ije,10.1093/ije/dyag068,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag069,pdf,https://arxiv.org/pdf/2501.18383,clinical/pdfs/ije/10_1093_ije_dyag069.pdf,ok,
+clinical,ije,10.1093/ije/dyag070,pdf,https://eprints.gla.ac.uk/view/author/26616.html>,,error,404 Client Error: Not Found for url: https://eprints.gla.ac.uk/view/author/26616.html%3E
+clinical,ije,10.1093/ije/dyag071,pdf,https://doi.org/10.1093/ije/dyag071,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag071/8676583
+clinical,ije,10.1093/ije/dyag072,pdf,https://doi.org/10.1093/ije/dyag072,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag072/8688226
+clinical,ije,10.1093/ije/dyag074,pdf,https://doi.org/10.1093/ije/dyag074,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag074/8691553
+clinical,ije,10.1093/ije/dyag075,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag076,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215090/,,empty_response,
+clinical,ije,10.1093/ije/dyag078,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag082,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215873/,,empty_response,
+clinical,ije,10.1093/ije/dyag083,pdf,https://doi.org/10.1093/ije/dyag083,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag083/8703345
+clinical,ije,10.1093/ije/dyag084,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag085,pdf,https://doi.org/10.1093/ije/dyag085,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag085/8698572
+clinical,ije,10.1093/ije/dyag086,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag088,pdf,https://doi.org/10.1093/ije/dyag088,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag088/8703426
+clinical,ije,10.1093/ije/dyag090,pdf,,,no_oa_url,
+clinical,ije,10.1093/ije/dyag093,pdf,https://doi.org/10.1093/ije/dyag093,,error,403 Client Error: Forbidden for url: https://academic.oup.com/ije/article/doi/10.1093/ije/dyag093/8703427
+clinical,jama,10.1001/jama.2025.15785,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15792,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15799,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15814,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15815,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15961,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2025.15962,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10042,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10186,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10321,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10380,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10443,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10573,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10616,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10617,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10706,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10728,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.10847,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.3035,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4063,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4066,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4342,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4740,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4782,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4816,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4819,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4838,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4841,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4935,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4938,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.4962,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5233,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5236,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5239,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5242,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5310,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5313,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5316,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5319,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5601,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5604,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5709,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5759,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5828,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5831,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5834,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.5975,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13242632/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13242632/
+clinical,jama,10.1001/jama.2026.6033,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6036,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6193,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6194,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6195,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6197,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6198,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6199,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6200,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6201,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6202,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6203,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6204,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.6214,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13220152/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13220152/
+clinical,jama,10.1001/jama.2026.6803,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13222472/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13222472/
+clinical,jama,10.1001/jama.2026.6908,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13227339/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13227339/
+clinical,jama,10.1001/jama.2026.6986,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13217245/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13217245/
+clinical,jama,10.1001/jama.2026.7490,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7544,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7580,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7683,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7685,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7703,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7796,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13247840/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13247840/
+clinical,jama,10.1001/jama.2026.7858,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.7878,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8078,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8085,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8093,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8142,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13244275/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13244275/
+clinical,jama,10.1001/jama.2026.8427,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8432,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8526,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8645,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8649,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13220144/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13220144/
+clinical,jama,10.1001/jama.2026.8659,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8668,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8806,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8838,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.8992,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13227333/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13227333/
+clinical,jama,10.1001/jama.2026.9032,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9347,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9351,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9379,pdf,"https://eprints.gla.ac.uk/view/journal_volume/JAMA=3A_Journal_of_the_American_Medical_Association.html>,",,error,"404 Client Error: Not Found for url: https://eprints.gla.ac.uk/view/journal_volume/JAMA=3A_Journal_of_the_American_Medical_Association.html%3E,"
+clinical,jama,10.1001/jama.2026.9463,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9512,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13244277/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13244277/
+clinical,jama,10.1001/jama.2026.9536,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9628,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13234750/,,empty_response,
+clinical,jama,10.1001/jama.2026.9639,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13237702/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13237702/
+clinical,jama,10.1001/jama.2026.9759,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9780,pdf,,,no_oa_url,
+clinical,jama,10.1001/jama.2026.9923,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13242048/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13242048/
+clinical,jama,10.1001/jama.2026.9991,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(25)02557-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00081-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00147-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00248-5,pdf,https://doi.org/10.1016/s0140-6736(26)00248-5,,empty_response,
+clinical,lancet,10.1016/s0140-6736(26)00310-7,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00310-7.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00310-7.pdf
+clinical,lancet,10.1016/s0140-6736(26)00311-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00362-4,pdf,https://doi.org/10.1016/s0140-6736(26)00362-4,,empty_response,
+clinical,lancet,10.1016/s0140-6736(26)00379-x,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00417-4,pdf,https://doi.org/10.1016/s0140-6736(26)00417-4,,empty_response,
+clinical,lancet,10.1016/s0140-6736(26)00455-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00463-0,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00463-0.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00463-0.pdf
+clinical,lancet,10.1016/s0140-6736(26)00500-3,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00500-3.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00500-3.pdf
+clinical,lancet,10.1016/s0140-6736(26)00501-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00508-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00515-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00519-2,pdf,https://research.birmingham.ac.uk/en/publications/e219da1f-61f1-4649-ac5a-46228845db16,,error,403 Client Error: Forbidden for url: https://research.birmingham.ac.uk/en/publications/e219da1f-61f1-4649-ac5a-46228845db16
+clinical,lancet,10.1016/s0140-6736(26)00555-6,pdf,https://doi.org/10.1016/s0140-6736(26)00555-6,,empty_response,
+clinical,lancet,10.1016/s0140-6736(26)00564-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00596-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00603-3,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00603-3.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00603-3.pdf
+clinical,lancet,10.1016/s0140-6736(26)00606-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00607-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00608-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00617-3,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00617-3.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00617-3.pdf
+clinical,lancet,10.1016/s0140-6736(26)00637-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00653-7,pdf,https://eprints.gla.ac.uk/view/author/37396.html>,,error,404 Client Error: Not Found for url: https://eprints.gla.ac.uk/view/author/37396.html%3E
+clinical,lancet,10.1016/s0140-6736(26)00654-9,pdf,https://eprints.gla.ac.uk/view/author/37396.html>,,error,404 Client Error: Not Found for url: https://eprints.gla.ac.uk/view/author/37396.html%3E
+clinical,lancet,10.1016/s0140-6736(26)00656-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00666-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00691-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00693-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00694-x,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00702-6,pdf,https://eprints.gla.ac.uk/view/author/37396.html>,,error,404 Client Error: Not Found for url: https://eprints.gla.ac.uk/view/author/37396.html%3E
+clinical,lancet,10.1016/s0140-6736(26)00717-8,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00717-8.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00717-8.pdf
+clinical,lancet,10.1016/s0140-6736(26)00742-7,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00742-7.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00742-7.pdf
+clinical,lancet,10.1016/s0140-6736(26)00748-8,pdf,https://doi.org/10.1016/s0140-6736(26)00748-8,,empty_response,
+clinical,lancet,10.1016/s0140-6736(26)00755-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00757-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00791-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00792-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00794-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00798-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00800-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00802-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00818-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00849-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00862-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00865-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00867-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00870-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00871-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00873-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00876-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00877-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00906-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00907-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00908-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00914-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00925-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00932-3,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00933-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00934-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00960-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00962-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00967-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00968-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00969-4,pdf,https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00969-4.pdf,,error,403 Client Error: Forbidden for url: https://www.thelancet.com/pdfs/journals/lancet/PIIS0140-6736(26)00969-4.pdf
+clinical,lancet,10.1016/s0140-6736(26)00974-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)00979-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01008-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01009-3,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01014-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01022-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01037-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01040-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01044-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01045-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01072-x,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01074-3,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01078-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01091-3,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01093-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01094-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01095-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01096-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01097-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01098-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01099-8,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01100-1,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01101-3,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01102-5,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01124-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01134-7,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01135-9,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01136-0,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01137-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01139-6,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01140-2,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01141-4,pdf,,,no_oa_url,
+clinical,lancet,10.1016/s0140-6736(26)01148-7,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2508159,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2514186,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13218612/,,empty_response,
+clinical,nejm,10.1056/nejmc2517274,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2517277,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2517783,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2600397,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215208/,,empty_response,
+clinical,nejm,10.1056/nejmc2600445,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2602956,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2603063,pdf,https://www.nejm.org/doi/pdf/10.1056/NEJMc2603063,,error,403 Client Error: Forbidden for url: https://www.nejm.org/doi/pdf/10.1056/NEJMc2603063
+clinical,nejm,10.1056/nejmc2603462,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2603999,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604004,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13235145/,,empty_response,
+clinical,nejm,10.1056/nejmc2604007,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604136,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604240,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604395,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604645,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604757,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2604760,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2605636,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2605699,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmc2606496,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmcibr2600647,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmclde2508421,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmcp2516616,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmcpc2517865,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmcpc2517866,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmcps2506943,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2505379,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2601013,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2601225,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2601852,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2603105,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2603635,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2605404,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2605575,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2605582,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2605617,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2605851,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejme2606250,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2516602,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2516914,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2517900,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2518866,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2600191,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2600585,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2600976,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmicm2601416,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmimc2514358,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2402821,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2501488,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2509306,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2510223,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2513428,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13240644/,,empty_response,
+clinical,nejm,10.1056/nejmoa2513525,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2513654,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2513814,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2514120,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2515131,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2515820,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2515953,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2516505,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13186117/,,empty_response,
+clinical,nejm,10.1056/nejmoa2517729,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2600751,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2601283,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2601337,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2601608,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2602167,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2602567,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2602628,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2602678,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2603406,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2603870,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2603878,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2604126,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2604461,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2604625,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmoa2605555,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2415616,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2513303,pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215137/,,error,403 Client Error: Forbidden for url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13215137/
+clinical,nejm,10.1056/nejmp2513897,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2516090,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2516850,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2517679,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2600579,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2600873,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2601975,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2601976,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2601977,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2601978,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2601980,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2602465,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2602837,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2602962,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2605243,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmp2605247,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmra2403309,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmra2415426,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmra2506021,pdf,,,no_oa_url,
+clinical,nejm,10.1056/nejmx260014,pdf,,,no_oa_url,
+clinical,aje,10.1093/aje/kwag036,dataset:GitHub,https://github.com/Ziyuan-Zhang429/TND-COP-IRR,clinical/datasets/10_1093_aje_kwag036,ok,
+clinical,aje,10.1093/aje/kwag063,dataset:GitHub,https://github.com/MichaelGriswold/XMAR-JMs,clinical/datasets/10_1093_aje_kwag063,partial,
+clinical,aje,10.1093/aje/kwag072,dataset:GitHub,https://github.com/britt-snyder/LMA-and-Flu,clinical/datasets/10_1093_aje_kwag072,ok,
+clinical,bmj,10.1136/bmj-2025-086295,dataset:OSF,https://osf.io/tg9me/overview,clinical/datasets/10_1136_bmj-2025-086295,partial,
+clinical,bmj,10.1136/bmj-2025-087578,dataset:GitHub,https://github.com/AnnieDavies/VaccineReview,clinical/datasets/10_1136_bmj-2025-087578,ok,
+clinical,bmj,10.1136/bmj-2025-087844,dataset:GitHub,https://github.com/ZhenxinLiao/Rearing-Conditions-and-Psychosocial-Outcomes-Across-Three-Generations-in-Sweden,clinical/datasets/10_1136_bmj-2025-087844,ok,
+clinical,bmj,10.1136/bmj-2025-088686,dataset:GitHub,https://github.com/JHU-CACODE/BMJ2026-MortUnder5,clinical/datasets/10_1136_bmj-2025-088686,ok,
+clinical,bmj,10.1136/bmj-2025-088687,dataset:GitHub,https://github.com/JHU-CACODE/BMJ2026-Mort5to19,clinical/datasets/10_1136_bmj-2025-088687,ok,
+clinical,bmj,10.1136/bmj-2025-088939,dataset:Dryad,https://doi.org/10.5061/dryad.jsxksn0qs,,no_files_found,
+clinical,bmj,10.1136/bmj-2026-089636,dataset:GitHub,https://github.com/ChenDunjin-GZHMU,,no_files_found,
+clinical,ije,10.1093/ije/dyaf215,dataset:GitHub,https://github.com/paulcarlos/,,no_files_found,
+clinical,ije,10.1093/ije/dyaf217,dataset:GitHub,https://github.com/Kathy-Taylor/SWD-SR,clinical/datasets/10_1093_ije_dyaf217,ok,
+clinical,ije,10.1093/ije/dyag035,dataset:GitHub,https://github.com/JuanPLopezC/snus_2gen,clinical/datasets/10_1093_ije_dyag035,ok,
+clinical,ije,10.1093/ije/dyag044,dataset:GitHub,https://github.com/anavica,,no_files_found,
+clinical,ije,10.1093/ije/dyag061,dataset:OSF,https://osf.io/3jzxy/?view_only=a472559852c448739f6d53fa2419d6f8,,no_files_found,
+clinical,ije,10.1093/ije/dyag069,dataset:GitHub,https://github.com/maryryan/CRT-HTE-calculator-app,clinical/datasets/10_1093_ije_dyag069,ok,
+clinical,ije,10.1093/ije/dyag074,dataset:GitHub,https://github.com/mtalaei/AstADHD.git,,no_files_found,
+clinical,ije,10.1093/ije/dyag076,dataset:GitHub,https://github.com/Hwichang/Duration-of-Vaccine-induced-Immunity-Following-MMR2-Vaccination,clinical/datasets/10_1093_ije_dyag076,ok,
+clinical,ije,10.1093/ije/dyag083,dataset:Zenodo,https://doi.org/10.5281/zenodo.17716573,clinical/datasets/10_1093_ije_dyag083,ok,
